@@ -1,10 +1,19 @@
 {
-  "edition_date": "2026-11-28",
-  "updated_at": "2026-11-28T03:58:43.652054Z",
+  "edition_date": "2026-11-29",
+  "updated_at": "2026-11-29T03:05:51.611293Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "A riot grrrl song inspired me to leave a controlling relationship",
+        "url": "https://www.theguardian.com/music/2026/nov/28/my-cultural-awakening-sleater-kinney-inspired-me-leave-controlling-relationship",
+        "published_at": "2026-11-28T12:00:40Z",
+        "image": "https://i.guim.co.uk/img/media/520634e8ad878d428e4cbc50c8d6578991815364/15_0_2938_2350/master/2938.jpg?width=460&quality=85&auto=format&fit=max&s=3f32cfad75a271b4599290314696ab11",
+        "summary": "My jealous guitarist boyfriend stopped me from pursuing my own musical dreams, but then a powerful anthem by Sleater-Kinney gave my situation a soundtrack One winter afternoon in Maine in the mid-1990s, a stranger slipped a love note into my messenger bag. I…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -31,18 +40,36 @@
         "published_at": "2026-11-27T09:00:01Z",
         "image": "https://i.guim.co.uk/img/media/fa112ac83d415a9f3abb87e8ca6ba89bab919f3a/766_262_1955_1564/master/1955.jpg?width=460&quality=85&auto=format&fit=max&s=0f6453185973aac0a6d949d7fa33b66b",
         "summary": "(Phantasy Sound) One of the buzziest acts of the 2010s return with One Trip, which bathes their classic sound in a warmer light – until the buzzsaw synths and scattershot percussion explode Devotees still speak in hushed awe about the intense, hypnotic…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "The month’s best folk album: Lizabett Russo confronts her roots on an odyssey through Transylvania",
-        "url": "https://www.theguardian.com/music/2026/nov/27/the-months-best-folk-album-lizabett-russo-pe-unde-trece-dorul-review",
-        "published_at": "2026-11-27T08:30:58Z",
-        "image": "https://i.guim.co.uk/img/media/ab100df15a20927b13f58bf3f20f37793830fdbd/0_241_3840_3072/master/3840.jpg?width=460&quality=85&auto=format&fit=max&s=6c5d014eb69e98a1197be5694b50c77c",
-        "summary": "(Last Night from Glasgow) Russo’s latest album Pe Unde Trece Dorul, roughly translated as Where Longing Goes, is full of surprises – and shows what a fantastically versatile singer she is Long based in Scotland, Lizabett Russo returns to her native Romania…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
+        "url": "https://www.theguardian.com/culture/2026/nov/28/judi-dench-actor-interview-answers-questions-ian-mckellen-celia-imrie-lethal-bizzle",
+        "published_at": "2026-11-28T06:00:35Z",
+        "image": "https://i.guim.co.uk/img/media/cf8de296e1c9dea782b0b4470633286a02059dd1/1835_1509_1477_1182/master/1477.png?width=460&quality=85&auto=format&fit=max&s=422874ba85e34983a3978f5f1e03dca2",
+        "summary": "Fans and famous friends put their nosiest questions to the 91-year-old actor It’s mid-afternoon and Judi Dench and I are sitting in the “den” of her country house in Surrey. It’s one of the smallest rooms in her Elizabethan home: timber beams…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Hot or not? The Guardian’s film critics run the rule over the week’s UK cinema releases",
+        "url": "https://www.theguardian.com/film/ng-interactive/2026/nov/28/hot-or-not-the-guardians-film-critics-run-the-rule-over-the-weeks-uk-cinema-releases",
+        "published_at": "2026-11-28T06:00:33Z",
+        "image": "https://i.guim.co.uk/img/media/1f3b079b41463ba2b3d9963544c436f0678459c0/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=648e7f0f1fbf0fe3b461dcdb26ee671f",
+        "summary": "Brad Pitt’s grinning stuntman returns, Ariana Grande gets the lie-detector treatment, a Disney disappointment and a killer unicorn … here are all the latest film releases at a glance ***"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Watching Wild Horse Nine in Santiago brings Pinochet’s tyranny back to dreadful life",
+        "url": "https://www.theguardian.com/film/2026/nov/28/watching-wild-horse-nine-in-santiago-brings-pinochets-tyranny-back-to-dreadful-life",
+        "published_at": "2026-11-28T06:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/fc2d9cd7fcd92005ca30aa4399ab52190acebbda/250_0_2500_2001/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=be77700b2a87bbb2039247566844e520",
+        "summary": "Having lived through the real life horror it was chilling to see Martin McDonagh’s film so close to its historical site. Would its audience hear the urgent message? It was chilling for me, as a survivor of the 1973 coup that installed a bloody 17-year…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -51,36 +78,27 @@
         "published_at": "2026-11-27T12:25:54Z",
         "image": "https://i.guim.co.uk/img/media/4c64dc52129fc5664fe30604eb6fa7a0f4402d8a/174_0_2000_1600/master/2000.jpg?width=460&quality=85&auto=format&fit=max&s=ba12dccd04462ee9b0c646543650914e",
         "summary": "Working out where returning hero Steve Rogers has been is only one of the multiversal puzzles fans must now get their heads around – which is catnip for the connoisseurs The cinema release of Avengers: Doomsday is now roughly three weeks away and, judging by…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
-        "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
-        "published_at": "2026-11-27T10:00:00Z",
-        "image": "https://i.guim.co.uk/img/media/e950713adce8a6d4dab1da011ae77f4d4b1547fe/600_0_6000_4802/master/6000.jpg?width=460&quality=85&auto=format&fit=max&s=f75ea1f2a294765ee8134b2aade1eef0",
-        "summary": "The so-bad-it’s-good holiday film has become a new festive tradition. Stars Maddie Ziegler and Dennis Quaid explain why they’re so hard to resist “With the state of the world right now, people want an escape,” says Maddie Ziegler. The 24-year-old performer…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Get me a 747 and deploy the oxygen masks! The British pilot behind Hollywood’s greatest inflight scenes",
-        "url": "https://www.theguardian.com/film/2026/nov/27/british-pilot-plane-film-hollywood-focker-in-law-britney-spears-aero-mock-ups",
-        "published_at": "2026-11-27T09:00:00Z",
-        "image": "https://i.guim.co.uk/img/media/763c6a47ff8e3f9576b05f882e22513d10faf877/722_198_4052_3245/master/4052.jpg?width=460&quality=85&auto=format&fit=max&s=b9344045b7e662117b731dd186249cbe",
-        "summary": "An emergency landing for Bridesmaids, a humiliation for Ben Stiller in Focker-in-Law, a giant toilet for Britney Spears in the Toxic video … Richard Chan, No 1 provider of airplane cabin sets, recalls his finest work With Thanksgiving having just kicked off…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘Everybody tells me how I can keep working. My answer begins with ‘F’ and ends with ‘off’: Mike Leigh on 55 years of films – and why he’s just made his last",
-        "url": "https://www.theguardian.com/film/2026/nov/27/mike-leigh-interview-last-film-tender-loving-care",
-        "published_at": "2026-11-27T05:00:55Z",
-        "image": "https://i.guim.co.uk/img/media/6a26320616f8e1e1f2c8d113adaf2425b85b0901/0_1910_8736_6989/master/8736.jpg?width=460&quality=85&auto=format&fit=max&s=3c5980ff1e0ef19e21d6ae74a6244b4e",
-        "summary": "The acclaimed director has announced his latest film Tender Loving Care will be his last. He talks about coming to terms with a life-changing condition and how he would have loved to have made a big budget modern-day movie Mike Leigh and his partner, the…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "‘It reminds me of a bright star in the night sky’: Sophia Dom’s best phone picture",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sophia-dom-best-phone-picture-flower-ivanova-russia",
+        "published_at": "2026-11-28T11:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/ec2ef3a056045f45acc19aa6e2c29fd4d730521f/0_561_1888_1510/master/1888.jpg?width=460&quality=85&auto=format&fit=max&s=aeba14d549c9aaa252acb1e1136bb48a",
+        "summary": "After a storm, the artist relocated a detached flower head to a rainwater barrel, and was captivated by the harmonious composition Amateur photographer and artist Sophia Dom was gardening on a warm August afternoon when she took this photo. “My home town of…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "From Minotaur to Björk: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/nov/28/going-out-staying-in-minotaur-one-day-bjork-complete-entertainment-guide-to-the-week-ahead",
+        "published_at": "2026-11-28T06:00:34Z",
+        "image": "https://i.guim.co.uk/img/media/945e2977f4049d6d0e8368559f780a9662822938/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ba4662a48ede7ceeefbfddc7f91ec35f",
+        "summary": "Claude Chabrol’s The Unfaithful Wife is relocated to Russia’s war with Ukraine, and the Icelandic experimentalist reworks her songs with an orchestra Minotaur Out now Director Andrey Zvyagintsev cements his reputation as one of the greats, with an impeccably…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -98,27 +116,18 @@
         "published_at": "2026-11-27T17:43:46Z",
         "image": "https://i.guim.co.uk/img/media/bf851c6a028a5fb2c7347c94c476dd592db1e988/173_356_5555_4444/master/5555.jpg?width=460&quality=85&auto=format&fit=max&s=716ce4f57a2d24b6d1da0cce68e82aac",
         "summary": "German model and artist whose bold and dynamic shoots made her one of the biggest stars of 1960s fashion The aspiring model Vera von Lehndorff created “Veruschka” – little Vera – as a memorable alternative persona whose existence was performance art. She used…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Teeny tiny Tracey Emin, the mother of the Moomins and Latvia’s Nazi murders – the week in art",
-        "url": "https://www.theguardian.com/artanddesign/2026/nov/27/tracey-emin-tove-jansson-the-544-the-week-in-art",
-        "published_at": "2026-11-27T12:26:19Z",
-        "image": "https://i.guim.co.uk/img/media/5bb9eb0c36a8d3702eaee7b5ab1f62da0187e4f4/148_503_2304_1843/master/2304.jpg?width=460&quality=85&auto=format&fit=max&s=1818a96fe015f36fd7bb01c51d0567fe",
-        "summary": "Small-scale paintings by the Margate avant garde, a celebration of Tove Jannson, and a homage to psychiatric patients killed by the Third Reich – all in your weekly dispatch Tove Jansson and Her Families Christmas fun starts early with this celebration of the…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "A bakery, a playground, a speaker’s corner … how a former Brussels car garage tore up the art gallery rulebook",
-        "url": "https://www.theguardian.com/artanddesign/2026/nov/27/a-true-city-within-a-city-how-will-brussels-fill-its-colossal-new-culture-palace-kanal",
-        "published_at": "2026-11-27T11:27:04Z",
-        "image": "https://i.guim.co.uk/img/media/8b03c1ccc34a6d08b27cf7e6ef4012aecfe21e5e/0_638_6104_4882/master/6104.jpg?width=460&quality=85&auto=format&fit=max&s=3a9c4c6f82319df651fc1e5c258a637c",
-        "summary": "Repurposing a space previously used for selling Citroëns, the Belgian capital now has its first ever dedicated space for contemporary art. It’s certainly ambitious – but will they be able to fill it? ‘A cathedral of cars” is how the colossal Citroën garage in…"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+        "url": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
+        "published_at": "2026-11-28T09:00:35Z",
+        "image": "https://i.guim.co.uk/img/media/ad5007ee9906a406649c2e1cc26b4b2d2aef75b0/5_0_4670_3736/master/4670.jpg?width=460&quality=85&auto=format&fit=max&s=3b574ca1ee1547c0adb26ec584ef8479",
+        "summary": "A century after her mysterious 11-day disappearance, the Queen of Crime is everywhere. With an exhibition at the British Library, a new Miss Marple novel and a hot young Poirot hitting the screen, how did the novelist become such big business? On the evening…"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -141,119 +150,128 @@
     "politics": [
       {
         "category": "politics",
-        "source": "BBC News · China",
-        "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-        "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T23:02:35Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg",
-        "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+        "source": "The Guardian · China",
+        "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+        "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+        "published_at": "2026-11-29T01:41:18Z",
+        "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ecb243f3b0ec0e6d765c3757f5f45d17",
+        "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected…",
         "region": "china"
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "Millions lose access to benefits and pensions services after 'cyber incident'",
-        "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T20:42:44Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "The Department for Work and Pensions says some of its services were taken offline as a precaution."
+        "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+        "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-28T16:18:15Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
-        "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
-        "published_at": "2026-11-27T19:45:51Z",
-        "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/342_0_3000_2400/master/3000.jpg?width=460&quality=85&auto=format&fit=max&s=2137eb887bbcf3d37d48fddfcb1bb1b0",
-        "summary": "Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties Tell us: have you been affected by the DWP ‘cyber incident’ Benefits and pensions claimants have faced chaos after the system…"
+        "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+        "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+        "published_at": "2026-11-28T16:00:43Z",
+        "image": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/429_0_4201_3361/master/4201.jpg?width=460&quality=85&auto=format&fit=max&s=cc73256692ed8983be2e7c0a119ab0dd",
+        "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Labour row over Rosebank deepens as dozens of MPs warn PM not to block oilfield",
-        "url": "https://www.theguardian.com/politics/2026/nov/27/rosebank-supporting-mps-warn-pm-blocking-the-oilfield-would-mean-lights-out-for-labour-in-scotland",
-        "published_at": "2026-11-27T17:39:10Z",
-        "image": "https://i.guim.co.uk/img/media/5cef95b05dbffa1580f40f77587a802800a4c9ca/481_0_4683_3747/master/4683.jpg?width=460&quality=85&auto=format&fit=max&s=c011cc3e9133c61127eb5346079d5d8c",
-        "summary": "Warning of ‘lights out for Labour in Scotland’ as Burnham faces choice between warring factions over North Sea drilling project Dozens of Labour MPs in favour of Rosebank are putting pressure on the prime minister not to block the North Sea oilfield, warning…"
+        "title": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
+        "url": "https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype",
+        "published_at": "2026-11-28T14:00:41Z",
+        "image": "https://i.guim.co.uk/img/media/16b534f184f9f7555f61d243db056498dd9c043c/56_6_4918_3935/master/4918.jpg?width=460&quality=85&auto=format&fit=max&s=8073eb54b5a9136329d57a353d8bda46",
+        "summary": "Many hopes riding on PM’s promised blueprint and vision statement for the UK – but how far-reaching will it be? With Andy Burnham’s 10-year-plan due in little more than two weeks, the scramble for influence over the UK’s future direction has reached a fever…"
       }
     ],
     "technology": [
       {
         "category": "technology",
-        "source": "BBC News",
-        "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T01:30:50Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "With an official PC version potentially still months away, fans are getting impatient."
+        "source": "The Guardian",
+        "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+        "published_at": "2026-11-28T18:37:22Z",
+        "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=460&quality=85&auto=format&fit=max&s=518007cb11c90477961b16daa34df960",
+        "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few…"
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Tech Now",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T01:00:00Z",
-        "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pq7bs2.jpg",
-        "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
+        "title": "Pensions and benefits services still down after 'cyber incident'",
+        "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-28T16:01:09Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
+        "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
+      },
+      {
+        "category": "technology",
+        "source": "BBC News",
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-28T11:35:34Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+        "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
-        "url": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
-        "published_at": "2026-11-27T17:53:30Z",
-        "image": "https://i.guim.co.uk/img/media/27342db124531d5754148be774d6fe5cd69cbdb3/162_0_3163_2530/master/3163.jpg?width=460&quality=85&auto=format&fit=max&s=005c308cf8c8170ffe9f659b9d2deca7",
-        "summary": "FBI estimates thousands of people identify as members, or recent members, of group linked to indecent images of girls and blackmail It sounds benign: the Com, short for the Community. But crime agencies around the world warn that it is far from that and the…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "The best cordless vacuum cleaners for a spotless home: 10 tried and tested favourites",
-        "url": "https://www.theguardian.com/thefilter/2025/mar/28/best-cordless-vacuum-cleaners-uk",
-        "published_at": "2026-11-27T17:27:25Z",
-        "image": "https://i.guim.co.uk/img/media/3cd59791cb4928edd113f4bb22ac8c5dc4c348df/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=19ec4b20a6b5d8318ba1bce7793d329a",
-        "summary": "Stick vacuums are a convenient alternative to corded designs, but which model wins for overall cleaning prowess? Our expert reveals all • The best robot vacuums • How to make your vacuum last longer Choosing a cordless vacuum is a big decision. Whichever…"
+        "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
+        "published_at": "2026-11-28T10:52:00Z",
+        "image": "https://i.guim.co.uk/img/media/9c0f72972aa5ff583dcf1f4067cbe06973b8aefb/1099_136_2191_1753/master/2191.jpg?width=460&quality=85&auto=format&fit=max&s=ae80639c42b3d09c10e59c8ffd4ac0cd",
+        "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief…"
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-        "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-        "published_at": "2026-11-27T19:30:18Z",
-        "image": "https://i.guim.co.uk/img/media/b2b2564f0b22b48d1db251eafb21a222e021cacd/481_0_7209_5768/master/7209.jpg?width=460&quality=85&auto=format&fit=max&s=1c36321ada3d167745f5e64de8bbdff9",
-        "summary": "The shocking situation in Iowa is a metaphor for much of what is wrong with the United States There’s no way to hide it: the US government just deliberately detonated a poison bomb of lead azide over the state of Iowa when a totally safe alternative was…"
+        "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+        "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+        "published_at": "2026-11-28T16:00:44Z",
+        "image": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=460&quality=85&auto=format&fit=max&s=0975c559019473f22e71f58f22abeaad",
+        "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Labour row over Rosebank deepens as dozens of MPs warn PM not to block oilfield",
-        "url": "https://www.theguardian.com/politics/2026/nov/27/rosebank-supporting-mps-warn-pm-blocking-the-oilfield-would-mean-lights-out-for-labour-in-scotland",
-        "published_at": "2026-11-27T17:39:10Z",
-        "image": "https://i.guim.co.uk/img/media/5cef95b05dbffa1580f40f77587a802800a4c9ca/481_0_4683_3747/master/4683.jpg?width=460&quality=85&auto=format&fit=max&s=c011cc3e9133c61127eb5346079d5d8c",
-        "summary": "Warning of ‘lights out for Labour in Scotland’ as Burnham faces choice between warring factions over North Sea drilling project Dozens of Labour MPs in favour of Rosebank are putting pressure on the prime minister not to block the North Sea oilfield, warning…"
+        "title": "The picture-perfect California beach where visitors keep dying",
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+        "published_at": "2026-11-28T12:00:40Z",
+        "image": "https://i.guim.co.uk/img/media/344d33176ec19707c8d73f267e291c539e373f76/474_0_4640_3714/master/4640.jpg?width=460&quality=85&auto=format&fit=max&s=4d1413fb46db1e5916b82d1d4666699d",
+        "summary": "The deaths of four people and the disappearance of another in six months have raised questions about Panther beach and what can be done to keep people safer Panther state beach in California looks like something out of a dream: it lies among the coastal coves…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Google told to halt Belgium datacentre construction over lack of planning permit",
-        "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-        "published_at": "2026-11-27T17:21:18Z",
-        "image": "https://i.guim.co.uk/img/media/53fa79a19abbefe201798e60613aa1864cc000e7/0_0_3360_2688/master/3360.jpg?width=460&quality=85&auto=format&fit=max&s=9f22bd26d08e1f283f0a6c256d475513",
-        "summary": "Greenpeace publishes report showing tech firm is continuing to build despite planning appeal still unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s…"
+        "title": "Young country diary: Now I know that chalk streams are very, very cool | Polly",
+        "url": "https://www.theguardian.com/environment/2026/nov/28/young-country-diary-now-i-know-that-chalk-streams-are-very-very-cool",
+        "published_at": "2026-11-28T11:00:38Z",
+        "image": "https://i.guim.co.uk/img/media/646d1ab521ef839e745408e5d850243fcdb0c018/0_464_1536_1229/master/1536.jpg?width=460&quality=85&auto=format&fit=max&s=8a4576223a8be784b0a98b8d8c942071",
+        "summary": "Hertfordshire: I’m amazed by how clear and icy (and shallow) the water is, and if I’m lucky I’ll see a brown trout in the gravel We have been learning about ecosystems at school, so I decided to go down to my local chalk stream, part of the River Mimram , in…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "British Gas owner seeks urgent government talks over future of storage facility",
-        "url": "https://www.theguardian.com/business/2026/nov/27/british-gas-owner-seeks-urgent-government-talks-gas-storage-faciity-future",
-        "published_at": "2026-11-27T15:56:31Z",
-        "image": "https://i.guim.co.uk/img/media/bbdd7d495d57e8223070f0d163c45a8bda076516/168_0_4943_3956/master/4943.jpg?width=460&quality=85&auto=format&fit=max&s=2a2c5e92c5d68fd0e6fa8819b0f5d297",
-        "summary": "Centrica boss memo to 400 workers at gas plant off Yorkshire coast says utility doing all it can ‘to save your jobs’ The boss of the British Gas owner Centrica has told hundreds of staff at its largest gas storage facility that he was seeking urgent talks…"
+        "title": "Walking the Wirral Way: winter birdwatching and coastal history on the Dee estuary",
+        "url": "https://www.theguardian.com/travel/2026/nov/28/walking-wirral-way-winter-birdwatching-dee-estuary",
+        "published_at": "2026-11-28T07:00:34Z",
+        "image": "https://i.guim.co.uk/img/media/53cfc0ea0ddaa67771573f4eedcc5a5edf4dffde/136_0_5586_4469/master/5586.jpg?width=460&quality=85&auto=format&fit=max&s=9006f1cae8d98819ffa9ceb445fef32d",
+        "summary": "Once a hive of maritime activity, the estuary is now a haven for wildlife – but you don’t have to be a birder to appreciate its tousled beauty Cheshire’s Hadlow Road is a fine railway station. A redbrick building with a cream signal box and a spick-and-span…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Apollo 17 VIP Site Anaglyph",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+        "published_at": "2026-11-28T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=2015&h=2172&fit=clip",
+        "summary": "Explanation: Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -262,15 +280,6 @@
         "published_at": "2026-11-27T05:05:00Z",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg?w=2023&h=2048&fit=clip",
         "summary": "Explanation: On November 24 , all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase . Known…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Eye in the Sky: The Milky Way over Lençóis",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-        "published_at": "2026-11-26T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=2576&h=2276&fit=clip",
-        "summary": "Explanation: Beauty is in the eye of the beholder. And there is much to behold in today's featured image . The Milky Way shines bright in the sky of Brazil , over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park . We can see…"
       }
     ]
   }
