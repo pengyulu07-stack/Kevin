@@ -84,16 +84,10 @@
       if(!source&&record&&window.AilleursWorkResearch){const found=await window.AilleursWorkResearch.lookup(record,performer,'music');source=found?{...found,scope:'album'}:null;}
       if(current===sequence&&song===title.value.trim()&&performer===artist.value.trim()&&record===(album?.value.trim()||'')){
         show(section,source);
-        if(source&&(!note.value.trim()||note.value===form.dataset.contextDraft)){
-          const first=source.text.split(/(?<=[。.!?])\s+/).filter(Boolean).slice(0,2).join(' ');
-          const prefix=source.scope==='album'?(word('专辑背景：','Album context: ')):'';
-          const suffix=' · Wikipedia';
-          const draft=prefix+first.slice(0,Math.max(0,490-prefix.length-suffix.length))+suffix;
-          note.value=draft;form.dataset.contextDraft=draft;
-        }
       }
     };
-    const schedule=()=>{clearTimeout(timer);++sequence;if(note.value===form.dataset.contextDraft)note.value='';delete form.dataset.contextDraft;show(section,null);timer=setTimeout(()=>void run(),1300);};
+    // Source context belongs in its attributed panel. Never write into the author's note.
+    const schedule=()=>{clearTimeout(timer);++sequence;show(section,null);timer=setTimeout(()=>void run(),1300);};
     title.addEventListener('input',schedule);artist.addEventListener('input',schedule);album?.addEventListener('input',schedule);
     form.addEventListener('daytone:catalog-found',schedule);
     form.addEventListener('daytone:recording-selected',schedule);

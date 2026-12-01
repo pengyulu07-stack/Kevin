@@ -14,7 +14,8 @@
   async function search(title,artist,kind='song',retry=false){
     const key=[kind,normal(title),normal(artist)].join('|');
     if(retry)cache.delete(key);
-    if(cache.has(key))return cache.get(key);
+    const hit=cache.get(key);if(hit&&Date.now()-hit.at<6*60*60*1000)return hit.result;
+    if(hit)cache.delete(key);
     if(pending.has(key))return pending.get(key);
     const task=(async()=>{
       try{
@@ -22,7 +23,7 @@
         const data=response.data;
         if(response.error||!data?.available){let reason=data?.reason;if(!reason&&response.error?.context){try{reason=(await response.error.context.json()).reason;}catch{}}return {available:false,reason:reason||'provider_unavailable',request_id:data?.request_id||'',items:[]};}
         const items=(data.items||[]).filter(item=>/^[\w-]{11}$/.test(item.id)).slice(0,3);
-        const result={available:true,items,reason:data.reason||null,request_id:data.request_id||''};cache.set(key,result);return result;
+        const result={available:true,items,reason:data.reason||null,request_id:data.request_id||''};if(cache.size>=100)cache.delete(cache.keys().next().value);cache.set(key,{at:Date.now(),result});return result;
       }catch{return {available:false,reason:'provider_unavailable',items:[]};}
       finally{pending.delete(key);}
     })();pending.set(key,task);return task;
@@ -63,52 +64,53 @@
       for(const item of rows){
         const card=el('article','publish-video-card'),watch=el('button','publish-video-watch');watch.type='button';watch.setAttribute('aria-label','Preview video: '+item.title);
         const image=el('img');image.src=item.thumbnail||'https://i.ytimg.com/vi/'+item.id+'/mqdefault.jpg';image.alt='';image.loading='lazy';
-        watch.append(image,el('span','','▶'));watch.addEventListener('click',()=>{stage.replaceChildren();window.AilleursVideoPlayer?.mount(stage,[{...item,name:item.title}],{autoplay:true});});
-        const info=el('div'),use=el('button','video-use','Use this video');use.type='button';use.dataset.video=item.url;use.setAttribute('aria-pressed','false');use.addEventListener('click',()=>apply(item));
-        info.append(el('strong','',item.title),el('small','',[item.kind,item.channel].filter(Boolean).join(' · ')),use);card.append(watch,info);cards.append(card);
-      }
-      const chosen=rows.find(row=>row.url===video.value.trim());if(chosen){
-        selectedItem=chosen;none.setAttribute('aria-pressed','false');
-        for(const button of cards.querySelectorAll('.video-use')){const active=button.dataset.video===chosen.url;button.textContent=active?'Selected':'Use this video';button.setAttribute('aria-pressed',String(active));}
-      }
-    };
-    async function run(force=false){
-      clearTimeout(timer);const own=++generation,query=identity();section.hidden=!query.title;
-      if(!query.title)return;
-      retry.disabled=true;form.dataset.videoSearchState='loading';status.textContent='Finding video versions…';
-      const known=query.kind==='song'?(window.AilleursMusicVideos?.find(query.title,query.artist)||[]):[];
-      if(known.length)render(known.map(item=>({...item,title:item.title||item.name,url:item.url||'https://www.youtube.com/watch?v='+item.id})));
-      const result=await search(query.title,query.artist,query.kind,force);
-      if(disposed||own!==generation)return;
-      retry.disabled=false;retry.textContent='Search again';
-      form.dataset.videoSearchState=result.available?'ready':'unavailable';
-      form.dataset.videoSearchReason=result.reason||'';form.dataset.videoSearchRequest=result.request_id||'';
-      if(result.available&&result.items.length){render([...result.items,...known.map(item=>({...item,title:item.title||item.name,url:item.url||'https://www.youtube.com/watch?v='+item.id}))]);if(!video.value)status.textContent='Choose the version you want people to see.';}
-      else if(known.length){status.textContent='These identified versions are available. '+(result.available?'No additional matching videos were found.':messages[result.reason]||messages.provider_unavailable);}
-      else{render([]);status.textContent=result.available?(result.reason==='no_embeddable_videos'?'Matching videos cannot be embedded here. Try another version or add a different link.':'No matching videos found. Check the title and artist, retry, or add a video link.'):messages[result.reason]||messages.provider_unavailable;}
+        watch.append(image,el('span','','▶'));watc…2332 tokens truncated…art() {
+      const token = ++state.token;
+      clearTimeout(state.timer); try { state.player?.destroy(); } catch {} state.player = null;
+      claim(host);
+      stage.replaceChildren(); const frame = document.createElement('iframe');
+      const url = new URL('https://www.youtube-nocookie.com/embed/' + selected.id);
+      url.search = new URLSearchParams({enablejsapi:'1',origin:location.origin,playsinline:'1',rel:'0',autoplay:'1'});
+      if(options.muted)url.searchParams.set('mute','1');
+      frame.src = url.href; frame.title = (selected.name || selected.title || options.title || '') + ' — YouTube';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin'; frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; frame.allowFullscreen = true;
+      host.dataset.videoState='connecting';host.dataset.videoId=selected.id;delete host.dataset.videoError;
+      stage.append(frame); message(tr('正在连接 YouTube…', 'Connecting to YouTube…'));
+      state.timer = setTimeout(() => { if(token === state.token)message(tr('连接较慢。可继续点击播放器，或重试。', 'The connection is taking longer. Try the player or retry.'),true); },15000);
+      try {
+        const YT = await loadAPI(); if(token !== state.token || !host.isConnected) return;
+        state.player = new YT.Player(frame,{events:{
+          onReady: () => { if(token !== state.token)return; clearTimeout(state.timer);host.dataset.videoState='ready';message(''); },
+          onStateChange: event => { if(token !== state.token)return; host.dataset.videoState=String(event.data);host.dispatchEvent(new CustomEvent('ailleurs:video-state',{detail:{id:selected.id,state:event.data}}));if(event.data === 1){clearTimeout(state.timer);message('');claim(host);} },
+          onError: event => { if(token !== state.token)return;clearTimeout(state.timer);host.dataset.videoState='error';host.dataset.videoError=String(event.data);host.dispatchEvent(new CustomEvent('ailleurs:video-error',{detail:{id:selected.id,code:event.data}}));message(errorText(event.data),true); },
+          onAutoplayBlocked: () => { if(token !== state.token)return;clearTimeout(state.timer);message(tr('点击播放器中的播放按钮即可继续。','Press play in the player to continue.')); }
+        }});
+      } catch { if(token === state.token) {clearTimeout(state.timer);message(tr('播放状态暂时无法读取；仍可尝试上方播放器。','Playback status is unavailable; you can still try the player above.'),true);} }
     }
-    function changed(){
-      ++generation;clearTimeout(timer);selectedItem=null;cards.replaceChildren();stage.replaceChildren();
-      if(form.dataset.videoAutoSelection&&video.value===form.dataset.videoAutoSelection)video.value='';
-      delete form.dataset.videoAutoSelection;delete form.dataset.videoDecision;delete form.dataset.videoSearchState;delete form.dataset.videoSearchReason;delete form.dataset.videoSearchRequest;
-      none.setAttribute('aria-pressed','false');section.hidden=!title.value.trim();retry.disabled=false;retry.textContent='Find videos';
-      status.textContent='Confirm the work above to find video versions.';
-      if(form.elements.confirm_video)form.elements.confirm_video.checked=false;
+    function choose(video, play = false) {
+      selected = video;host.dataset.videoId=video.id;host.dataset.videoState='poster';delete host.dataset.videoError; ++state.token; clearTimeout(state.timer); try { state.player?.destroy(); } catch {} state.player = null;
+      heading.textContent = video.name || video.title || options.title || 'Video';
+      credit.textContent = [video.kind,video.channel || video.artist].filter(Boolean).join(' · ');
+      source.href = 'https://www.youtube.com/watch?v=' + video.id;
+      [...choices.children].forEach((button,index) => button.setAttribute('aria-pressed',String(valid[index] === video)));
+      message(''); stage.replaceChildren();
+      if(play) { void start(); return; }
+      const poster = document.createElement('button'); poster.type = 'button'; poster.className = 'music-video-poster'; poster.setAttribute('aria-label',tr('播放完整视频：','Play full video: ') + heading.textContent);
+      const image = document.createElement('img'); image.src = 'https://i.ytimg.com/vi/'+video.id+'/hqdefault.jpg'; image.alt = ''; image.loading = 'lazy';
+      const icon = document.createElement('span'); icon.textContent = '▶'; poster.append(image,icon); poster.addEventListener('click',() => void start()); stage.append(poster);
     }
-    title.addEventListener('input',changed);artist.addEventListener('input',changed);
-    form.addEventListener('daytone:recording-selected',()=>{changed();if(auto)void run();});
-    form.addEventListener('daytone:entry-track-selected',()=>{changed();void run();});
-    form.addEventListener('reset',()=>{changed();section.hidden=true;});
-    retry.addEventListener('click',()=>void run(true));none.addEventListener('click',()=>{++generation;retry.disabled=false;apply(null);});
-    video.addEventListener('input',()=>{if(video.value.trim()){form.dataset.videoDecision='manual';section.hidden=false;}});
-    form.closest('dialog')?.addEventListener('close',()=>{generation++;clearTimeout(timer);retry.disabled=false;});
-    return {search:run,section,destroy(){disposed=true;++generation;}};
+    for(const video of valid) {
+      const button = document.createElement('button');button.type = 'button';
+      const image = document.createElement('img'); image.src = 'https://i.ytimg.com/vi/'+video.id+'/mqdefault.jpg'; image.alt = '';image.loading = 'lazy';
+      const label = document.createElement('span');label.textContent = video.name || video.title;
+      button.append(image,label);button.addEventListener('click',() => choose(video,true)); choices.append(button);
+    }
+    choices.hidden = valid.length < 2; retry.addEventListener('click',() => void start());
+    state.observer = new MutationObserver(() => { if(!host.isConnected || host.closest('dialog:not([open])'))destroy(host); });
+    state.observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
+    choose(selected,Boolean(options.autoplay));
+    return {play:start,destroy:() => destroy(host)};
   }
-  function validate(form){
-    if(form.elements.video_url?.value.trim())return '';
-    if(form.dataset.videoDecision==='none')return '';
-    if(!form.elements.title?.value.trim())return '';
-    return form.dataset.videoSearchState==='loading'?'Video choices are loading. Wait, or choose No video.':'Choose a video above, add a video link, or choose No video.';
-  }
-  window.AilleursVideoSearch={search,mount,validate};
+  function destroy(host) { const state = instances.get(host); if(!state)return; ++state.token;clearTimeout(state.timer);state.observer?.disconnect();try {state.player?.destroy();}catch{}instances.delete(host); }
+  window.AilleursVideoPlayer = { mount, destroy, claim, errorText };
 })();

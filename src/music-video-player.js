@@ -55,20 +55,21 @@
       if(options.muted)url.searchParams.set('mute','1');
       frame.src = url.href; frame.title = (selected.name || selected.title || options.title || '') + ' — YouTube';
       frame.referrerPolicy = 'strict-origin-when-cross-origin'; frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; frame.allowFullscreen = true;
+      host.dataset.videoState='connecting';host.dataset.videoId=selected.id;delete host.dataset.videoError;
       stage.append(frame); message(tr('正在连接 YouTube…', 'Connecting to YouTube…'));
       state.timer = setTimeout(() => { if(token === state.token)message(tr('连接较慢。可继续点击播放器，或重试。', 'The connection is taking longer. Try the player or retry.'),true); },15000);
       try {
         const YT = await loadAPI(); if(token !== state.token || !host.isConnected) return;
         state.player = new YT.Player(frame,{events:{
-          onReady: () => { if(token !== state.token)return; clearTimeout(state.timer); message(''); },
-          onStateChange: event => { if(token !== state.token)return; host.dispatchEvent(new CustomEvent('ailleurs:video-state',{detail:{id:selected.id,state:event.data}}));if(event.data === 1){clearTimeout(state.timer);message('');claim(host);} },
-          onError: event => { if(token !== state.token)return;clearTimeout(state.timer);host.dispatchEvent(new CustomEvent('ailleurs:video-error',{detail:{id:selected.id,code:event.data}}));message(errorText(event.data),true); },
+          onReady: () => { if(token !== state.token)return; clearTimeout(state.timer);host.dataset.videoState='ready';message(''); },
+          onStateChange: event => { if(token !== state.token)return; host.dataset.videoState=String(event.data);host.dispatchEvent(new CustomEvent('ailleurs:video-state',{detail:{id:selected.id,state:event.data}}));if(event.data === 1){clearTimeout(state.timer);message('');claim(host);} },
+          onError: event => { if(token !== state.token)return;clearTimeout(state.timer);host.dataset.videoState='error';host.dataset.videoError=String(event.data);host.dispatchEvent(new CustomEvent('ailleurs:video-error',{detail:{id:selected.id,code:event.data}}));message(errorText(event.data),true); },
           onAutoplayBlocked: () => { if(token !== state.token)return;clearTimeout(state.timer);message(tr('点击播放器中的播放按钮即可继续。','Press play in the player to continue.')); }
         }});
       } catch { if(token === state.token) {clearTimeout(state.timer);message(tr('播放状态暂时无法读取；仍可尝试上方播放器。','Playback status is unavailable; you can still try the player above.'),true);} }
     }
     function choose(video, play = false) {
-      selected = video; ++state.token; clearTimeout(state.timer); try { state.player?.destroy(); } catch {} state.player = null;
+      selected = video;host.dataset.videoId=video.id;host.dataset.videoState='poster';delete host.dataset.videoError; ++state.token; clearTimeout(state.timer); try { state.player?.destroy(); } catch {} state.player = null;
       heading.textContent = video.name || video.title || options.title || 'Video';
       credit.textContent = [video.kind,video.channel || video.artist].filter(Boolean).join(' · ');
       source.href = 'https://www.youtube.com/watch?v=' + video.id;

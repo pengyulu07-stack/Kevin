@@ -4,16 +4,16 @@ import vm from 'node:vm';
 import { stripTypeScriptTypes } from 'node:module';
 import {normal,rankVideos,plainText,providerFailure} from '../supabase/functions/song-video-search/helpers.js';
 const root=new URL('../',import.meta.url);
-let handler;
+let handler,searchCalls=0;
 const env={SUPABASE_URL:'https://test.invalid',SUPABASE_ANON_KEY:'test-publishable',YOUTUBE_API_KEY:'test-placeholder'};
 const mock=async input=>{
   const url=String(input);
   if(url.includes('/auth/v1/user'))return Response.json({id:'test-user'});
-  if(url.includes('/youtube/v3/search'))return Response.json({items:[
+  if(url.includes('/youtube/v3/search')){searchCalls++;await new Promise(resolve=>setTimeout(resolve,5));return Response.json({items:[
     {id:{videoId:'aaaaaaaaaaa'},snippet:{title:'Fitz and The Tantrums - HandClap [Official Video]',channelTitle:'Fitz and The Tantrums'}},
     {id:{videoId:'bbbbbbbbbbb'},snippet:{title:'HandClap karaoke',channelTitle:'Someone'}},
     {id:{videoId:'ccccccccccc'},snippet:{title:'Fitz and The Tantrums - HandClap',channelTitle:'Fitz and The Tantrums'}}
-  ]});
+  ]});}
   if(url.includes('/youtube/v3/videos'))return Response.json({items:[
     {id:'aaaaaaaaaaa',status:{embeddable:true,privacyStatus:'public'},contentDetails:{duration:'PT3M12S'}},
     {id:'bbbbbbbbbbb',status:{embeddable:true,privacyStatus:'public'}},
@@ -25,7 +25,10 @@ const context={Deno:{env:{get:key=>env[key]},serve:fn=>handler=fn},normal,rankVi
 vm.runInNewContext(stripTypeScriptTypes(await fs.readFile(new URL('supabase/functions/song-video-search/index.ts',root),'utf8')).replace(/^import .*\n/,''),context);
 assert.equal((await handler(new Request('https://test.invalid',{method:'POST'}))).status,401);
 const request=()=>new Request('https://test.invalid',{method:'POST',headers:{Authorization:'Bearer test-user','Content-Type':'application/json'},body:JSON.stringify({title:'HandClap',artist:'Fitz and The Tantrums'})});
-const result=await (await handler(request())).json();
+const parallel=await Promise.all([handler(request()),handler(request())]);
+const result=await parallel[0].json();const other=await parallel[1].json();
+assert.equal(searchCalls,1,'parallel identical searches should make one provider request');assert.notEqual(result.request_id,other.request_id);
+assert.equal(other.deduplicated,true);
 assert.equal(result.available,true);assert.equal(result.items.length,1);assert.equal(result.items[0].id,'aaaaaaaaaaa');assert.equal(result.items[0].duration,'PT3M12S');
 delete env.YOUTUBE_API_KEY;
 assert.equal((await (await handler(request())).json()).reason,'unconfigured');

@@ -1,6 +1,7 @@
 import { normal, rankVideos, plainText, providerFailure } from './helpers.js';
 const headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'authorization, x-client-info, apikey, content-type','Content-Type':'application/json; charset=utf-8'};
-const cache=new Map<string,{at:number,items:unknown[]}>();
+const cache=new Map<string,{at:number,result:any}>();
+const inFlight=new Map<string,Promise<any>>();
 const limits=new Map<string,{at:number,count:number}>();
 const reply=(data:unknown,status=200)=>new Response(JSON.stringify(data),{status,headers});
 Deno.serve(async(request:Request)=>{
@@ -27,28 +28,40 @@ Deno.serve(async(request:Request)=>{
   const key=Deno.env.get('YOUTUBE_API_KEY');
   if(!key)return respond({available:false,reason:'unconfigured',items:[]});
   const cacheKey=kind+'|'+normal(title)+'|'+normal(artist),cached=cache.get(cacheKey);
-  if(cached&&Date.now()-cached.at<6*60*60*1000)return respond({available:true,items:cached.items,cached:true});
+  if(cached&&Date.now()-cached.at<6*60*60*1000)return respond({...cached.result,cached:true});
+  if(cached)cache.delete(cacheKey);
+  const existing=inFlight.get(cacheKey);
+  if(existing)return respond({...await existing,deduplicated:true});
   const quota=limits.get(uid),now=Date.now();
   if(quota&&now-quota.at<60000&&quota.count>=12)return respond({available:false,reason:'rate_limited',items:[]});
   limits.set(uid,quota&&now-quota.at<60000?{at:quota.at,count:quota.count+1}:{at:now,count:1});
+  const task=(async()=>{
   try{
     const url=new URL('https://www.googleapis.com/youtube/v3/search');
     url.search=new URLSearchParams({part:'snippet',q:[title,artist,kind==='album'?'full album':'official'].filter(Boolean).join(' '),type:'video',videoEmbeddable:'true',videoSyndicated:'true',maxResults:'12',safeSearch:'moderate',key}).toString();
     const response=await fetch(url,{signal:AbortSignal.timeout(8000)});
-    if(!response.ok){const failure=await response.json().catch(()=>({}));return respond({available:false,reason:providerFailure(failure),items:[]});}
+    if(!response.ok){const failure=await response.json().catch(()=>({}));return ({available:false,reason:providerFailure(failure),items:[]});}
     const data=await response.json();
     const found=(data.items||[]).filter((item:any)=>/^[\w-]{11}$/.test(item.id?.videoId||'')).map((item:any)=>({id:item.id.videoId,title:plainText(item.snippet?.title),channel:plainText(item.snippet?.channelTitle),thumbnail:'https://i.ytimg.com/vi/'+item.id.videoId+'/mqdefault.jpg',url:'https://www.youtube.com/watch?v='+item.id.videoId}));
     let rows=found;
     if(found.length){
       const details=new URL('https://www.googleapis.com/youtube/v3/videos');details.search=new URLSearchParams({part:'status,contentDetails',id:found.map((item:any)=>item.id).join(','),key}).toString();
       const status=await fetch(details,{signal:AbortSignal.timeout(6000)});
-      if(!status.ok)return respond({available:false,reason:providerFailure(await status.json().catch(()=>({}))),items:[]});
+      if(!status.ok)return ({available:false,reason:providerFailure(await status.json().catch(()=>({}))),items:[]});
       const body=await status.json(),allowed=new Map((body.items||[]).filter((item:any)=>item.status?.embeddable&&item.status?.privacyStatus==='public').map((item:any)=>[item.id,item.contentDetails?.duration||'']));
       rows=found.filter((item:any)=>allowed.has(item.id)).map((item:any)=>({...item,duration:allowed.get(item.id)}));
     }
     const items=rankVideos(rows,title,artist,kind);
     if(cache.size>300)cache.delete(cache.keys().next().value!);
-    cache.set(cacheKey,{at:now,items});
-    return respond({available:true,items,reason:items.length?null:found.length&&!rows.length?'no_embeddable_videos':'no_matching_videos'});
-  }catch{return respond({available:false,reason:'provider_unavailable',items:[]});}
+    
+    return ({available:true,items,reason:items.length?null:found.length&&!rows.length?'no_embeddable_videos':'no_matching_videos'});
+  }catch{return ({available:false,reason:'provider_unavailable',items:[]});}
+  })();
+  inFlight.set(cacheKey,task);
+  try{
+    const result=await task;
+    if(result.available)cache.set(cacheKey,{at:Date.now(),result});
+    return respond(result);
+  }finally{inFlight.delete(cacheKey);}
+
 });
