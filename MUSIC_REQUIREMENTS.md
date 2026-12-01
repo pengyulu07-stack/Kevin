@@ -44,3 +44,9 @@ Final public-origin correction: localhost rejected licensed videos that played o
 ## 1 December extension
 
 The comprehensive cultural-space request adds the independent design/content registries, 120/1200/120 targets, prototype comparison and full end-to-end acceptance without replacing this ledger. See RESEARCH_PROTOCOL.md and FEATURE_ACCEPTANCE.md. Dec 1 confirms 光辉岁月 recording search works in a narrow real check; general YouTube remains blocked (v5 authenticated log: unconfigured). Song/Album implementation must not be called fully accepted until selected video persistence, editing, cross-user and mobile playback pass.
+
+## Current correction after server configuration, 1 December
+
+The missing-key statements above are dated historical observations. User saved the server secret; v7 real searches and native playback now work in tested positive cases. September song and Vespertine album selected URLs/identities were saved, read back, refreshed and played; temporary posts and events removed. September also played cross-account and at 390px. 光辉岁月 generated nonpreset candidates and played. All three MM..FOOD preset videos started. General acceptance is still partial, with 27 planned cases not run plus remaining per-case gates. TEST_RESULTS.md is authoritative for exact limits.
+
+The visual/document extension remains mandatory alongside the existing 120/1200/120 research targets: >=1000 qualified distinct theme plans; sourced feature model; five actual previews and versioned independent per-share themes; work-relevant rights-cleared dynamic media; legal reader/research document systems with page attribution; >=20 works per domain and five actual rendered designs each. See AGENTS.md, RESEARCH_PROTOCOL.md and FEATURE_ACCEPTANCE.md. No broad visual rebuild or finished corpus is claimed for this YouTube repair phase.
