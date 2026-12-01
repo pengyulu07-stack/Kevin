@@ -18,7 +18,7 @@
   }
   function claim(owner) {
     document.querySelectorAll('audio,video').forEach(media => { if (media !== owner) media.pause(); });
-    for (const [host, item] of instances) if (host !== owner) { try { item.player?.pauseVideo(); } catch {} }
+    for (const [host, item] of instances) if (host !== owner) item.pause?.();
     window.dispatchEvent(new CustomEvent('ailleurs:media-play', {detail:{owner}}));
   }
   document.addEventListener('play', event => { if (event.target.matches?.('audio,video')) claim(event.target); }, true);
@@ -64,7 +64,7 @@
           onReady: () => { if(token !== state.token)return; clearTimeout(state.timer);host.dataset.videoState='ready';message(''); },
           onStateChange: event => { if(token !== state.token)return; host.dataset.videoState=String(event.data);host.dispatchEvent(new CustomEvent('ailleurs:video-state',{detail:{id:selected.id,state:event.data}}));if(event.data === 1){clearTimeout(state.timer);message('');claim(host);} },
           onError: event => { if(token !== state.token)return;clearTimeout(state.timer);host.dataset.videoState='error';host.dataset.videoError=String(event.data);host.dispatchEvent(new CustomEvent('ailleurs:video-error',{detail:{id:selected.id,code:event.data}}));message(errorText(event.data),true); },
-          onAutoplayBlocked: () => { if(token !== state.token)return;clearTimeout(state.timer);message(tr('点击播放器中的播放按钮即可继续。','Press play in the player to continue.')); }
+          onAutoplayBlocked: () => { if(token !== state.token)return;clearTimeout(state.timer);host.dataset.videoState='blocked';host.dispatchEvent(new CustomEvent('ailleurs:video-autoplay-blocked',{detail:{id:selected.id}}));message(tr('点击播放器中的播放按钮即可继续。','Press play in the player to continue.')); }
         }});
       } catch { if(token === state.token) {clearTimeout(state.timer);message(tr('播放状态暂时无法读取；仍可尝试上方播放器。','Playback status is unavailable; you can still try the player above.'),true);} }
     }
@@ -86,12 +86,21 @@
       const label = document.createElement('span');label.textContent = video.name || video.title;
       button.append(image,label);button.addEventListener('click',() => choose(video,true)); choices.append(button);
     }
+    function pause(){
+      clearTimeout(state.timer);
+      if(state.player){try{state.player.pauseVideo();}catch{}}
+      else choose(selected,false); // Cancel connecting iframe before it can autoplay.
+      host.dataset.videoState='paused';
+    }
+    const resume=()=>{if(state.player){claim(host);try{state.player.playVideo();}catch{void start();}}else void start();};
+    state.pause=pause;
     choices.hidden = valid.length < 2; retry.addEventListener('click',() => void start());
     state.observer = new MutationObserver(() => { if(!host.isConnected || host.closest('dialog:not([open])'))destroy(host); });
     state.observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
     choose(selected,Boolean(options.autoplay));
-    return {play:start,destroy:() => destroy(host)};
+    return {play:start,pause,resume,destroy:() => destroy(host)};
   }
   function destroy(host) { const state = instances.get(host); if(!state)return; ++state.token;clearTimeout(state.timer);state.observer?.disconnect();try {state.player?.destroy();}catch{}instances.delete(host); }
-  window.AilleursVideoPlayer = { mount, destroy, claim, errorText };
+  function pauseAll(){document.querySelectorAll('audio,video').forEach(media=>media.pause());for(const state of instances.values())state.pause?.();}
+  window.AilleursVideoPlayer = { mount, destroy, claim, pauseAll, errorText };
 })();

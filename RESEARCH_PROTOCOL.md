@@ -4,7 +4,7 @@ Authority: 2026-12-01 user specification, earlier confirmed requests and MUSIC_R
 
 ## Questions and gates
 
-1. Can a person identify a recording/release, select a genuine video and share a playable work? Resolve this before a large page rebuild.
+1. Can a person identify a recording/release, select a genuine video and share a playable work? Retain these acceptance gates while independently advancing research and real comparison prototypes, per the latest user instruction; no large replacement of live pages without evidence.
 2. Which information helps someone decide to explore, listen/read/look, understand or contribute? Compare alternatives against these tasks, not aesthetic trends.
 3. Which sources can legally and reliably supply each field, image, critical perspective or link?
 

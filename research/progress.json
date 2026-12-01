@@ -9,10 +9,10 @@
     "art": 1
   },
   "content_by_domain": {
-    "film": 1,
-    "music": 3,
-    "books": 1,
-    "art": 1
+    "film": 2,
+    "music": 4,
+    "books": 4,
+    "art": 2
   },
   "targets": {
     "design_per_domain": 30,

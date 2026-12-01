@@ -1,0 +1,86 @@
+[
+  {
+    "id": "DOC-MUNSELL-1919",
+    "title": "A Color Notation",
+    "author": "Albert Henry Munsell; introduction by H. E. Clifford",
+    "url": "https://commons.wikimedia.org/wiki/File:Albert_Henry_Munsell_-_A_Color_Notation.pdf",
+    "format": "PDF",
+    "rights": "Public-domain US historical work; author died 1918; original 1919 US edition. Commons marks PD-US-expired. No assertion that every modern edition is PD.",
+    "intended_use": {
+      "reader": "full_original_scan_external",
+      "research": "local_text_extraction_and_page_citation"
+    },
+    "availability": "web_PDF_text_opened136pages; local_GET429_stopped; screenshots_timeout; no_local_hash_verified",
+    "reading_depth": "title_contents_and_selected_pages_only",
+    "page_citations": [
+      {
+        "label": "Color qualities, printed pp.18-21",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Albert_Henry_Munsell_-_A_Color_Notation.pdf#page=24"
+      },
+      {
+        "label": "Color harmony, printed pp.85-89",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Albert_Henry_Munsell_-_A_Color_Notation.pdf#page=97"
+      }
+    ]
+  },
+  {
+    "id": "DOC-FEELING-COLOUR-2025",
+    "title": "Feeling Colour: Chromatic Embodiment in Film Culture, 1950s–1960s",
+    "author": "Bregt Lameris",
+    "url": "https://www.openbookpublishers.com/books/10.11647/obp.0380",
+    "format": "PDF",
+    "rights": "CC BY-NC 4.0 text; third-party image rights differ. Commercial service ingestion needs separate review.",
+    "intended_use": {
+      "reader": "publisher_full_ebook_and_chapter_links",
+      "research": "noncommercial_text_only_if_file_accessible; no processed text yet"
+    },
+    "availability": "publisher_metadata_and_TOC_opened; PDF GET405; no bypass",
+    "reading_depth": "publisher_metadata_TOC_only_not_book",
+    "page_citations": []
+  },
+  {
+    "id": "DOC-INTRO-ART-2016",
+    "title": "Introduction to Art: Design, Context, and Meaning",
+    "author": "Pamela Sachant; Peggy Blood; Jeffery LeMieux; Rita Tekippe",
+    "url": "https://oer.galileo.usg.edu/arts-textbooks/3/",
+    "format": "PDF + HTML",
+    "rights": "CC BY-SA4 original text; incorporated ND/special-permission/other images excluded. Derivatives require attribution/share-alike.",
+    "intended_use": {
+      "reader": "full_publisher_HTML; two_PDF_parts_external",
+      "research": "HTML section citations; bulk PDF blocked by local25MB limit"
+    },
+    "availability": "publisher_and_chapter_HTML_opened; Part1 ContentLength109755618 exceeds25MB",
+    "reading_depth": "chapter2_introduction_and_selected_sections_only",
+    "page_citations": []
+  },
+  {
+    "id": "DOC-KLEE-1988",
+    "title": "Paul Klee: The Berggruen Klee Collection in The Metropolitan Museum of Art",
+    "author": "Sabine Rewald",
+    "url": "https://www.metmuseum.org/met-publications/paul-klee-the-berggruen-klee-collection-in-the-metropolitan-museum-of-art",
+    "format": "sample / library",
+    "rights": "Publisher page provides Read sample and library route; no full-file or republication license established",
+    "intended_use": {
+      "reader": "external_sample_and_library",
+      "research": "metadata_links_only; no full-book ingestion"
+    },
+    "availability": "publisher_page_opened; sample only",
+    "reading_depth": "publisher_metadata_description_only",
+    "page_citations": []
+  },
+  {
+    "id": "DOC-MET-ACQUISITIONS-1985",
+    "title": "Notable Acquisitions, 1984–1985",
+    "author": "The Metropolitan Museum of Art; foreword Philippe de Montebello",
+    "url": "https://www.metmuseum.org/met-publications/notable-acquisitions-1984-1985",
+    "format": "PDF",
+    "rights": "Free download for limited noncommercial educational/personal use under Met terms; not CC0 book content",
+    "intended_use": {
+      "reader": "external_full_pdf_publisher_link",
+      "research": "local personal reading and short own-word notes; no bulk public text corpus"
+    },
+    "availability": "publisher_full_download_verified; local_read_only_request_approval_timeout_not_executed",
+    "reading_depth": "publisher_foreword_only_not_book",
+    "page_citations": []
+  }
+]

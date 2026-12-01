@@ -140,7 +140,7 @@
     details.append(links);return details;
   }
   function playerFor(url){const player=typeof musicEmbed==='function'?musicEmbed(url):null;if(player){player.classList.add('listen-player');if(player.tagName==='IFRAME')player.loading='eager';}return player;}
-  function canPlayHere(song){return Boolean(song?.previewUrl || song?.audio_path || (song?.source_url && playerFor(song.source_url)) || (song?.video_url && playerFor(song.video_url)));}
+  function canPlayHere(song){return Boolean(song?.previewUrl || song?.audio_path || (song?.source_url && playerFor(song.source_url)) || (song?.video_url && playerFor(song.video_url)) || (window.AilleursMusicPlayback&&song?.title&&song?.artist));}
   function actionLabel(song){return (canPlayHere(song)?'Play ':'Find ') + String(song?.title||'song');}
   function updateQueueControls(){
     const active=Boolean(queue),position=dock.querySelector('#player-dock-position');
@@ -203,6 +203,15 @@
     const playbackRequest=++playbackGeneration;
     const title=String(song?.title||'').trim(),artist=String(song?.artist||'').trim();if(!title)return;
     if(!fromQueue)queue=null;
+    // A normal Play action resolves the recording's full video. Preview controls
+    // opt in explicitly; an attached member video is retained by resolve().
+    if(window.AilleursMusicPlayback && song.playback_mode!=='preview' && !song.audio_path){
+      const area=node('div','music-auto-listen');
+      openDock({...song,previewUrl:''},area);dock.classList.add('video');
+      const work=song.video_url?{id:song.id,title:song.title,artist:song.artist,video_url:song.video_url,source_url:song.source_url}:song;
+      window.AilleursMusicPlayback.mount(area,work,{autoplay:true,continuous:Boolean(fromQueue),onEnded(){if(playbackRequest===playbackGeneration&&queue)advance(1);}});
+      return;
+    }
     if(song.previewUrl){
       try{const url=new URL(song.previewUrl);if(url.protocol!=='https:'||!/(^|\.)(itunes\.apple\.com|mzstatic\.com)$/.test(url.hostname))throw Error();
         const audio=node('audio','listen-player');audio.controls=true;audio.preload='none';audio.src=url.href;

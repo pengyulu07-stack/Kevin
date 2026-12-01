@@ -33,3 +33,11 @@ B-TEST-002 is partially resolved with two clearly marked temporary public shares
 Two catalog-cover uploads from removed test shares remain orphaned in Storage; connector has no object removal tool. Use supported authenticated Storage API/owner management workflow after verifying exact paths; do not delete storage.objects through SQL. No unrelated member data was removed.
 
 The 120/1200/120 research targets, 1000 qualified visual themes, 80-work five-theme benchmark, document research/intake and full cultural contribution system remain unfulfilled. These are scope/work gates, not credential blockers.
+
+## B-PHASE2 — actual provider and acceptance limits
+
+Met generic search returned HTTP410 in the network-enabled exact test; no invented results. Baseline object436535 remains reviewed metadata. New generic art/film uses Wikidata identity candidates with strict supported type gate and per-file Commons rights; broad real-provider coverage pending. Some legitimate subtypes may be rejected until evidenced mappings are added.
+
+Document intake: original Munsell selected PDF pages were read in web reader; local GET429 stopped. OBP chapter GET405 stopped. Art textbook PDF exceeds25MiB intake cap. Met reading-only request approval timed out before execution; it was not a safety rejection and no bypass was attempted. Browser/local-source prototype work continues.
+
+Full autonomous specialist research, semantic document retrieval, GIF controls, cloud theme publish/isolation and qualified 1000-plan/80-work acceptance remain open. Local prototype snapshots are not public multi-user theme persistence. See VISUAL_TEST_RESULTS.md for executed subset and limitations.

@@ -28,3 +28,11 @@ Use identical content: one single, one album, one film, one book with multiple e
 ## Scope still to audit
 
 All rooms and routes; dynamic Library rows; upload/edit forms; sticky social actions; source/gallery controls; collections, notifications, account and privacy; news; empty/loading/error states; keyboard and reduced motion. Each region must answer purpose, user, position, visibility, size, click outcome and alternatives. No claim that all controls have been tested.
+
+## First actual comparison prototype, 1 December evening
+
+atelier.html and work-view.html now render eight works across four domains with independent appearance and structure selectors. Three IA bodies are actual pages, not wireframe labels: editorial gives a continuous image/introduction spread, work route pairs recognition and action, research retains adjacent text/source columns on desktop and stacks at small widths. Persistent note/save/adjust actions stay reachable. All five visual families have complete page renders and single-plan view, not just palette swatches.
+
+Actual checks: appearance and structure switching; fixed/cover/feature modes; true cover pixel extraction and explicit no-image fallback; local note/design restore; real new Apple release → tracks → five renders. A 320px overflow was found and fixed, then 40 work/theme combinations checked. No participant task winner or conversion improvement is declared. The ordinary site's current route and paper calendar remain intact; a small Preferences entry opens the comparison. Reading Table connects five verified document resources with sample/full and reading/processing distinctions.
+
+Historical findings above about missing key and auto-filled member notes are resolved as recorded in TEST_RESULTS.md; remaining all-room and navigation audit continues.

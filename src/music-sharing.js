@@ -53,6 +53,11 @@
     if(song.share_type!=='album')return;
     const data=sanitize(song.catalog_data),rows=data.tracks||[];if(!rows.length)return;
     const area=el('section','shared-album-tracks'),heading=el('h3','','Tracks');area.append(heading);
+    if(window.AilleursMusicPlayback){
+      const entryIndex=Math.max(0,rows.findIndex(track=>track.id===data.entryTrackId));
+      const comments=host.querySelector('.comment-section');if(comments)comments.before(area);else host.append(area);
+      window.AilleursMusicPlayback.mount(area,{...song,tracks:rows},{startIndex:entryIndex});return;
+    }
     const play=track=>window.DaytoneListen?.open({id:song.id+'-'+track.id,title:track.title,artist:track.artist||song.artist,album:song.title,previewUrl:track.previewUrl,source_url:track.source_url,catalogCover:songCoverUrl(song),nickname:song.nickname});
     const entry=rows.find(x=>x.id===data.entryTrackId);if(entry){const button=el('button','album-entry-play','▶ Start with '+entry.title);button.type='button';button.addEventListener('click',()=>play(entry));area.append(button);}
     const list=(tracks,start)=>{const ol=el('ol');ol.start=start;for(const track of tracks){const li=el('li'),button=el('button','album-track-preview',track.title);button.type='button';button.setAttribute('aria-label','Preview '+track.title);button.addEventListener('click',()=>play(track));li.append(button);ol.append(li);}return ol;};

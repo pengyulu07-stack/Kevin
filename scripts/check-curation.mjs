@@ -1,0 +1,16 @@
+import fs from 'node:fs/promises';import vm from 'node:vm';import assert from 'node:assert/strict';
+const calls=[],window={};let phase='music';
+const response=data=>({ok:true,json:async()=>data});
+const fetch=async input=>{const url=new URL(String(input));calls.push(url.href);
+ if(url.hostname==='itunes.apple.com'&&url.pathname==='/search')return response({results:[{collectionId:1,collectionName:'Songs Of A Lost World',artistName:'The Cure',releaseDate:'2024-11-01',collectionViewUrl:'https://music.apple.com/album/1',artworkUrl100:'https://is1-ssl.mzstatic.com/x/100x100bb.jpg'},{collectionId:2,collectionName:'Random album',artistName:'Someone else'}]});
+ if(url.hostname==='itunes.apple.com')return response({results:[{kind:'song',trackId:11,trackName:'Alone',artistName:'The Cure',trackViewUrl:'https://music.apple.com/song/11',previewUrl:'https://audio-ssl.itunes.apple.com/x.m4a'}]});
+ if(url.hostname==='openlibrary.org')return response({key:'/works/WRONG',title:'Wrong identity'});
+ if(url.pathname.includes('Special:EntityData'))return response({entities:{Q1:{claims:{P31:[{mainsnak:{datavalue:{value:{id:'Q5'}}}}]}}}});
+ if(url.searchParams.get('prop')==='imageinfo')return response({query:{pages:{1:{imageinfo:[{url:'https://upload.wikimedia.org/x.jpg',descriptionurl:'https://commons.wikimedia.org/wiki/File:x',extmetadata:{LicenseShortName:{value:phase==='rights'?'All rights reserved':'CC BY 4.0'},Artist:{value:'<b>Named artist</b>'},LicenseUrl:{value:'https://creativecommons.org/licenses/by/4.0/'}}}]}}}});
+ return response({search:[]});};
+vm.runInNewContext(await fs.readFile(new URL('../src/curation.js',import.meta.url),'utf8'),{window,fetch,URL,URLSearchParams,AbortSignal});const c=window.AilleursCuration;
+const items=await c.identify('music','Songs Of A Lost World The Cure');assert.equal(items.length,1,'Unrelated album must not enter candidates');const work=await c.resolve(items[0]);assert.equal(work.providerId,'1');assert.equal(work.tracks[0].title,'Alone');assert.equal(work.features.length,0,'No fabricated music features');assert(work.pipeline.some(s=>s.state==='human_review_required'));
+await assert.rejects(()=>c.resolve({id:'OL1W',provider:'openlibrary',domain:'books',title:'Book',source:'https://openlibrary.org/works/OL1W'}),/标识不一致/);
+await assert.rejects(()=>c.resolve({id:'Q1',provider:'wikidata',domain:'film',title:'Person',source:'https://www.wikidata.org/wiki/Q1'}),/不能核实/);
+phase='rights';assert.equal(await c.commonsFile('x','https://www.wikidata.org/wiki/Q2'),null,'Unlicensed image must not be shown');phase='allowed';const asset=await c.commonsFile('x','https://www.wikidata.org/wiki/Q2');assert.equal(asset.rights,'CC BY 4.0');assert(!asset.credit.includes('<b>'));assert.equal(asset.relation,'exact entity P18');
+console.log('PASS: provider candidate relevance; exact identity confirmation; no invented features; visible research gap; wrong type/identity rejection; item-license gate and attribution. Mock network, real browser provider tests recorded separately.');

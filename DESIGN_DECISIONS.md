@@ -31,3 +31,19 @@ Evidence: actual Vespertine composer populated Your note with a disambiguation l
 ## D-YT-004 — do not silently substitute failed videos
 
 Actual September candidate B2mmDEv0OEk was returned after API checks yet failed native player 150. The user can preview another candidate; the selected aqZxIL4YE2I persisted and played for another account and at 390px. Retain visible native error and explicit user version choice. API response cannot certify region/rights playback; do not auto-publish the first candidate or replace a user's saved choice silently. General catalog language/version distinction remains a known improvement.
+
+## D-VIS-001 — compare composition separately from information structure
+
+Evidence VR-003 PLOS experiment limits and VR-001/002/019/020 historical/graphic sources in research/visual-reading-2026-12-01.md; current IA hypotheses. Choice: actual iframe rendering with appearance and IA as independent controls, five complete family previews plus single-plan inspection. No palette-only success claim. First eight works expose image/no-image and edition differences. Implementation atelier.html, src/atelier*, work-view.html, src/work-view.js, visual-engine.js. Recorded 40 desktop and 40 320px renders; no human winner yet.
+
+## D-VIS-002 — no invented cover in the image-free case
+
+Actual Pride comparison initially repeated the same large title in a fabricated cover block and the page heading. This consumed space without helping identify an edition. Changed to one title axis with an accent rule; retained source/version evidence. Temple Gardens remains without downloaded image because the institution restricts it. Root image-source URLs were checked; an incorrect Caligari MoMA object URL was rejected and replaced with the actual preservation event page.
+
+## D-MUSIC-005 — lazy per-track queue instead of full-album-only support
+
+Official IFrame state/error/autoplay documentation plus explicit latest user requirement. Shared controller binds stable track identity and searches only on play/advance. Saved video is immutable unless user explicitly edits; unrequested observed live/cover/remaster/language tags stop automatic choice, not secretly rewrite a recording. Native error stops; natural played→ended advances once; other preview frames pause. This is title-label evidence, not acoustic fingerprinting. Local boundary tests pass; production outcome separate.
+
+## D-DOC-003 — expose actual reader resources, not an imaginary corpus
+
+Publisher/full PDF/sample metadata and Munsell selected PDF pages are documented in DOCUMENT_RESEARCH_EVIDENCE.jsonl. Reading Table now shows five resources with rights, access and reading-depth distinctions; Klee remains sample, OBP PDF failure explicit, Munsell edition corrected to actual1919 title page. Local intake gates exist but no provider file passed full local intake. No PDF, extracted full text or third-party image is published in this change.

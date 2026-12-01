@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "status": "research_prototype",
+  "works": [
+    {
+      "id": "mmfood",
+      "domain": "music",
+      "kind": "album",
+      "title": "MM..FOOD (Deluxe Edition)",
+      "creator": "MF DOOM",
+      "date": "2004",
+      "provider": "apple",
+      "providerId": "1558162066",
+      "source": "https://music.apple.com/us/album/mm-food-deluxe-edition/1558162066",
+      "lead": "食物成为整张唱片的组织语言。",
+      "note": "食物并不只是曲名里的玩笑：它连接了对白采样、日常故事和双关表达。Jason Jägel 的封面绘画又把这些线索变成密集的场景。先听一首，再沿曲目和署名资料回看整张唱片；原版、豪华版与周年发行仍需分别辨认。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/8f/de/558fdee2-8da6-99f6-692c-0660234318c6/433.jpg/400x400bb.jpg",
+        "credit": "Apple Music · 仅作目录封面展示",
+        "rights": "catalog_display",
+        "source": "https://music.apple.com/us/album/mm-food-deluxe-edition/1558162066",
+        "relation": "selected release cover"
+      },
+      "tracks": [
+        {
+          "id": "1558162078",
+          "title": "Beef Rap",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/ae/1d/6cae1dd3-d58c-0d90-8df2-473939f045d4/mzaf_4547267923410458947.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/beef-rap/1558162066?i=1558162078&uo=4"
+        },
+        {
+          "id": "1558162299",
+          "title": "Hoe Cakes",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/c2/1d/12c21d8a-35bb-2f77-f1f7-a45dedc51a52/mzaf_2872159786249667551.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/hoe-cakes/1558162066?i=1558162299&uo=4"
+        },
+        {
+          "id": "1558162311",
+          "title": "Potholderz (feat. Count Bass D)",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/82/82/0f8282cc-21cf-e83e-9903-5c830b234b05/mzaf_1739589818803448760.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/potholderz-feat-count-bass-d/1558162066?i=1558162311&uo=4"
+        },
+        {
+          "id": "1558162316",
+          "title": "One Beer",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/4f/02/014f026f-fdcc-4462-8fc5-35a1b57ead32/mzaf_7651793924851250311.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/one-beer/1558162066?i=1558162316&uo=4"
+        },
+        {
+          "id": "1558162319",
+          "title": "Deep Fried Frenz",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/2e/e9/b02ee98f-9057-97b7-9cd8-b70397a15ae1/mzaf_17318132378639074261.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/deep-fried-frenz/1558162066?i=1558162319&uo=4"
+        },
+        {
+          "id": "1558162568",
+          "title": "Poo-Putt Platter",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/3a/7a/fe3a7aba-582e-d085-8086-611e6f00d84d/mzaf_17616270574091757650.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/poo-putt-platter/1558162066?i=1558162568&uo=4"
+        },
+        {
+          "id": "1558162578",
+          "title": "Fillet-O-Rapper",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/3d/31/cb3d31e0-5d75-e839-c637-17cc91be9666/mzaf_16064974348603532850.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/fillet-o-rapper/1558162066?i=1558162578&uo=4"
+        },
+        {
+          "id": "1558162588",
+          "title": "Gumbo",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/e6/b9/70e6b95f-8a1f-66bb-7e5e-6119e1cdd871/mzaf_14363723133044989903.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/gumbo/1558162066?i=1558162588&uo=4"
+        },
+        {
+          "id": "1558162590",
+          "title": "Fig Leaf Bi-Carbonate",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/95/3f/70953f8b-6caf-807a-d7ab-4a99f5f18540/mzaf_14012937943574836925.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/fig-leaf-bi-carbonate/1558162066?i=1558162590&uo=4"
+        },
+        {
+          "id": "1558162595",
+          "title": "Kon Karne",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/d1/c2/d1d1c2e4-0643-69fe-4eef-6e590c81dbe3/mzaf_5419670487232630923.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/kon-karne/1558162066?i=1558162595&uo=4"
+        },
+        {
+          "id": "1558162896",
+          "title": "Guinnesses (feat. Angelika & 4ize)",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/5f/00/955f0024-ec63-ad08-f1b5-3be98ab3b272/mzaf_17267225555557946497.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/guinnesses-feat-angelika-4ize/1558162066?i=1558162896&uo=4"
+        },
+        {
+          "id": "1558162902",
+          "title": "Kon Queso",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/62/30/f16230d1-4ffa-5577-c053-0b4f259c6390/mzaf_13305726607300017879.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/kon-queso/1558162066?i=1558162902&uo=4"
+        },
+        {
+          "id": "1558162904",
+          "title": "Rapp Snitch Knishes (feat. Mr Fantastik)",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/e9/39/9ae93999-e2bd-86da-e16c-e8cc5e3b3caf/mzaf_7894803920667820167.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/rapp-snitch-knishes-feat-mr-fantastik/1558162066?i=1558162904&uo=4"
+        },
+        {
+          "id": "1558162908",
+          "title": "Vomitspit",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/2a/79/3c2a7941-015c-15e3-78c3-11fa340d0f8c/mzaf_16635217796004621421.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/vomitspit/1558162066?i=1558162908&uo=4"
+        },
+        {
+          "id": "1558163328",
+          "title": "Kookies",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/1d/f9/8c1df988-85f0-f200-a8c4-c0aa710ec570/mzaf_10525365690063935434.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/kookies/1558162066?i=1558163328&uo=4"
+        },
+        {
+          "id": "1558163474",
+          "title": "Hoe Cakes (Jake One Remix)",
+          "artist": "MF DOOM",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/90/bf/cb90bf7e-cf4f-bc27-e242-e7972f87b1c5/mzaf_12910313351983388095.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/hoe-cakes-jake-one-remix/1558162066?i=1558163474&uo=4"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Apple Music · 发行与曲目",
+          "url": "https://music.apple.com/us/album/mm-food-deluxe-edition/1558162066",
+          "kind": "catalog",
+          "reading": "catalog_checked"
+        },
+        {
+          "title": "Rhymesayers · 二十周年发行",
+          "url": "https://rhymesayers.com/blogs/news/celebrating-20-years-of-mf-dooms-mm-food",
+          "kind": "primary",
+          "reading": "existing_project_reference"
+        }
+      ],
+      "features": [
+        {
+          "key": "fragmented",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.65,
+          "source": "https://rhymesayers.com/blogs/news/celebrating-20-years-of-mf-dooms-mm-food"
+        },
+        {
+          "key": "geometric",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.65,
+          "source": "https://rhymesayers.com/blogs/news/celebrating-20-years-of-mf-dooms-mm-food"
+        }
+      ]
+    },
+    {
+      "id": "vespertine",
+      "domain": "music",
+      "kind": "album",
+      "title": "Vespertine",
+      "creator": "Björk",
+      "date": "2001",
+      "provider": "apple",
+      "providerId": "20920260",
+      "source": "https://music.apple.com/us/album/vespertine/20920260",
+      "lead": "细小的声音，建立亲密的尺度。",
+      "note": "Björk 在这张唱片中使用竖琴、钢片琴、弦乐与定制八音盒，也把纸牌、冰块等细小声音纳入节拍。与前作 Homogenic 相比，作品转向更亲密的表达。这种差异为观看与聆听提供线索，并不能自动决定你应当喜欢哪种颜色。",
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/d6/28/32d62861-0e24-2111-d3ed-3b54f23083d5/081227607265.jpg/592x592bb.webp",
+        "credit": "Apple Music · 仅作目录封面展示",
+        "rights": "catalog_display",
+        "source": "https://music.apple.com/us/album/vespertine/20920260",
+        "relation": "selected release cover"
+      },
+      "tracks": [
+        {
+          "id": "20920267",
+          "title": "Hidden Place",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/d2/28/a9d2289a-96c7-5c5f-c2af-1ae378dabda0/mzaf_16682265255260732607.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/hidden-place/20920260?i=20920267&uo=4"
+        },
+        {
+          "id": "20920271",
+          "title": "Cocoon",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/b3/eb/09b3ebf2-5fa0-6bef-3315-963cb53819a0/mzaf_308381991948468198.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/cocoon/20920260?i=20920271&uo=4"
+        },
+        {
+          "id": "20920281",
+          "title": "It's Not Up to You",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/8f/31/dd8f31b4-5d8a-4d90-e212-2c89d934ae02/mzaf_4963661389856105225.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/its-not-up-to-you/20920260?i=20920281&uo=4"
+        },
+        {
+          "id": "20920285",
+          "title": "Undo",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/8d/f9/4c8df949-2223-7820-5ef6-9abf4f9ed379/mzaf_8602029987037386843.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/undo/20920260?i=20920285&uo=4"
+        },
+        {
+          "id": "20920290",
+          "title": "Pagan Poetry",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/67/8a/67678ad9-f8f0-5dc2-67b6-ecda24c2b3c8/mzaf_13130523085148599654.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/pagan-poetry/20920260?i=20920290&uo=4"
+        },
+        {
+          "id": "20920304",
+          "title": "Frosti",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/00/d3/6200d3d6-4dee-4866-6d30-608996cf147f/mzaf_9833396470382591510.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/frosti/20920260?i=20920304&uo=4"
+        },
+        {
+          "id": "20920316",
+          "title": "Aurora",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/88/28/ed88280c-6041-a0aa-8e35-e1cebfc1477b/mzaf_11649919895160109935.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/aurora/20920260?i=20920316&uo=4"
+        },
+        {
+          "id": "20920324",
+          "title": "An Echo, a Stain",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/0b/7c/0a0b7cba-0d1a-f621-2249-87a474853b6f/mzaf_8814338114365394555.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/an-echo-a-stain/20920260?i=20920324&uo=4"
+        },
+        {
+          "id": "20920341",
+          "title": "Sun In My Mouth",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/a1/8d/76a18d98-99a9-9a90-79e6-87f9b31498f1/mzaf_15923761799029317045.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/sun-in-my-mouth/20920260?i=20920341&uo=4"
+        },
+        {
+          "id": "20920348",
+          "title": "Heirloom",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/f2/10/46f21028-a58d-db11-b802-1774db3b12a1/mzaf_1532453227391282645.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/heirloom/20920260?i=20920348&uo=4"
+        },
+        {
+          "id": "20920355",
+          "title": "Harm of Will",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/32/d8/4e32d8b9-79aa-29ed-de28-bdc0a2f235be/mzaf_14610698407278541475.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/harm-of-will/20920260?i=20920355&uo=4"
+        },
+        {
+          "id": "20920362",
+          "title": "Unison",
+          "artist": "Björk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/85/b2/e685b250-d01b-b65a-12aa-e35fda17396b/mzaf_691768318757759363.plus.aac.p.m4a",
+          "source_url": "https://music.apple.com/us/album/unison/20920260?i=20920362&uo=4"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Apple Music · 发行与曲目",
+          "url": "https://music.apple.com/us/album/vespertine/20920260",
+          "kind": "catalog",
+          "reading": "catalog_checked"
+        },
+        {
+          "title": "Vespertine · 有署名来源的概述",
+          "url": "https://en.wikipedia.org/wiki/Vespertine_(album)",
+          "kind": "context",
+          "reading": "intro_checked_previous_run"
+        }
+      ],
+      "features": [
+        {
+          "key": "intimate",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.65,
+          "source": "https://en.wikipedia.org/wiki/Vespertine_(album)"
+        },
+        {
+          "key": "textual",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.65,
+          "source": "https://en.wikipedia.org/wiki/Vespertine_(album)"
+        }
+      ]
+    },
+    {
+      "id": "tampopo",
+      "domain": "film",
+      "kind": "film",
+      "title": "Tampopo",
+      "creator": "Juzo Itami",
+      "date": "1985",
+      "provider": "criterion",
+      "providerId": "28880",
+      "source": "https://www.criterion.com/films/28880-tampopo",
+      "lead": "一碗面，让不同人的故事在这里相遇。",
+      "note": "伊丹十三把一家拉面店的学习与转变，和围绕食物展开的短段故事放在一起。它既关注手艺与规矩，也让食欲、欲望和人的关系互相照见。Criterion 的发行资料与 Ping Zhu 对后期封面创作的讲述，是两种不同的进入方式；后者不能充当原始电影海报。",
+      "sources": [
+        {
+          "title": "Criterion · 作品与版本",
+          "url": "https://www.criterion.com/films/28880-tampopo",
+          "kind": "primary",
+          "reading": "metadata_sections_checked"
+        }
+      ],
+      "features": [
+        {
+          "key": "fragmented",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.55,
+          "source": "https://www.criterion.com/films/28880-tampopo"
+        }
+      ]
+    },
+    {
+      "id": "caligari",
+      "domain": "film",
+      "kind": "film",
+      "title": "The Cabinet of Dr. Caligari",
+      "creator": "Robert Wiene",
+      "date": "1920",
+      "provider": "manual_review",
+      "providerId": "caligari-1920",
+      "source": "https://www.moma.org/calendar/events/540",
+      "lead": "空间也可以成为不安的叙述者。",
+      "note": "Robert Wiene 的 1920 年默片以歪斜的布景和强烈明暗关系构成不稳定的空间。MoMA 的修复放映资料特别提到着色：今天看到的版本与修复选择，会影响我们对画面的认识。观察空间如何参与叙述时，也应保留版本这条线索。",
+      "sources": [
+        {
+          "title": "MoMA · 电影与修复放映资料",
+          "url": "https://www.moma.org/calendar/events/540",
+          "kind": "primary",
+          "reading": "official_event_text_checked"
+        }
+      ],
+      "features": [
+        {
+          "key": "geometric",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.5,
+          "source": "https://www.moma.org/calendar/events/540"
+        }
+      ]
+    },
+    {
+      "id": "pride",
+      "domain": "books",
+      "kind": "book",
+      "title": "Pride and Prejudice",
+      "creator": "Jane Austen",
+      "date": "1813",
+      "provider": "openlibrary",
+      "providerId": "OL66554W",
+      "source": "https://openlibrary.org/works/OL66554W/Pride_and_Prejudice",
+      "lead": "人物之间的距离，也存在于一句话的转折里。",
+      "note": "Jane Austen 的小说在 1813 年由 T. Egerton 以三卷本出版。Jane Austen’s House 保存的初版本后来很可能重新装订过：物件现在的皮面外观，并不能直接代表 1813 年读者看到的封面。原作、出版版和手中这本书的经历，可以分别阅读。",
+      "sources": [
+        {
+          "title": "Jane Austen’s House · 1813 初版",
+          "url": "https://janeaustens.house/object/pride-and-prejudice-first-edition/",
+          "kind": "primary",
+          "reading": "institution_object_text_checked"
+        },
+        {
+          "title": "Open Library · 原作与版本",
+          "url": "https://openlibrary.org/works/OL66554W/Pride_and_Prejudice",
+          "kind": "catalog",
+          "reading": "sections_checked"
+        },
+        {
+          "title": "Project Gutenberg · 电子书版本",
+          "url": "https://www.gutenberg.org/ebooks/1342",
+          "kind": "reader",
+          "reading": "link_pending_recheck"
+        }
+      ],
+      "features": [
+        {
+          "key": "textual",
+          "value": true,
+          "assertion": "fact",
+          "confidence": 1,
+          "source": "https://openlibrary.org/works/OL66554W/Pride_and_Prejudice"
+        }
+      ]
+    },
+    {
+      "id": "dorian",
+      "domain": "books",
+      "kind": "book",
+      "title": "The Picture of Dorian Gray",
+      "creator": "Oscar Wilde",
+      "date": "1890 / 1891",
+      "provider": "gutenberg",
+      "providerId": "174",
+      "source": "https://www.gutenberg.org/ebooks/174",
+      "lead": "画像留在画面里，时间留在阅读里。",
+      "note": "1890 年的杂志文本与 1891 年二十章的单行本，不是完全相同的阅读对象。Rosenbach 的阅读项目把版本与章节明确列出。沿着画像、秘密与自我观看的问题进入小说时，先知道自己读的是哪一个版本，比把两者压成一个年份更有帮助。",
+      "sources": [
+        {
+          "title": "The Rosenbach · 1890 与 1891 版本",
+          "url": "https://www.rosenbach.org/programs/biblioventures-the-picture-of-dorian-gray",
+          "kind": "institutional",
+          "reading": "description_and_schedule_checked"
+        },
+        {
+          "title": "Project Gutenberg · 电子书资料",
+          "url": "https://www.gutenberg.org/ebooks/174",
+          "kind": "reader",
+          "reading": "link_pending_recheck"
+        }
+      ],
+      "features": [
+        {
+          "key": "textual",
+          "value": true,
+          "assertion": "fact",
+          "confidence": 1,
+          "source": "https://www.rosenbach.org/programs/biblioventures-the-picture-of-dorian-gray"
+        },
+        {
+          "key": "intimate",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.4,
+          "source": "https://www.rosenbach.org/programs/biblioventures-the-picture-of-dorian-gray"
+        }
+      ]
+    },
+    {
+      "id": "wheatfield",
+      "domain": "art",
+      "kind": "artwork",
+      "title": "Wheat Field with Cypresses",
+      "creator": "Vincent van Gogh",
+      "date": "1889",
+      "provider": "met",
+      "providerId": "436535",
+      "source": "https://www.metmuseum.org/art/collection/search/436535",
+      "lead": "风的方向，可以先从笔触里寻找。",
+      "note": "这件 1889 年的油画现藏于大都会博物馆，画布尺寸为 73.2 × 93.4 厘米。天空、丝柏与麦田的笔触方向构成不同的运动关系。先完整观看，再放大局部；馆藏来源、媒介和尺寸提供事实坐标，笔触带来的感受则保留给观看者。",
+      "image": {
+        "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+        "credit": "The Metropolitan Museum of Art · CC0",
+        "rights": "CC0",
+        "source": "https://www.metmuseum.org/art/collection/search/436535",
+        "relation": "institution exact object 436535"
+      },
+      "sources": [
+        {
+          "title": "The Met · 作品、媒介与来源",
+          "url": "https://www.metmuseum.org/art/collection/search/436535",
+          "kind": "primary",
+          "reading": "object_metadata_checked"
+        }
+      ],
+      "features": [
+        {
+          "key": "painterly",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.75,
+          "source": "https://www.metmuseum.org/art/collection/search/436535"
+        }
+      ]
+    },
+    {
+      "id": "klee",
+      "domain": "art",
+      "kind": "artwork",
+      "title": "Temple Gardens",
+      "creator": "Paul Klee",
+      "date": "1920",
+      "provider": "met",
+      "providerId": "484870",
+      "source": "https://www.metmuseum.org/art/collection/search/484870",
+      "lead": "形状排列成一座可以慢慢阅读的花园。",
+      "note": "Paul Klee 在 1920 年以水粉和墨在三张纸上完成这件作品。博物馆关于纸张裁切与重新排列的解释带有“可能”的限定；这种不确定性应被保留。原作页面未开放图像下载，因此这里提供资料与图录样本入口，不以其他作品的图片代替。",
+      "sources": [
+        {
+          "title": "The Met · Temple Gardens",
+          "url": "https://www.metmuseum.org/art/collection/search/484870",
+          "kind": "primary",
+          "reading": "object_text_checked"
+        },
+        {
+          "title": "The Met · Berggruen Klee 图录（样本）",
+          "url": "https://www.metmuseum.org/met-publications/paul-klee-the-berggruen-klee-collection-in-the-metropolitan-museum-of-art",
+          "kind": "document",
+          "reading": "publisher_metadata_checked"
+        }
+      ],
+      "features": [
+        {
+          "key": "geometric",
+          "value": true,
+          "assertion": "interpretation",
+          "confidence": 0.5,
+          "source": "https://www.metmuseum.org/art/collection/search/484870"
+        }
+      ]
+    }
+  ]
+}

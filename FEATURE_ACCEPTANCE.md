@@ -12,10 +12,10 @@ Updated 2026-12-01. Status vocabulary: not_started, research, design, implemente
 | YT-06 | Refresh, relogin, another user/device play the same saved choice | production_tested (partial) | Both reloads play; September another account/browser and 390px play. Relogin and physical-device tests still open |
 | YT-07 | Configuration/quota/network/auth/no-match/non-embed/invalid-video visible | local_tested (partial) | Mock error mapping and native player errors; production failure states need independent checks |
 | YT-08 | Thirty representative nonpreset cases | production_tested (incomplete) | Two partial positive cases, one negative-search pass, 27 not run; supplemental 光辉岁月 and preset regression excluded from count |
-| YT-09 | System recommendations use same full flow, gaps resolved | not_started | Five old album gaps and per-song matching still open; old 25/30 album playback is historical |
+| YT-09 | System recommendations use same full flow, gaps resolved | local_tested (partial) | Shared lazy track-search/queue integrated into editorial, member albums and Play; natural END, errors and saved-choice behavior tested with mocks; production queue checks pending |
 | SHARE-01 | Song vs album identity and explicit entry-track distinction | production_tested (partial) | Real Vespertine album release, 12 tracks, whole-album video saved; optional entry-track change/save remains unverified |
 | SHARE-02 | Edit/delete/likes/comments preserve ownership, video and references | local_tested (partial) | RLS rollback test; real cross-user negative and synchronization tests outstanding |
-| IA-01 | Compare actual magazine/work-centered/research prototypes | research | Same works/tasks at 1440, 768, 390 and 320 CSS px; keyboard, reduced-motion, scroll/click cost |
+| IA-01 | Compare actual magazine/work-centered/research prototypes | local_tested (partial) | Real three-structure/fixed-cover-feature prototype; 40 desktop and 40 320px renders; participant task/keyboard/zoom/cost checks open |
 | SRC-01 | Rights-aware metadata ingestion with stable provider identity | implemented | Initial Met adapter; no automatic canonical merge or public publication |
 | SRC-02 | 120 cultural content sources incl. Chinese/independent/scholarly diversity | research | Source quality + rights checked individually, domain counts enforced |
 | RES-01 | 120 design objects and 1200 independent observations | research | Strict validator plus human evidence review; count alone insufficient |
@@ -31,13 +31,13 @@ A video found by the API may be unavailable for the viewer's region or rights. V
 | ID | Gate | Current status | Required proof |
 |---|---|---|---|
 | VIS-01 | Stable interaction language plus work-driven visual families | research | Primary visual/historical references; no copied UI system or cover color on every control |
-| VIS-02 | 1000 distinct qualified token plans | not_started | Family review, semantic roles/type/shape/density/image/motion, duplicate rejection, contrast and responsive gates; parameter count alone fails |
+| VIS-02 | 1000 distinct qualified token plans | implemented (five candidates, zero qualified) | Family review, semantic roles/type/shape/density/image/motion, duplicate rejection, contrast and responsive gates; parameter count alone fails |
 | VIS-03 | Sourced feature model and five diverse recommendations | design | Fact/inference/user flags and confidence; missing features not invented; initial weights calibrated experimentally |
-| VIS-04 | Real desktop/mobile theme choice, default, adjustments and per-share snapshot | not_started | Publish/reload/cross-user independence; algorithm upgrades preserve old published snapshots |
+| VIS-04 | Real desktop/mobile theme choice, default, adjustments and per-share snapshot | local_tested (local draft only) | Publish/reload/cross-user independence; algorithm upgrades preserve old published snapshots |
 | ASSET-01 | Work-triggered relevant, rights-cleared dynamic media | research | Work relation and item rights for each asset; no unrelated stock mood images or fixed assets per theme |
 | ASSET-02 | GIF/upload/reduced-motion safety and lifecycle | design | Types, bytes, decode/malware/privacy/delete/moderation/rights; pause/static fallback/performance testing |
-| DOC-01 | Reader ebook vs research document registries | research | Publisher permission, version/ISBN/DOI, actual file/completeness; third-party images separate |
-| DOC-02 | Rights-gated document parsing/retrieval with page attribution | not_started | Actual PDF text/OCR/TOC/pages and cited claims; no full-book-reading claim from abstract or filename |
-| VIS-05 | 20 works in each domain × five rendered recommendations | not_started | 80 works/400 real renders, current/fixed/cover-color/new comparisons, desktop/mobile/task/performance/a11y results |
+| DOC-01 | Reader ebook vs research document registries | implemented (five reviewed samples) | Publisher permission, version/ISBN/DOI, actual file/completeness; third-party images separate |
+| DOC-02 | Rights-gated document parsing/retrieval with page attribution | local_tested (fixture; provider intake blocked) | Actual PDF text/OCR/TOC/pages and cited claims; no full-book-reading claim from abstract or filename |
+| VIS-05 | 20 works in each domain × five rendered recommendations | local_tested (eight-work subset) | 80 works/400 real renders, current/fixed/cover-color/new comparisons, desktop/mobile/task/performance/a11y results |
 
 New deliverables remain required: VISUAL_DESIGN_RESEARCH.md, VISUAL_THEME_REGISTRY.json, VISUAL_MATCHING_SPEC.md, VISUAL_ASSET_REGISTRY.jsonl, DOCUMENT_SOURCE_REGISTRY.csv, DOCUMENT_RESEARCH_EVIDENCE.jsonl, VISUAL_BENCHMARKS.md, VISUAL_TEST_RESULTS.md. None may be called complete merely because its scaffold exists. Prior 120 design objects / 1200 observations / 120 content sources stay independent gates.

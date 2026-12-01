@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-01",
+  "status": "partial_local_tested",
+  "registered_books": 5,
+  "evidence_records": 7,
+  "full_books_read": 0,
+  "actual_local_source_intakes_passed": 0,
+  "page_reference_example": {
+    "document_id": "DOC-MUNSELL-1919",
+    "source": "actual web PDF",
+    "pdf_pages_total": 136,
+    "selected_pdf_pages": [
+      7,
+      13,
+      24,
+      25,
+      97,
+      98,
+      100,
+      104
+    ],
+    "not_claimed": [
+      "local checksum",
+      "full chapter reading",
+      "full book reading",
+      "visual screenshot review"
+    ]
+  },
+  "test_command": "bundled Python scripts/check-document-intake.py",
+  "test_result": "PASS local generated fixture and rights/security boundaries only",
+  "blockers": [
+    {
+      "document_id": "DOC-MUNSELL-1919",
+      "reason": "HTTP429; stopped; no workaround"
+    },
+    {
+      "document_id": "DOC-FEELING-COLOUR-2025",
+      "reason": "HTTP405; no chapter body obtained"
+    },
+    {
+      "document_id": "DOC-INTRO-ART-2016",
+      "reason": "Part1 109755618bytes exceeds25MiB; readable official HTML available"
+    },
+    {
+      "document_id": "DOC-MET-ACQUISITIONS-1985",
+      "reason": "Automatic permission approval review timed out before network execution; not a safety judgment"
+    }
+  ],
+  "publication_boundary": "metadata, own-word notes and source links only; exclude local-only/ from public release"
+}

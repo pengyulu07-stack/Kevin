@@ -6,6 +6,8 @@ AILLEURS is the existing cultural project, formerly named DAYTONE in implementat
 
 ## Current development and verification
 
+Interactive comparison: [Atelier](atelier.html). Eight baseline works × five real family pages, independent fixed/image-color/feature and editorial/work/research comparisons, plus sample-external provider lookup. These are working research prototypes, not 1000 qualified themes or a complete automated research system. See VISUAL_MATCHING_SPEC.md and VISUAL_TEST_RESULTS.md.
+
 Start every continuation with MUSIC_REQUIREMENTS.md, RESEARCH_PROTOCOL.md, FEATURE_ACCEPTANCE.md, BLOCKERS.md, TEST_RESULTS.md and DESIGN_DECISIONS.md. The 1 December user specification preserves earlier confirmed requirements. The 120 design objects / 1200 evidence records and separate 120 content sources are final targets, not current counts. Run `python3 scripts/check-research.py`; `--acceptance` must continue to fail until all final thresholds are actually met.
 
 The user saved YOUTUBE_API_KEY on 1 December; real nonpreset September and Vespertine searches, selected-video publication, database readback, refresh and native playback were verified. September also played in another account/browser and at 390px; 光辉岁月 returned new candidates and played. General YouTube acceptance remains partial: 30-case coverage, relogin, physical-device and version/exception gates are not all passed. MM..FOOD presets remain a separate regression baseline. See TEST_RESULTS.md and research/youtube-production-runs-20261201.jsonl. No server credential belongs in public/config.js or this repository.

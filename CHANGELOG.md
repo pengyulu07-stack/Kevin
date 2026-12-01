@@ -28,3 +28,13 @@ Research text and intake implementation versioned in d0123fc20acdea17a2265b28eab
 Production gate caught a failed f9d8951 release: one transferred script was truncated although local tests and Pages passed. Only that file's blob differed from local across nine files. Replaced it using independently verified Git blob SHA and cache-busted 20261201c in repair commit 14c30b7e76bd3bae641f30e08b798b4e18050b20. No source feature rollback or secret changes. Browser recheck pending.
 
 Repair verification: Pages 46617079687 succeeded; actual 20261201c asset loaded, real Vespertine candidates and native PLAYING returned, authored note preserved and correct attributed album context displayed. Negative search message verified; all three MM..FOOD presets started this turn. See structured production runs, not just deployment status.
+
+## 2026-12-01 evening — operable visual/IA study, lazy track playback and document resources
+
+- Added Atelier/work renderer using eight actually identified works, five distinct provisional families and independent fixed/image-extraction/feature × editorial/work/research controls; real compact previews and single-plan inspection.
+- Sourced features with fact/interpretation/user and confidence, contrast gate, explicit extraction fallback, full local snapshot/restore, private local notes, static image validation and image-off control. No public theme migration or 1000-theme acceptance claim.
+- Unified per-track lazy YouTube queue integrated into system albums, member albums and ordinary Play. Preserved MM..FOOD presets and saved URL; native error stops, natural END advances once, preview frames pause each other. Local mock checks; production queue verification pending.
+- Added 21 independent specialist visual-reading notes (separate from original1200), five document registrations/seven evidence records with actual Munsell page citations, five actual Reading Table cards; no full book/PDF/image redistribution.
+- Real browser40 desktop and40 320px render checks; fixed observed338px mobile overflow, removed duplicated invented cover-title block; local notebook/theme restoration and nonpreset new-release metadata-to-five-pages flow verified.
+- Added six reviewed primary/institutional/publisher content sources and conservative link-only rights records; original corpus targets unchanged. Source access/reading limits retained.
+- Publication not yet recorded at this entry; remote intervening583082f changes only news-feed.json and must be preserved. Local screenshot binaries remain local.

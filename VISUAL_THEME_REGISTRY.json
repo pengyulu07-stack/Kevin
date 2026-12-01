@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "target": 1000,
+  "qualified_count": 0,
+  "status": "five_families_under_review",
+  "families": [
+    {
+      "id": "imprint",
+      "version": 1,
+      "name": "书页与留白",
+      "status": "candidate",
+      "colors": {
+        "focus": "#005fcc",
+        "control": "#202124",
+        "onControl": "#ffffff",
+        "error": "#ad2424",
+        "background": "#f4f1e9",
+        "surface": "#fffdf8",
+        "text": "#242322",
+        "muted": "#59564f",
+        "accent": "#8d3328",
+        "line": "#8d8980"
+      },
+      "colorRatio": "background 72 / image 20 / accent 8; task-dependent, provisional",
+      "typography": {
+        "heading": "Georgia, \"Songti SC\", serif",
+        "body": "system-ui, sans-serif",
+        "scale": 1.28
+      },
+      "shape": "square",
+      "density": "spacious",
+      "composition": "offset-spread",
+      "texture": "paper",
+      "motion": {
+        "duration": 180,
+        "curve": "cubic-bezier(.2,.7,.2,1)",
+        "intensity": "low",
+        "reducedMotion": "none"
+      },
+      "traits": [
+        "textual",
+        "intimate"
+      ],
+      "fit": "Only when supported by sourced work features or explicit user preference.",
+      "exclude": "No decorative transformations of source artworks; never rotate reading text or controls.",
+      "research": [
+        "https://www.moma.org/collection/works/7292"
+      ],
+      "validation": {
+        "contrast": "computed at runtime and in tests",
+        "responsive": "pending actual browser study",
+        "humanReview": "not_qualified"
+      }
+    },
+    {
+      "id": "cut-paper",
+      "version": 1,
+      "name": "切片与节奏",
+      "status": "candidate",
+      "colors": {
+        "focus": "#005fcc",
+        "control": "#202124",
+        "onControl": "#ffffff",
+        "error": "#ad2424",
+        "background": "#272724",
+        "surface": "#34342f",
+        "text": "#fff9e9",
+        "muted": "#d1cabc",
+        "accent": "#ffb17e",
+        "line": "#9b998d"
+      },
+      "colorRatio": "background 72 / image 20 / accent 8; task-dependent, provisional",
+      "typography": {
+        "heading": "Impact, \"Arial Narrow\", sans-serif",
+        "body": "system-ui, sans-serif",
+        "scale": 1.45
+      },
+      "shape": "cut",
+      "density": "compact",
+      "composition": "collage",
+      "texture": "halftone",
+      "motion": {
+        "duration": 180,
+        "curve": "cubic-bezier(.2,.7,.2,1)",
+        "intensity": "low",
+        "reducedMotion": "none"
+      },
+      "traits": [
+        "fragmented",
+        "geometric"
+      ],
+      "fit": "Only when supported by sourced work features or explicit user preference.",
+      "exclude": "No decorative transformations of source artworks; never rotate reading text or controls.",
+      "research": [
+        "https://www.cooperhewitt.org/art-of-noise-resources/"
+      ],
+      "validation": {
+        "contrast": "computed at runtime and in tests",
+        "responsive": "pending actual browser study",
+        "humanReview": "not_qualified"
+      }
+    },
+    {
+      "id": "night-screen",
+      "version": 1,
+      "name": "银幕与暗场",
+      "status": "candidate",
+      "colors": {
+        "focus": "#005fcc",
+        "control": "#202124",
+        "onControl": "#ffffff",
+        "error": "#ad2424",
+        "background": "#111a20",
+        "surface": "#1e2a32",
+        "text": "#faf8f0",
+        "muted": "#c4cdd1",
+        "accent": "#efbb6e",
+        "line": "#8c9ba3"
+      },
+      "colorRatio": "background 72 / image 20 / accent 8; task-dependent, provisional",
+      "typography": {
+        "heading": "Helvetica, Arial, sans-serif",
+        "body": "system-ui, sans-serif",
+        "scale": 1.5
+      },
+      "shape": "soft",
+      "density": "spacious",
+      "composition": "cinematic",
+      "texture": "none",
+      "motion": {
+        "duration": 180,
+        "curve": "cubic-bezier(.2,.7,.2,1)",
+        "intensity": "low",
+        "reducedMotion": "none"
+      },
+      "traits": [
+        "photographic",
+        "intimate"
+      ],
+      "fit": "Only when supported by sourced work features or explicit user preference.",
+      "exclude": "No decorative transformations of source artworks; never rotate reading text or controls.",
+      "research": [
+        "https://www.moma.org/calendar/events/540"
+      ],
+      "validation": {
+        "contrast": "computed at runtime and in tests",
+        "responsive": "pending actual browser study",
+        "humanReview": "not_qualified"
+      }
+    },
+    {
+      "id": "margin-notes",
+      "version": 1,
+      "name": "页边与证据",
+      "status": "candidate",
+      "colors": {
+        "focus": "#005fcc",
+        "control": "#202124",
+        "onControl": "#ffffff",
+        "error": "#ad2424",
+        "background": "#e9edf0",
+        "surface": "#fafcfd",
+        "text": "#142d40",
+        "muted": "#415969",
+        "accent": "#80302b",
+        "line": "#718494"
+      },
+      "colorRatio": "background 72 / image 20 / accent 8; task-dependent, provisional",
+      "typography": {
+        "heading": "Georgia, \"Songti SC\", serif",
+        "body": "system-ui, sans-serif",
+        "scale": 1.22
+      },
+      "shape": "ruled",
+      "density": "dense",
+      "composition": "marginalia",
+      "texture": "ruled",
+      "motion": {
+        "duration": 180,
+        "curve": "cubic-bezier(.2,.7,.2,1)",
+        "intensity": "low",
+        "reducedMotion": "none"
+      },
+      "traits": [
+        "textual",
+        "geometric"
+      ],
+      "fit": "Only when supported by sourced work features or explicit user preference.",
+      "exclude": "No decorative transformations of source artworks; never rotate reading text or controls.",
+      "research": [
+        "https://openlibrary.org/works/OL66554W/Pride_and_Prejudice"
+      ],
+      "validation": {
+        "contrast": "computed at runtime and in tests",
+        "responsive": "pending actual browser study",
+        "humanReview": "not_qualified"
+      }
+    },
+    {
+      "id": "gallery",
+      "version": 1,
+      "name": "展墙与色域",
+      "status": "candidate",
+      "colors": {
+        "focus": "#005fcc",
+        "control": "#202124",
+        "onControl": "#ffffff",
+        "error": "#ad2424",
+        "background": "#fbfbf8",
+        "surface": "#f0f1eb",
+        "text": "#1b2621",
+        "muted": "#526057",
+        "accent": "#164b91",
+        "line": "#78867d"
+      },
+      "colorRatio": "background 72 / image 20 / accent 8; task-dependent, provisional",
+      "typography": {
+        "heading": "\"Trebuchet MS\", Arial, sans-serif",
+        "body": "system-ui, sans-serif",
+        "scale": 1.32
+      },
+      "shape": "square",
+      "density": "spacious",
+      "composition": "gallery",
+      "texture": "none",
+      "motion": {
+        "duration": 180,
+        "curve": "cubic-bezier(.2,.7,.2,1)",
+        "intensity": "low",
+        "reducedMotion": "none"
+      },
+      "traits": [
+        "painterly",
+        "geometric"
+      ],
+      "fit": "Only when supported by sourced work features or explicit user preference.",
+      "exclude": "No decorative transformations of source artworks; never rotate reading text or controls.",
+      "research": [
+        "https://www.metmuseum.org/art/collection/search/436535"
+      ],
+      "validation": {
+        "contrast": "computed at runtime and in tests",
+        "responsive": "pending actual browser study",
+        "humanReview": "not_qualified"
+      }
+    }
+  ]
+}

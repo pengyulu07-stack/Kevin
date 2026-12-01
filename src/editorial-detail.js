@@ -252,6 +252,10 @@
       if (album) paragraph(about, [album.releaseDate?.slice(0, 4), album.primaryGenreName, album.trackCount && album.trackCount + ' ' + t('首曲目', 'tracks')].filter(Boolean).join(' · '), 'editorial-meta');
       const songs = (data.results || []).filter(item => item.wrapperType === 'track' && String(item.collectionId) === albumId).sort((a, b) => (a.discNumber || 0) - (b.discNumber || 0) || (a.trackNumber || 0) - (b.trackNumber || 0));
       if (!songs.length) { paragraph(tracks, t('目录暂未返回曲目。', 'The catalog has no track listing.')); return; }
+      if(window.AilleursMusicPlayback){
+        window.AilleursMusicPlayback.mount(tracks,{title:titleOnly(print),artist:print.artist,share_type:'album',release_id:albumId,source_url:print.source,tracks:songs});
+        return;
+      }
       const list = make('ol', 'editorial-track-list');
       const audio = make('audio', 'editorial-audio'); audio.preload = 'none';
       const player = make('div', 'editorial-preview-player'); player.hidden = true;
