@@ -69,6 +69,7 @@
     const update=()=>{
       const album=form.elements.share_type.value==='album';form.dataset.shareType=album?'album':'song';
       document.getElementById('dialog-title').textContent=album?'Share an album':'Share a song';
+      form.querySelector('.dialog-intro').textContent=album?'Enter an album, choose its release.':'Enter a song, choose a recording.';
       form.elements.title.closest('label').firstChild.textContent=album?'Album title':'Song title';form.elements.title.placeholder=album?'An album for today':'A song for today';
       form.elements.album.closest('label').hidden=album;if(album)form.elements.album.value=form.elements.title.value;
       document.getElementById('submit-song').textContent=album?'Publish album':'Publish song';

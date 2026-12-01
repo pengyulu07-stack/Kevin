@@ -3,8 +3,8 @@
   const pending=new Map(),cache=new Map();
   const normal=value=>window.AilleursMusicSearch?.normal(value)||String(value||'').normalize('NFKC').toLowerCase().trim();
   const messages={
-    unconfigured:'Video search is temporarily unavailable. Retry or add a video link.',
-    invalid_configuration:'Video search is temporarily unavailable. Retry or add a video link.',
+    unconfigured:'YouTube search is not configured on the server. Add a video link or choose No video.',
+    invalid_configuration:'The server cannot access the YouTube API. Add a video link or choose No video.',
     quota_exceeded:'Video search has reached today’s limit. You can still add a video link.',
     rate_limited:'Please wait a moment before searching again.',
     sign_in_required:'Log in again to search for video versions.',
@@ -20,9 +20,9 @@
       try{
         const response=await client.functions.invoke('song-video-search',{body:{title,artist,kind}});
         const data=response.data;
-        if(response.error||!data?.available){let reason=data?.reason;if(!reason&&response.error?.context){try{reason=(await response.error.context.json()).reason;}catch{}}return {available:false,reason:reason||'provider_unavailable',items:[]};}
+        if(response.error||!data?.available){let reason=data?.reason;if(!reason&&response.error?.context){try{reason=(await response.error.context.json()).reason;}catch{}}return {available:false,reason:reason||'provider_unavailable',request_id:data?.request_id||'',items:[]};}
         const items=(data.items||[]).filter(item=>/^[\w-]{11}$/.test(item.id)).slice(0,3);
-        const result={available:true,items};cache.set(key,result);return result;
+        const result={available:true,items,reason:data.reason||null,request_id:data.request_id||''};cache.set(key,result);return result;
       }catch{return {available:false,reason:'provider_unavailable',items:[]};}
       finally{pending.delete(key);}
     })();pending.set(key,task);return task;
@@ -41,10 +41,10 @@
     section.append(head,status,cards,stage,none);
     section.hidden=!title.value.trim();status.textContent='Choose a video, add a link, or share without one.';
     const note=form.elements.note?.closest('label');if(note&&host===form)note.after(section);else host.append(section);
-    let generation=0,timer,disposed=false,items=[];
+    let generation=0,timer,disposed=false,selectedItem=null;
     const identity=()=>({title:form.dataset.entryTrackTitle||title.value.trim(),artist:artist.value.trim(),kind:form.dataset.entryTrackTitle?'song':form.elements.share_type?.value||form.dataset.shareType||'song'});
     const apply=(item)=>{
-      video.value=item?.url||'';video.dispatchEvent(new Event('input',{bubbles:true}));
+      selectedItem=item;video.value=item?.url||'';video.dispatchEvent(new Event('input',{bubbles:true}));
       form.dataset.videoDecision=item?'selected':'none';
       form.dataset.videoAutoSelection=item?.url||'';
       if(form.elements.confirm_video)form.elements.confirm_video.checked=Boolean(item);
@@ -56,7 +56,10 @@
       else status.textContent='This share will have no video.';
     };
     const render=rows=>{
-      items=rows;cards.replaceChildren();stage.replaceChildren();
+      const merged=new Map(rows.map(item=>[item.url,item]));
+      if(selectedItem&&video.value===selectedItem.url&&!merged.has(selectedItem.url))merged.set(selectedItem.url,selectedItem);
+      rows=[...merged.values()];cards.replaceChildren();
+      if(!selectedItem)stage.replaceChildren();
       for(const item of rows){
         const card=el('article','publish-video-card'),watch=el('button','publish-video-watch');watch.type='button';watch.setAttribute('aria-label','Preview video: '+item.title);
         const image=el('img');image.src=item.thumbnail||'https://i.ytimg.com/vi/'+item.id+'/mqdefault.jpg';image.alt='';image.loading='lazy';
@@ -64,7 +67,10 @@
         const info=el('div'),use=el('button','video-use','Use this video');use.type='button';use.dataset.video=item.url;use.setAttribute('aria-pressed','false');use.addEventListener('click',()=>apply(item));
         info.append(el('strong','',item.title),el('small','',[item.kind,item.channel].filter(Boolean).join(' · ')),use);card.append(watch,info);cards.append(card);
       }
-      const chosen=rows.find(row=>row.url===video.value.trim());if(chosen)apply(chosen);
+      const chosen=rows.find(row=>row.url===video.value.trim());if(chosen){
+        selectedItem=chosen;none.setAttribute('aria-pressed','false');
+        for(const button of cards.querySelectorAll('.video-use')){const active=button.dataset.video===chosen.url;button.textContent=active?'Selected':'Use this video';button.setAttribute('aria-pressed',String(active));}
+      }
     };
     async function run(force=false){
       clearTimeout(timer);const own=++generation,query=identity();section.hidden=!query.title;
@@ -76,14 +82,15 @@
       if(disposed||own!==generation)return;
       retry.disabled=false;retry.textContent='Search again';
       form.dataset.videoSearchState=result.available?'ready':'unavailable';
-      if(result.available&&result.items.length){render(result.items);if(!video.value)status.textContent='Choose the version you want people to see.';}
+      form.dataset.videoSearchReason=result.reason||'';form.dataset.videoSearchRequest=result.request_id||'';
+      if(result.available&&result.items.length){render([...result.items,...known.map(item=>({...item,title:item.title||item.name,url:item.url||'https://www.youtube.com/watch?v='+item.id}))]);if(!video.value)status.textContent='Choose the version you want people to see.';}
       else if(known.length){status.textContent='These identified versions are available. '+(result.available?'No additional matching videos were found.':messages[result.reason]||messages.provider_unavailable);}
-      else{render([]);status.textContent=result.available?'No matching videos found. Check the title and artist, retry, or add a video link.':messages[result.reason]||messages.provider_unavailable;}
+      else{render([]);status.textContent=result.available?(result.reason==='no_embeddable_videos'?'Matching videos cannot be embedded here. Try another version or add a different link.':'No matching videos found. Check the title and artist, retry, or add a video link.'):messages[result.reason]||messages.provider_unavailable;}
     }
     function changed(){
-      ++generation;clearTimeout(timer);items=[];cards.replaceChildren();stage.replaceChildren();
+      ++generation;clearTimeout(timer);selectedItem=null;cards.replaceChildren();stage.replaceChildren();
       if(form.dataset.videoAutoSelection&&video.value===form.dataset.videoAutoSelection)video.value='';
-      delete form.dataset.videoAutoSelection;delete form.dataset.videoDecision;delete form.dataset.videoSearchState;
+      delete form.dataset.videoAutoSelection;delete form.dataset.videoDecision;delete form.dataset.videoSearchState;delete form.dataset.videoSearchReason;delete form.dataset.videoSearchRequest;
       none.setAttribute('aria-pressed','false');section.hidden=!title.value.trim();retry.disabled=false;retry.textContent='Find videos';
       status.textContent='Confirm the work above to find video versions.';
       if(form.elements.confirm_video)form.elements.confirm_video.checked=false;
