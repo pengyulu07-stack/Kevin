@@ -77,3 +77,15 @@ Nonexistent-work negative case YTCASE-30 returned no real catalog or video candi
 MM..FOOD regression after repair: Hoe Cakes Mv6kY_-zt-4 PLAYING 6.271s/234.421s; Rapp Snitch Knishes dERcdvcXuE0 PLAYING 6.629s/172.941s. Together with earlier Beef Rapp, all three presets started native playback this turn. Full-duration completion not tested.
 
 Final cleanup aggregate: zero temporary rows, 43 total songs (original count restored); two test activity events removed. Two orphaned uploaded covers remain pending supported Storage API cleanup.
+
+## Evening phase — actual prototypes and system track playback
+
+Source2e449e2120cb627b36878e39058d6549cfc14058, Pages46675833963 success. All48 uploaded source/text blobs compared to local Git hashes before ref update. Actual public Atelier loaded five real theme previews, three comparison frames and five document resource cards; no script errors observed in that tab. Original main loaded new playback/sharing/listen/editorial scripts with20261201d; Preferences contains actual Atelier link. Intervening news-only583082f preserved.
+
+See VISUAL_TEST_RESULTS.md for40 desktop/40 320px actual render checks, overflow correction, local note/theme snapshot refresh, image extraction/no-image fallback and real sample-external release flow. These are not human aesthetic/80-work acceptance. Actual production book OL59800W and filmQ1056853 confirmed through live providers and generated five pages with explicit research gaps.
+
+Music structured records: research/youtube-queue-production-20261201.jsonl. Hidden Place auto-searched and played native17.679s/265.621s without configured/preset video. Existing system MM..FOOD Potholderz auto-searched and played4.282s/201.154s; this is a real system-recommendation general-search path. Original Beef Rapp preset then played while Potholderz native element paused, verifying no simultaneous audio within the main page.
+
+Failure retained: Cocoon candidate3vbiWbx6Hos and explicit alternativef2QNR-r4IDs both embed-denied; Instrumental-labelled candidate was not automatically selected. No quota loop or silent skip. Seek-assisted Hidden Place end advanced to Cocoon and stopped on the same native error; initial selector wait timed out, later DOM confirmed index1. This is not a full-duration uninterrupted listen or success for all album tracks. Exact native Cocoon error number was not captured, so none is invented.
+
+No database mutations or new public test shares in this evening phase. Local snapshot/notes do not satisfy public multi-user theme publication/isolation. Document provider intake remains blocked as recorded; fixture checks pass with the specified bundled Python interpreter.

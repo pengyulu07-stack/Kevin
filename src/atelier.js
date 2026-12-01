@@ -20,13 +20,15 @@
     const axis=$('compare-axis').value,layout=$('layout-select').value,grid=$('preview-grid');grid.replaceChildren();grid.dataset.axis=axis;grid.dataset.size=$('size-select').value;
     const sets=axis==='appearance'?[['固定主题','fixed',layout],['图像取色','cover',layout],['作品特征方案','feature',layout]]:axis==='structure'?[['编辑页','feature','editorial'],['作品页','feature','work'],['研究空间','feature','research']]:[['当前方案','feature',layout]];
     for(const [label,mode,structure] of sets){const card=document.createElement('article');card.className='preview-card';const cap=document.createElement('div');cap.className='preview-caption';const strong=document.createElement('strong');strong.textContent=label;const link=document.createElement('a');link.href=url(current,themeId,mode,structure);link.target='_blank';link.rel='noopener';link.textContent='单独查看';cap.append(strong,link);const view=document.createElement('div');view.className='preview-viewport';const frame=document.createElement('iframe');frame.src=link.href;frame.title=current.title+' / '+label;view.append(frame);card.append(cap,view);grid.append(card);}
-    const u=new URL(location.href);u.searchParams.set('work',current.id);u.searchParams.set('axis',axis);history.replaceState(null,'',u);
+    const u=new URL(location.href);u.searchParams.set('work',current.id);u.searchParams.set('axis',axis);u.searchParams.set('theme',themeId);u.searchParams.set('layout',layout);u.searchParams.set('size',$('size-select').value);history.replaceState(null,'',u);
   }
   $('work-select').onchange=()=>{current=works.find(w=>w.id===$('work-select').value);themeId=engine.recommend(current,registry)[0]?.theme.id;themes();render();};
   for(const id of ['compare-axis','layout-select','size-select'])$(id).onchange=render;
   $('default-theme').onclick=()=>{themeId='imprint';$('compare-axis').value='single';themes();render();};
-  const initial=new URLSearchParams(location.search);if(works.some(w=>w.id===initial.get('work'))){current=works.find(w=>w.id===initial.get('work'));themeId=engine.recommend(current,registry)[0]?.theme.id;$('work-select').value=current.id;}
-  if(['appearance','structure','single'].includes(initial.get('axis')))$('compare-axis').value=initial.get('axis');themes();render();
+  const initial=new URLSearchParams(location.search);
+  if(initial.get('work')&&!works.some(w=>w.id===initial.get('work'))){try{const saved=JSON.parse(localStorage.getItem('ailleurs:atelier:work:'+initial.get('work')));if(saved?.id===initial.get('work')&&saved.title&&saved.providerId&&['music','film','books','art'].includes(saved.domain)){works.push(saved);$('work-select').append(option(saved));}}catch{}}
+  if(works.some(w=>w.id===initial.get('work'))){current=works.find(w=>w.id===initial.get('work'));themeId=engine.recommend(current,registry)[0]?.theme.id;$('work-select').value=current.id;}
+  if(['appearance','structure','single'].includes(initial.get('axis')))$('compare-axis').value=initial.get('axis');if(registry.families.some(t=>t.id===initial.get('theme')))themeId=initial.get('theme');if(['work','editorial','research'].includes(initial.get('layout')))$('layout-select').value=initial.get('layout');if(['responsive','320','390'].includes(initial.get('size')))$('size-select').value=initial.get('size');themes();render();
   const resourceLabels={
     'DOC-MUNSELL-1919':'1919 第五版 · 原始扫描 136 页；已核读选页，本地全文接入未通过',
     'DOC-FEELING-COLOUR-2025':'完整电子书出版入口；目录已核，当前 PDF 访问失败，正文未读',

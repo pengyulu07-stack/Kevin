@@ -1,5 +1,7 @@
 /* Identity first. Network failures and missing research remain visible. */
 (() => {
+  const allowedTypes={film:['Q11424','Q24869','Q202866','Q226730'],art:['Q3305213','Q838948','Q860861','Q132137','Q93184','Q125191']};
+  const typeMatches=(entity,domain)=>(entity?.claims?.P31||[]).some(x=>(allowedTypes[domain]||[]).includes(x.mainsnak?.datavalue?.value?.id));
   const safe=url=>{try{const u=new URL(url);return u.protocol==='https:'?u.href:'';}catch{return '';}};
   async function read(url){const response=await fetch(url,{signal:AbortSignal.timeout(10000)});if(!response.ok)throw Error('来源返回 '+response.status+'；未替换成预设结果。');const data=await response.json();if(data.error)throw Error('来源暂不能完成请求；'+(data.error.code||'unknown'));return data;}
   async function identify(domain,query){
@@ -13,7 +15,9 @@
       const body=await read(u);return (body.docs||[]).filter(r=>/^\/works\/OL\d+W$/.test(r.key)).map(r=>({id:r.key.split('/').pop(),domain,provider:'openlibrary',title:r.title,creator:(r.author_name||[]).join(', '),date:String(r.first_publish_year||''),source:'https://openlibrary.org'+r.key,editionCount:r.edition_count}));
     }
     const u=new URL('https://www.wikidata.org/w/api.php');u.search=new URLSearchParams({action:'wbsearchentities',search:query,language:/[\p{Script=Han}]/u.test(query)?'zh':'en',uselang:'en',format:'json',origin:'*',maxlag:'5',limit:'8'});
-    const body=await read(u);return (body.search||[]).filter(r=>/^Q\d+$/.test(r.id)).map(r=>({id:r.id,domain,provider:'wikidata',title:r.label,creator:'',description:r.description||'',source:'https://www.wikidata.org/wiki/'+r.id}));
+    const body=await read(u),found=(body.search||[]).filter(r=>/^Q\d+$/.test(r.id));if(!found.length)return [];
+    const details=new URL('https://www.wikidata.org/w/api.php');details.search=new URLSearchParams({action:'wbgetentities',ids:found.map(r=>r.id).join('|'),props:'claims|sitelinks',format:'json',origin:'*',maxlag:'5'});const entities=(await read(details)).entities||{};
+    return found.filter(r=>typeMatches(entities[r.id],domain)).map(r=>({id:r.id,domain,provider:'wikidata',title:r.label,creator:'',description:r.description||'',source:'https://www.wikidata.org/wiki/'+r.id,entity:entities[r.id]}));
   }
   async function resolve(candidate){
     const c=candidate,work={id:c.provider+'-'+c.id,provider:c.provider,providerId:c.id,domain:c.domain,kind:c.domain==='music'?'album':c.domain==='books'?'book':c.domain==='film'?'film':'artwork',title:c.title,creator:c.creator,date:c.date||'',source:c.source,features:[],sources:[{title:c.provider+' · 身份来源',url:c.source,kind:'identity',reading:'live_metadata'}],lead:'从确认作品开始。',note:'身份资料已取得。专业解读尚未核查；这里不会用未阅读的文章或自动生成的介绍填补空缺。',pipeline:[{stage:'identity',state:'confirmed_by_user'}]};
@@ -27,10 +31,8 @@
       work.note='已确认原作记录；此记录有 '+(c.editionCount||'多个')+' 个版本。具体译本、完整电子书及处理权限仍需确认。';
       work.features.push({key:'textual',value:true,source:c.source,assertion:'fact',confidence:1});
     }else{
-      const body=await read('https://www.wikidata.org/wiki/Special:EntityData/'+c.id+'.json');const entity=body.entities?.[c.id];if(!entity)throw Error('没有可确认的实体。');
-      const types=(entity.claims?.P31||[]).map(x=>x.mainsnak?.datavalue?.value?.id);
-      const allowed=c.domain==='film'?['Q11424','Q24869','Q202866','Q226730']:['Q3305213','Q838948','Q860861','Q132137','Q93184','Q125191'];
-      if(!types.some(t=>allowed.includes(t)))throw Error('尚不能核实它是所选领域的作品。请打开来源确认；没有猜测类型。');
+      const body=c.entity?{entities:{[c.id]:c.entity}}:await read('https://www.wikidata.org/wiki/Special:EntityData/'+c.id+'.json');const entity=body.entities?.[c.id];if(!entity)throw Error('没有可确认的实体。');
+      if(!typeMatches(entity,c.domain))throw Error('尚不能核实它是所选领域的作品。请打开来源确认；没有猜测类型。');
       work.note=c.description+'。创作者、历史背景和专业评论仍待核查。';
       const creatorIds=(entity.claims?.[c.domain==='film'?'P57':'P170']||[]).map(x=>x.mainsnak?.datavalue?.value?.id).filter(x=>/^Q\d+$/.test(x)).slice(0,3);
       if(creatorIds.length){const labelsUrl=new URL('https://www.wikidata.org/w/api.php');labelsUrl.search=new URLSearchParams({action:'wbgetentities',ids:creatorIds.join('|'),props:'labels',languages:'zh|en',format:'json',origin:'*',maxlag:'5'});const labels=await read(labelsUrl);work.creator=creatorIds.map(id=>labels.entities?.[id]?.labels?.zh?.value||labels.entities?.[id]?.labels?.en?.value||id).join(', ');}

@@ -41,3 +41,5 @@ Met generic search returned HTTP410 in the network-enabled exact test; no invent
 Document intake: original Munsell selected PDF pages were read in web reader; local GET429 stopped. OBP chapter GET405 stopped. Art textbook PDF exceeds25MiB intake cap. Met reading-only request approval timed out before execution; it was not a safety rejection and no bypass was attempted. Browser/local-source prototype work continues.
 
 Full autonomous specialist research, semantic document retrieval, GIF controls, cloud theme publish/isolation and qualified 1000-plan/80-work acceptance remain open. Local prototype snapshots are not public multi-user theme persistence. See VISUAL_TEST_RESULTS.md for executed subset and limitations.
+
+Native per-track failure retained: Cocoon returned valid API candidates but two actually tried Topic videos were embed-denied on the public origin. A differently labelled instrumental was not substituted automatically. More provider result/version/channel quality and coverage work remains; no missing-key diagnosis or manual configuration request is appropriate for this failure.

@@ -47,3 +47,7 @@ Official IFrame state/error/autoplay documentation plus explicit latest user req
 ## D-DOC-003 — expose actual reader resources, not an imaginary corpus
 
 Publisher/full PDF/sample metadata and Munsell selected PDF pages are documented in DOCUMENT_RESEARCH_EVIDENCE.jsonl. Reading Table now shows five resources with rights, access and reading-depth distinctions; Klee remains sample, OBP PDF failure explicit, Munsell edition corrected to actual1919 title page. Local intake gates exist but no provider file passed full local intake. No PDF, extracted full text or third-party image is published in this change.
+
+## D-ID-006 — filter entity type before the confirmation click
+
+Production In the Mood for Love query offered a same-name EP and scientific article alongside the actual film; post-click P31 validation would reject them, but would waste the user's choice. Fetch candidate entity types in one bounded batch before displaying, retain strict validation on resolve and explicit unsupported-type outcome. Local mixed-type fixture verifies only film is offered. Cache the exact fetched entity within that candidate to avoid duplicate entity reads. Also preserve a newly selected local work and current theme/layout/size in the comparison URL so refresh does not drop it back to the sample set.

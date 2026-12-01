@@ -38,3 +38,7 @@ Repair verification: Pages 46617079687 succeeded; actual 20261201c asset loaded,
 - Real browser40 desktop and40 320px render checks; fixed observed338px mobile overflow, removed duplicated invented cover-title block; local notebook/theme restoration and nonpreset new-release metadata-to-five-pages flow verified.
 - Added six reviewed primary/institutional/publisher content sources and conservative link-only rights records; original corpus targets unchanged. Source access/reading limits retained.
 - Publication not yet recorded at this entry; remote intervening583082f changes only news-feed.json and must be preserved. Local screenshot binaries remain local.
+
+Published prototype/playback source commit 2e449e2120cb627b36878e39058d6549cfc14058, tree f1d263d17164452a496a5deeb6cdf025e3d4159b, parent583082f883fad2f65508d84b205d165b236c6e97. All48 text/source entries independently match local Git blob SHA before ref update; latest external news-feed preserved. Pages/production checks pending.
+
+Pages46675833963 completed success; actual public frames/resources/new-provider flows and real system track playback verified narrowly. Retained Cocoon native failure, seek-assisted queue progression limitation and original-preset mutual exclusion. Added follow-up type-before-confirmation and same-browser custom-work/selection refresh preservation patch based on actual clicking. No provider secret or database change.

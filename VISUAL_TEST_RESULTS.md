@@ -23,3 +23,9 @@ Document script: use /Users/kevinlu/.cache/codex-runtimes/codex-primary-runtime/
 ## Limits
 
 Human aesthetic acceptance, experimental weight calibration, keyboard/zoom/reduced-motion/upload end-to-end audits, full current-site comparison, theme publication and multi-account database isolation, other devices and 80-work/400-preview final benchmark remain unpassed. Five contrast-valid candidates are **zero human-qualified final themes**, not 1000. Screenshots are local; public code and data can be independently rendered, but no claim that binary evidence was published. GIF remains unavailable until its controls exist.
+
+## Published-origin checks
+
+Pages46675833963 succeeded for2e449e2120cb627b36878e39058d6549cfc14058. Public Atelier's actual comparison frames reached renderState=ready, document cards count5, no new script errors. Public work renderer shares real authenticated server search with the main music system. Hidden Place auto search/native playback and existing main-system Potholderz auto playback passed narrowly; Cocoon failed embedding and remained visible. Same-page preset/queue mutual exclusion passed. Full records in research/youtube-queue-production-20261201.jsonl and TEST_RESULTS.md.
+
+Actual production new-book and new-film lookups generated five page previews after exact identity/type confirmation; no licensed image inferred from the film's P18/title. Research/edition gaps remained explicit. A discovered same-name EP/article nuisance is corrected by the next type-before-confirmation adapter patch; its separate release verification is still required.
