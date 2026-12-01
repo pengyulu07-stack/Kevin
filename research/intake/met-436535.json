@@ -1,0 +1,57 @@
+{
+  "id": "met:436535",
+  "domain": "art",
+  "source_id": "SRC-met",
+  "provider_id": "436535",
+  "canonical_work_id": null,
+  "title": "Wheat Field with Cypresses",
+  "creator": "Vincent van Gogh",
+  "date": "1889",
+  "medium": "Oil on canvas",
+  "dimensions": "28 13/16 × 36 3/4 in. (73.2 × 93.4 cm)",
+  "source_url": "https://www.metmuseum.org/art/collection/search/436535",
+  "checked_at": "2026-12-01T04:46:08.011899+00:00",
+  "metadata_rights": "CC0 selected open-access dataset",
+  "image_rights": "CC0",
+  "images": [
+    {
+      "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+      "rights": "CC0",
+      "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535"
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-004.jpg",
+      "rights": "CC0",
+      "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535"
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-003.jpg",
+      "rights": "CC0",
+      "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535"
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-002.jpg",
+      "rights": "CC0",
+      "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535"
+    },
+    {
+      "url": "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-001.jpg",
+      "rights": "CC0",
+      "credit": "Purchase, The Annenberg Foundation Gift, 1993",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436535"
+    }
+  ],
+  "review_status": "pending",
+  "publication_status": "not_published",
+  "relations": [
+    {
+      "type": "external_identity",
+      "namespace": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18689458"
+    }
+  ]
+}

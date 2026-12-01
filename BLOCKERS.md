@@ -1,0 +1,25 @@
+# Blockers and unresolved dependencies
+
+## B-YT-001 — missing server YouTube search key (confirmed 2026-12-01)
+
+Authenticated production UI search for September / Earth, Wind & Fire reached song-video-search v5. Structured function log: request 225a3596-baf3-4e48-af8f-80117f50a4f1, reason unconfigured, candidate count 0, auth completed. The function returns this reason only when YOUTUBE_API_KEY is absent/empty. This proves a configuration blocker, not no matching video, quota exhaustion or general network failure. Earlier v4 returned HTTP 200 for failures, so HTTP success was not functional success.
+
+Resolution: set a newly rotated YouTube Data API v3 key as Supabase Edge Function secret YOUTUBE_API_KEY in project wzgsutbopmfbcxhvvqkv. The key exposed in old chat must not be reused. Keep it out of browser config, repository, logs and test artifacts. Browser credential change/input requires the user to perform that step; do not repeatedly request setup while independent work is possible. No paid service, trial signup or billing configuration is authorized or required for this repair.
+
+After configuration: perform a nonpreset real authenticated request first; inspect reason and request id; then execute the thirty-case matrix and persistence/cross-user/mobile gates. Do not rerun thirty identically blocked queries merely to inflate tests.
+
+## B-TEST-002 — public write-test target
+
+No designated disposable staging account/dataset exists in the audit record. Historical transaction rollback tested SQL ownership without publishing. Public UI persistence, refresh, relogin and second-user player acceptance remain unverified. Prepare a test target before creating test posts; do not populate public charts with fake member content.
+
+## B-RESEARCH-003 — access and coverage
+
+Bandcamp Donuts was readable through the web text tool, but the browser presented Client Challenge on Dec 1; no visual/mobile/interactive claim is admitted. Wrong initial Criterion/Open Library URLs failed, then proper work URLs were found and opened. AIC image-licensing page returned 403; do not admit AIC images until its license guidance and per-item rights are verified. Current small sample is not the required 120/1200/120 corpus. Chinese critical media, independent creators and WeChat article quality checks remain open.
+
+## B-DATA-004 — lifecycle and canonical works
+
+YouTube metadata refresh/deletion beyond the existing six-hour runtime cache is not a persistent scheduled system. Official policy III.E.4 was read; long-term metadata stored in presets/evidence needs a dated refresh strategy before old metadata is treated as current. Public work/provider/source relations, moderation, drafts and data isolation need separate schema/design acceptance. Do not retrofit a migration without inspecting existing policies.
+
+Dec 1 post-publication confirmation: request 17de55ff-fd1a-48b2-bdc5-d96d139e5cd9 also returned unconfigured and the page now shows the explicit diagnosis. Supabase dashboard sign-in expired; the Secrets return URL is open in Chrome. This adds a dashboard session dependency to the user-performed credential entry step. Existing connector still audits/deploys functions; it has no secret setter.
+
+Screenshot distribution: automatic approval review rejected publishing the two screenshot blobs to the public GitHub repository, stating the image payload was not accepted as verified for private/session information. Both images were visually inspected, and remained local after rejection. No alternative upload path was used. This does not block code publication; local screenshot artifacts remain reviewable by the user. A clean remote clone lacks those local images, so its evidence-file validation cannot pass without them. Do not relabel the research corpus as independently remote-complete.

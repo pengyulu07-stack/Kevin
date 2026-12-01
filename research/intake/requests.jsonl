@@ -1,0 +1,2 @@
+{"checked_at": "2026-12-01T04:45:55.310661+00:00", "provider": "met", "provider_id": "436535", "endpoint": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535", "status": "failed", "error_type": "URLError"}
+{"checked_at": "2026-12-01T04:46:08.011899+00:00", "provider": "met", "provider_id": "436535", "endpoint": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535", "status": "received_for_review", "path": "research/intake/met-436535.json", "title": "Wheat Field with Cypresses", "images_cleared": 5}

@@ -29,4 +29,18 @@ Authority: the user's messages in the active conversation. The pasted design sum
 
 ## Review standard
 
+22 November information-architecture correction: assess every region against user intent, placement, necessity, size and next action. Music homepage now places member shares after the six-album shelf and before the selected-song grid; cover/title reading and explicit playback are separate. MUSIC_ARCHITECTURE_2026-11-22.md records the source-led audit and proposed shared Song / Album composer. Album sharing remains a design proposal until identity/search/persistence/editing/listing/reading/interaction work together; do not ship a cosmetic or nonfunctional type switch. Existing records and social identity must survive any migration.
+
 Record source screening versus deep reading, code implementation versus browser checks, and local versus live release. Prior screenshots are reference evidence, not proof of current behavior. Do not ask the user to re-state requirements already captured here. New corrections update this workspace ledger.
+
+## 20 November correction and acceptance boundary
+
+Release 20261120a concentrates on playback/search/interaction, not another palette batch. OpenCC search fixes the reported 光辉岁月 failure, short-title and stale-result issues; selected candidate lists collapse. Shared and system reading use one YouTube component and persistent interaction controls. Explicit play and explicit details are separate. The selected shared iframe/reading position are retained during refresh. Disambiguation summaries are rejected.
+
+36 identified video uploads now cover 30 album entries as metadata. This is NOT 30-album playback acceptance: local-origin browser testing observed only six uploads entering PLAYING; thirty returned 150. See research/embed-audit-2026-11-20.json and MUSIC_RELEASE_2026-11-20a.md. Arbitrary title-to-three-YouTube choices remains unconfigured, and 200 per-song video verification is pending. The exposed credential must not be reused. Keep these limits visible rather than marking YouTube complete.
+
+Final public-origin correction: localhost rejected licensed videos that played on Pages. The definitive current audit is 37 identified choices, 30 entering PLAYING on Pages, covering 25/30 system albums. Beyond's checked official MV now replaces its restricted compilation audio as the preferred match. Five system albums and per-song 200/global search coverage remain pending. Public and local audit results are kept separately; do not reuse the earlier 6/36 localhost count as the website's playback coverage.
+
+## 1 December extension
+
+The comprehensive cultural-space request adds the independent design/content registries, 120/1200/120 targets, prototype comparison and full end-to-end acceptance without replacing this ledger. See RESEARCH_PROTOCOL.md and FEATURE_ACCEPTANCE.md. Dec 1 confirms 光辉岁月 recording search works in a narrow real check; general YouTube remains blocked (v5 authenticated log: unconfigured). Song/Album implementation must not be called fully accepted until selected video persistence, editing, cross-user and mobile playback pass.

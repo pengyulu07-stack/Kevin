@@ -2,22 +2,35 @@
 
 Public site: https://pengyulu07-stack.github.io/Kevin/
 
-AILLEURS is a free music sharing and discussion site with English and Chinese interface options. Visitors can register with a six-digit ID, password, and nickname; select a date on a paper calendar; share songs and playlists; join private groups; and discuss forum posts. The header's **How to use** button gives a short guide in either language.
+AILLEURS is the existing cultural project, formerly named DAYTONE in implementation. Its intended scope is film, music, books and art: discovering works, member expression, attributed research and discussion. Music currently has the most developed implementation; other rooms and many acceptance gates remain incomplete. Historical behavior below is not a current acceptance certificate.
 
-## Current features
+## Current development and verification
 
-- Music has a public chart, built-in and member-created category charts, language charts, all-time charts, and private groups. Members can follow up to five charts beside the calendar.
-- Each account can share up to eight songs per category and language chart each day. A song can appear in one to three categories. The title is required; artist, note, link, audio, and cover are optional.
-- The daily music Top 5 is ranked by support. Top 1–3 show rotating covers, while Top 4–5 show names and copy buttons. All songs remain in the full list.
-- Permanent playlists can include a name, cover, platform link, and reviewed track list. Platform links alone cannot reliably import every song, so track names must be pasted or entered.
-- Members can create up to three public music categories and can edit their own songs, playlists, forum posts, and replies after publication. Existing reactions and replies stay attached to the edited item.
-- Private groups require a code and password and are visible only to joined members. The forum has a daily ranking and a chronological full list.
-- Settings cover a rotating or personal entrance background, notification preferences, and a preferred music service. Daily Life, Film, Art, Books, and Forum have public sharing.
+Start every continuation with MUSIC_REQUIREMENTS.md, RESEARCH_PROTOCOL.md, FEATURE_ACCEPTANCE.md, BLOCKERS.md, TEST_RESULTS.md and DESIGN_DECISIONS.md. The 1 December user specification preserves earlier confirmed requirements. The 120 design objects / 1200 evidence records and separate 120 content sources are final targets, not current counts. Run `python3 scripts/check-research.py`; `--acceptance` must continue to fail until all final thresholds are actually met.
 
-Images up to 15 MB are compressed below 1 MB before upload; GIFs must already be below 1 MB. Audio is limited to 8 MB. Share only material you have permission to publish. There is no email password recovery, so members should keep their login details safe.
+YouTube general search remains blocked by missing server YOUTUBE_API_KEY, verified through an authenticated production request on 1 December. Preset videos are separate and cannot stand in for general matching. See BLOCKERS.md. No server credential belongs in public/config.js or this repository.
 
-## Source and hosting
+Local checks: `node scripts/check-music.mjs`, `node scripts/check-sharing.mjs`, `node scripts/check-video-flow.mjs`, then `node scripts/build.mjs`. Mocked tests are identified in their output. `python3 scripts/ingest-source.py met 436535` performs one exact-id public metadata lookup into research/intake; it does not publish or scrape articles. Items require review; same-title records are not automatically merged.
 
-GitHub Pages serves the files in this repository's `main` branch root. Supabase provides Auth, Postgres, and Storage. `config.js` contains a browser publishable key. Never place a database password or service role key in client code. `schema.sql` and `migrations/` document the database rules; the newer migrations have been applied to the live project.
+## Historical visitor guide (requires continued acceptance audit)
 
-Free hosting and storage have limits. Back up source and database/media. No free provider can guarantee that one URL will work unchanged for ten years.
+
+- Create an account with a six-digit ID, password, and nickname. Use the same credentials on another device. There is no email recovery, so keep them safe.
+- Share up to eight songs per category and language chart per account, per day. A song in multiple categories uses one slot in each. Only the song title is required. Artist, note, audio, music link, and cover image are optional.
+- Keep public or private-group playlists beyond daily charts. Link the original platform, paste and review a track list (up to 200 names), add a playlist cover or individual album-photo URLs, and copy any song title. Platform URLs alone do not guarantee full track import.
+- Choose text notifications for all activity or followed charts, groups and replies to your work. Show them in a bell, a right rail, or both; dismissals and settings sync with the account.
+- Share up to three forum posts per day. Only the forum title is required. A photo, body text, link, and post type are optional.
+- Comment with text or a photo and respond with one of six reactions: 👍 👎 🐶 ❤️ 😭 🤮.
+- The music gallery shows today's Top 5 songs by 👍 and ❤️ support. Top 1–3 show rotating cover art; Top 4–5 show only title, contributor, and a copy button. The full music list groups songs by contributor.
+- The forum entrance shows the Top 3 by discussion activity (two points per comment, one per reaction). The full forum list shows every post from the selected date, newest first.
+- Still images up to 15 MB are compressed in the browser to about 1 MB before upload. GIFs must already be under 1 MB. Audio is limited to 8 MB.
+
+Share only audio and images you have permission to publish. External music links depend on the original platform.
+
+## Technical notes
+
+GitHub Pages hosts the static files in the public `main` branch root. Supabase project `wzgsutbopmfbcxhvvqkv` provides Auth, Postgres, and Storage. `public/config.js` contains a browser publishable key; never put a database password or service role key in client code. Database rules are in `schema.sql` and `migrations/`.
+
+Run the local build with `node scripts/build.mjs`, then serve `dist/`. The published site uses the files in `dist/` at the repository root.
+
+Free hosting and storage have limits. The site owner should keep a backup of this source and the database/media. No free provider can guarantee that one URL will work unchanged for ten years.
