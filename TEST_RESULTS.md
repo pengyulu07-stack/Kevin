@@ -36,3 +36,44 @@ Thirty real nonpreset end-to-end cases; actual selected video save/readback; ref
 Pages workflow 46578800355 succeeded for cd72129cbfe6e234d67d328feee866ae97cce29a. Browser DOM confirmed music-video-search.js and music-sharing.js actually loaded with v=20261201a. Real September recording selection triggered auto search and displayed the new explicit missing-server-configuration message. DOM diagnostic: reason=unconfigured, state=unavailable, request_id=17de55ff-fd1a-48b2-bdc5-d96d139e5cd9. Local screenshot research/screenshots/youtube-config-error-20261201.jpg shows the message, retry and No video controls. This verifies configuration-error presentation only, not YouTube result or playback success.
 
 Album radio changed heading to Share an album, intro to Enter an album, choose its release, title label and Publish album button. Draft cancelled without publication. Supabase console login had expired; opening the Secrets page redirects to sign-in. Connector access remains sufficient for database/function audit but does not expose a secret-setting capability.
+
+Current schema inspection (single JSON aggregate, Dec 1): songs has 22 columns including share_type, catalog_data, video_url and media_gallery; RLS enabled. Public SELECT is explicit. Authenticated INSERT enforces owner/current Shanghai day/profile nickname and owned storage path prefixes. UPDATE has owner predicate in both USING and WITH CHECK. No direct DELETE policy returned; deletion RPC/application path not audited in this slice. No schema or existing row mutation performed during this turn.
+
+## After user saved the server key, 1 December (current)
+
+The earlier missing-key observations above are historical. The user saved YOUTUBE_API_KEY at 09:06 UTC; no secret value was read. Production function version 7 returned genuine nonpreset candidates. Structured per-case evidence: research/youtube-production-runs-20261201.jsonl.
+
+| Check | Actual result | Limit |
+|---|---|---|
+| September → Apple recording 1456623340 → automatic YouTube | Three API candidates; request 32abd73a-971d-40b0-99fa-8dbbfca9cd14 | First candidate B2mmDEv0OEk failed native embed with 150 despite API embeddable=true; third aqZxIL4YE2I played |
+| September save/readback/refresh | Selected video URL and recording identity matched exact DB row; native playback after refresh | No full-duration or relogin test |
+| September different account/browser | Same saved video PLAYING; other account had no Edit control | UI ownership observation, not a malicious-write isolation test or different physical device |
+| September 390 × 844 | Native video PLAYING at 10.308s; page width 390, dialog 390, dock 340 | Not a 320px or all-layout audit |
+| 光辉岁月 / Beyond | Real recording 1525184618, three API results plus two separately identified presets; new Fq6gZBTwPFk PLAYING | No public write; Mandarin variant also returned, language/version review remains open |
+| Vespertine / Björk album | Release 20920260, 12 tracks, three full-album candidates; NHz1j1RVm6M played | Alternate surround downmix is a different version; not all candidates validated |
+| Vespertine save/readback/refresh | share_type=album, release id, 12 tracks, chosen URL persisted; native PLAYING after reload at 10.332s / 3348.141s | No relogin, second-user/mobile album or entry-track persistence test |
+| MM..FOOD baseline | Existing 16 tracks and three presets rendered; Beef Rapp XvKDFX00tsU started native playback | Preset regression only, not general search; other two not rechecked |
+
+Actual publication initially failed with PostgreSQL `invalid regular expression: invalid repetition count(s)`. Root cause: songs_video_url_check used {1,2048}, beyond PostgreSQL's 255 repetition bound. Applied fix_song_video_url_constraint, preserving the HTTPS/no-whitespace rule and separate <=2048 character limit. Actual boundary query accepted valid HTTPS/null and rejected HTTP, whitespace and overlength; real browser publication then passed. Other tables' URL checks were inspected and did not need changing.
+
+Temporary shares were explicitly marked as test verification, with no invented user opinion, likes or comments. Both exact test rows and their two activity events were removed after readback. Two generated cover files remain in Storage pending supported API cleanup; no direct SQL deletion of Storage metadata attempted. Local screenshots are not uploaded to the public repository.
+
+Local regression: check-music.mjs (including album disambiguation), check-sharing.mjs (network mocked, concurrent requests deduplicated), check-video-flow.mjs PASS. Static build via `node scripts/build.mjs` PASS; `npm` was unavailable, so no npm invocation is claimed successful. Client cache now expires after six hours with a 100-entry bound; server in-flight dedup is isolate-local, not distributed rate limiting.
+
+Thirty-case matrix remains incomplete: two partially verified positive cases, one negative-search pass, 27 not run; supplementary 光辉岁月 preview and preset regression do not increase that count. No overall YouTube completion claim.
+
+## Release artifact failure and repair
+
+f9d8951 Pages run 46616271495 succeeded, but actual browser loading found a SyntaxError in music-video-search.js and missing candidate UI. A large combined shell result had inserted an output-truncation marker and adjacent player text into that one file's transferred content. This release FAILED production verification. Local source itself remained valid.
+
+Compared all nine uploaded blobs against locally computed Git blob hashes: eight matched, only search differed. Re-transferred search alone and checked returned blob SHA ffe8cc8af1ca6309ce057beda17893acfb721c45 against the local bytes; changed its asset version to 20261201c. Repair commit 14c30b7e76bd3bae641f30e08b798b4e18050b20, tree d15926e342f98c1a4f05533e1c723bc45e88a2e1. Actual post-repair browser check remains required; do not substitute workflow success.
+
+## Repair release verified on the public origin
+
+Pages run 46617079687 succeeded for 14c30b7e76bd3bae641f30e08b798b4e18050b20. Browser actually loaded music-video-search.js?v=20261201c and other changed scripts ?v=20261201b. Real Vespertine release selection automatically returned three candidates (request f4e8ba4c-2780-4315-83ae-cc802785e60e), native video PLAYING 8.678s/3348.141s; new DOM diagnostic state=1. No new script error observed; console retained the older failed 20261201b error. My own note remained unchanged while the separate attributed context correctly described Björk's album instead of the disambiguation list. Draft cancelled without another public share.
+
+Nonexistent-work negative case YTCASE-30 returned no real catalog or video candidates, reason no_matching_videos and explicit visible no-match message, request 79bd7a60-bc2d-44a4-87c2-13d2308287e8. No false fallback and no public write; publication not applicable without a confirmed work.
+
+MM..FOOD regression after repair: Hoe Cakes Mv6kY_-zt-4 PLAYING 6.271s/234.421s; Rapp Snitch Knishes dERcdvcXuE0 PLAYING 6.629s/172.941s. Together with earlier Beef Rapp, all three presets started native playback this turn. Full-duration completion not tested.
+
+Final cleanup aggregate: zero temporary rows, 43 total songs (original count restored); two test activity events removed. Two orphaned uploaded covers remain pending supported Storage API cleanup.

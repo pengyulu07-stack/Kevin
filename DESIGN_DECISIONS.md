@@ -19,3 +19,15 @@ Problem: old screened links risk being counted as completed observations. Choice
 ## D-SRC-001 — start ingestion with explicit museum identity
 
 Evidence: Met collection page/API/Open Access policy, SRC-met. Choice: exact numeric museum id → bounded metadata → provenance + only isPublicDomain images → local review queue. Alternative fuzzy auto-merging rejected: same title is not same work. Source/creator/work/post remain separate concepts. Adapter cannot ingest arbitrary URLs or publish. Validation: real endpoint smoke test, stable id, image rights condition, duplicate upsert, error record. Other adapters remain planned.
+
+## D-YT-003 — separate regex length from repetition
+
+Evidence: real September publish returned invalid repetition count; inspected songs_video_url_check and PostgreSQL regex bounds (https://www.postgresql.org/docs/current/functions-matching.html, 9.7.3). Alternatives: reduce accepted URLs to 255 characters, weaken validation, or preserve HTTPS/whitespace rule and use char_length <=2048. Chose the last. Implementation: migrations/20261201_fix_song_video_url_constraint.sql applied production. Actual boundaries and song/album inserts passed; unchanged RLS.
+
+## D-SRC-002 — context is not the member's voice
+
+Evidence: actual Vespertine composer populated Your note with a disambiguation list and public About reused it. An exact title plus artist mention and the word album was insufficient. Alternatives: auto-fill with a disclaimer, ask for every source use, or keep source context in a separate attributed panel. Chose the separate panel; user can write freely. Reject disambiguation pageprops/text before identity/category checks; require category in introductory paragraph, including Chinese. Implementation: src/song-research.js and src/work-research.js. Local observed-failure fixtures pass; browser production verification tracked independently.
+
+## D-YT-004 — do not silently substitute failed videos
+
+Actual September candidate B2mmDEv0OEk was returned after API checks yet failed native player 150. The user can preview another candidate; the selected aqZxIL4YE2I persisted and played for another account and at 390px. Retain visible native error and explicit user version choice. API response cannot certify region/rights playback; do not auto-publish the first candidate or replace a user's saved choice silently. General catalog language/version distinction remains a known improvement.

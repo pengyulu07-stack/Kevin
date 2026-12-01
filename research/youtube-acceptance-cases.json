@@ -6,9 +6,11 @@
     "kind": "song",
     "language": "en",
     "coverage": "studio; outside preset",
-    "status": "not_run",
+    "status": "partial_pass",
     "expected": "human_review_required",
-    "preset_allowed": false
+    "preset_allowed": false,
+    "evidence": "research/youtube-production-runs-20261201.jsonl",
+    "remaining": "See corresponding run unpassed gates; not full acceptance."
   },
   {
     "id": "YTCASE-02",
@@ -292,9 +294,11 @@
     "kind": "album",
     "language": "en",
     "coverage": "whole album vs one song",
-    "status": "not_run",
+    "status": "partial_pass",
     "expected": "human_review_required",
-    "preset_allowed": false
+    "preset_allowed": false,
+    "evidence": "research/youtube-production-runs-20261201.jsonl",
+    "remaining": "See corresponding run unpassed gates; not full acceptance."
   },
   {
     "id": "YTCASE-28",
@@ -325,8 +329,10 @@
     "kind": "song",
     "language": "none",
     "coverage": "expected absence; review actual provider output",
-    "status": "not_run",
+    "status": "negative_search_pass",
     "expected": "human_review_required",
-    "preset_allowed": false
+    "preset_allowed": false,
+    "evidence": "research/youtube-production-runs-20261201.jsonl",
+    "remaining": "No recording to confirm; no publication performed. Other exception types require separate cases."
   }
 ]

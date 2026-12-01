@@ -5,15 +5,15 @@ Updated 2026-12-01. Status vocabulary: not_started, research, design, implemente
 | ID | Gate | Current status | Required proof |
 |---|---|---|---|
 | YT-01 | Real recording candidates, including simplified/traditional Chinese | production_tested (narrow) | 光辉岁月 returned multiple artists and original album choice on Dec 1; expand languages and same-name cases |
-| YT-02 | Selected recording/release automatically triggers general YouTube search | external_blocked | Dec 1 authenticated request reached v5 and returned unconfigured; server key absent |
-| YT-03 | Search + videos.list verifies public embeddable candidates, version labels | local_tested | Mocked details filtering; real nonpreset acceptance outstanding |
-| YT-04 | User can preview and select; late response/retry preserves selection | local_tested | Delayed-result DOM regression PASS; real provider selection and browser playback still required |
-| YT-05 | Publication persists chosen URL + recording/release identity | external_blocked | Real UI publication in an authorized test target; query exact row; never infer from schema |
-| YT-06 | Refresh, relogin, another user/device play the same saved choice | external_blocked | Second identity plus desktop/mobile player state and error capture |
+| YT-02 | Selected recording/release automatically triggers general YouTube search | production_tested (narrow) | Dec 1 v7 actual September, 光辉岁月 and Vespertine requests; matrix incomplete |
+| YT-03 | Search + videos.list verifies public embeddable candidates, version labels | production_tested (partial) | Three real queries; native September first-candidate 150 contradicts availability. Mandarin and surround versions need better distinction |
+| YT-04 | User can preview and select; late response/retry preserves selection | production_tested (partial) | Real September and Vespertine selection/native playback; delayed-result race tested locally |
+| YT-05 | Publication persists chosen URL + recording/release identity | production_tested (narrow) | Two marked temporary shares saved and SQL-read back; actual regex failure repaired; test posts removed |
+| YT-06 | Refresh, relogin, another user/device play the same saved choice | production_tested (partial) | Both reloads play; September another account/browser and 390px play. Relogin and physical-device tests still open |
 | YT-07 | Configuration/quota/network/auth/no-match/non-embed/invalid-video visible | local_tested (partial) | Mock error mapping and native player errors; production failure states need independent checks |
-| YT-08 | Thirty representative nonpreset cases | design | research/youtube-acceptance-cases.json; no preset ID or mocked response may satisfy a real case |
+| YT-08 | Thirty representative nonpreset cases | production_tested (incomplete) | Two partial positive cases, one negative-search pass, 27 not run; supplemental 光辉岁月 and preset regression excluded from count |
 | YT-09 | System recommendations use same full flow, gaps resolved | not_started | Five old album gaps and per-song matching still open; old 25/30 album playback is historical |
-| SHARE-01 | Song vs album identity and explicit entry-track distinction | implemented | Old rollback tests and Donuts browser observation are dated Nov 22, not full public acceptance |
+| SHARE-01 | Song vs album identity and explicit entry-track distinction | production_tested (partial) | Real Vespertine album release, 12 tracks, whole-album video saved; optional entry-track change/save remains unverified |
 | SHARE-02 | Edit/delete/likes/comments preserve ownership, video and references | local_tested (partial) | RLS rollback test; real cross-user negative and synchronization tests outstanding |
 | IA-01 | Compare actual magazine/work-centered/research prototypes | research | Same works/tasks at 1440, 768, 390 and 320 CSS px; keyboard, reduced-motion, scroll/click cost |
 | SRC-01 | Rights-aware metadata ingestion with stable provider identity | implemented | Initial Met adapter; no automatic canonical merge or public publication |
@@ -25,3 +25,19 @@ Updated 2026-12-01. Status vocabulary: not_started, research, design, implemente
 Each run: case_id, UTC time, deployment commit/function version, environment/origin/viewport, input title/artist/kind, recording/release id, redacted request id, provider reason and candidate IDs/version/channel, user preview/selection, database share id and readback, refresh/relogin/second-user result, player state/error, screenshot location, result and blocker. No keys, headers, passwords or bearer tokens.
 
 A video found by the API may be unavailable for the viewer's region or rights. Verify the actual IFrame player on the public origin; distinguish ready from PLAYING and from full-duration availability. Do not download media to test it. A no-result test passes only if it produces a truthful visible outcome and the expected absence is independently reviewed.
+
+## Additional visual and document gates (extension, not replacement)
+
+| ID | Gate | Current status | Required proof |
+|---|---|---|---|
+| VIS-01 | Stable interaction language plus work-driven visual families | research | Primary visual/historical references; no copied UI system or cover color on every control |
+| VIS-02 | 1000 distinct qualified token plans | not_started | Family review, semantic roles/type/shape/density/image/motion, duplicate rejection, contrast and responsive gates; parameter count alone fails |
+| VIS-03 | Sourced feature model and five diverse recommendations | design | Fact/inference/user flags and confidence; missing features not invented; initial weights calibrated experimentally |
+| VIS-04 | Real desktop/mobile theme choice, default, adjustments and per-share snapshot | not_started | Publish/reload/cross-user independence; algorithm upgrades preserve old published snapshots |
+| ASSET-01 | Work-triggered relevant, rights-cleared dynamic media | research | Work relation and item rights for each asset; no unrelated stock mood images or fixed assets per theme |
+| ASSET-02 | GIF/upload/reduced-motion safety and lifecycle | design | Types, bytes, decode/malware/privacy/delete/moderation/rights; pause/static fallback/performance testing |
+| DOC-01 | Reader ebook vs research document registries | research | Publisher permission, version/ISBN/DOI, actual file/completeness; third-party images separate |
+| DOC-02 | Rights-gated document parsing/retrieval with page attribution | not_started | Actual PDF text/OCR/TOC/pages and cited claims; no full-book-reading claim from abstract or filename |
+| VIS-05 | 20 works in each domain × five rendered recommendations | not_started | 80 works/400 real renders, current/fixed/cover-color/new comparisons, desktop/mobile/task/performance/a11y results |
+
+New deliverables remain required: VISUAL_DESIGN_RESEARCH.md, VISUAL_THEME_REGISTRY.json, VISUAL_MATCHING_SPEC.md, VISUAL_ASSET_REGISTRY.jsonl, DOCUMENT_SOURCE_REGISTRY.csv, DOCUMENT_RESEARCH_EVIDENCE.jsonl, VISUAL_BENCHMARKS.md, VISUAL_TEST_RESULTS.md. None may be called complete merely because its scaffold exists. Prior 120 design objects / 1200 observations / 120 content sources stay independent gates.

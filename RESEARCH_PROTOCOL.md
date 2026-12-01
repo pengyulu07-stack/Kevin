@@ -36,3 +36,11 @@ Run `python3 scripts/check-research.py` after changes. Normal mode validates the
 Read FEATURE_ACCEPTANCE.md, TEST_RESULTS.md, BLOCKERS.md, DESIGN_DECISIONS.md and the registries at every continuation. Record production vs local tests, mocks vs real providers, and old vs current evidence. No final success claim before the corresponding gate is passed.
 
 Artifact availability: screenshot artifacts from Dec 1 are retained in the user's local project. Public upload was rejected by automatic approval; no bypass attempted. Text registries can be versioned separately, but a remote clone without these files cannot independently pass evidence-file validation. This is an explicit distribution limitation, not permission to skip evidence checks.
+
+## Visual and document extension
+
+Apply AGENTS.md and additional FEATURE_ACCEPTANCE gates VIS/ASSET/DOC. Keep specialist visual-history/color/typography/editorial/album/poster/motion research independent from the 1200 product-design observations. Color libraries (OKLab/OKLCH/HCT/Material/Color.js/extraction) support implementation but are not an aesthetic rationale. Music-color studies are population/stimulus-specific evidence, not a deterministic genre palette. Record abstract-only vs methods/results reading.
+
+Qualify high-quality families first; enforce 1000 meaningfully different plans only after semantic contrast, compatible parameter and responsive tests. Benchmark 80 varied works with five actual renders each; algorithm weight calibration and human task outcomes remain separate. Feature assertions and asset relationships require provenance/confidence. No fixed generic material bundle per theme.
+
+Register documents as reader-access resources, research-processing resources, or both only when rights support both. Publisher availability of a sample is not a full PDF; a freely viewable book is not automatically licensed for processing, copying images or redistribution. Track actual file hash/completeness, chapters, page indices and printed page labels. Do not call a book read without the corresponding actual reading evidence.
