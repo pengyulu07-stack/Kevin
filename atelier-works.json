@@ -391,7 +391,8 @@
           "title": "Project Gutenberg · 电子书版本",
           "url": "https://www.gutenberg.org/ebooks/1342",
           "kind": "reader",
-          "reading": "link_pending_recheck"
+          "reading": "provider_temporarily_unavailable",
+          "availability": "2026-12-01 official landing/HTML attempts503 or timeout; underlying print edition not confirmed"
         }
       ],
       "features": [
@@ -427,7 +428,8 @@
           "title": "Project Gutenberg · 电子书资料",
           "url": "https://www.gutenberg.org/ebooks/174",
           "kind": "reader",
-          "reading": "link_pending_recheck"
+          "reading": "provider_temporarily_unavailable",
+          "availability": "2026-12-01 official landing/HTML attempts503 or timeout; underlying print edition not confirmed"
         }
       ],
       "features": [

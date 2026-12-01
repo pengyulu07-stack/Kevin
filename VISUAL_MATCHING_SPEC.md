@@ -35,3 +35,5 @@ Sources and resources remain separate: general color/art scholarship appears at 
 ## Validation and remaining critical gates
 
 See VISUAL_BENCHMARKS.md, VISUAL_TEST_RESULTS.md and TEST_RESULTS.md. Prototype layout/render, local-note/draft refresh, new-release pipeline and queue checks are separate from human preference/task improvement, public publication, physical-device, all-provider and 80-work acceptance. Original 120/1200/120 and 30-case music gates remain unchanged.
+
+Follow-up identity behavior: candidate types are filtered before confirmation, not just rejected afterwards. Repeated lookup of the exact provider/id reuses the reviewed work rather than duplicating it or replacing its researched text; same-title different provider IDs remain separate. The comparison URL preserves work/theme/layout/size; same-browser refresh restores a confirmed custom work from its explicitly local cache. These do not establish cross-device publication.

@@ -52,5 +52,6 @@
     const strip=value=>String(value||'').replace(/<[^>]*>/g,'').slice(0,240);
     return {url,source:safe(info.descriptionurl),credit:strip(m.Artist?.value)+' · '+rights,rights,relation:'exact entity P18',relationSource,licenseUrl:safe(m.LicenseUrl?.value)};
   }
-  window.AilleursCuration={identify,resolve,commonsFile};
+  const sameIdentity=(a,b)=>Boolean(a?.provider&&a?.providerId&&b?.provider&&b?.providerId&&a.provider===b.provider&&String(a.providerId)===String(b.providerId));
+  window.AilleursCuration={identify,resolve,commonsFile,sameIdentity};
 })();
