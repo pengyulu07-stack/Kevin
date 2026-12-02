@@ -36,3 +36,15 @@ Keep the eleven original required ledger/registry deliverable categories and the
 ## Release artifact integrity
 
 Before updating a live ref, compare each uploaded text blob SHA to SHA1("blob " + UTF-8 byte length + NUL + local bytes). Transfer files separately with bounded outputs; never parse an unverified truncated combined tool output as source. Reject truncation markers and missing paths. After deployment check loaded asset versions, console errors and a real user path. A successful Pages workflow does not certify JavaScript integrity.
+
+## 2 December — taxonomy, editorial layouts and route audit
+
+Read requirements/2026-12-02-editorial-taxonomy.txt in full at continuation. It supplements every prior requirement. Add >=50 substantially different publications with >=10 independent valuable interior/spread/case observations each; separate discovery/title/cover-only leads from actual interior reviews. Link this specialist corpus without double-counting the original1200. Maintain EDITORIAL_PUBLICATION_REGISTRY.csv, EDITORIAL_LAYOUT_RESEARCH.md and public/editorial-layout-library.json with evidence, rationale, source rights, fit/exclusion, composable rules and real desktop/mobile/task results. Never flatten a print spread as the webpage, hide controls/captions with collage, or count palette×font variants as qualified1000.
+
+Audit all actual source routes, rooms, Library states, dialogs and dynamic entries; do not count old repo snapshots or unreferenced modules as live pages. Static task cost is not a measured user result. Keep new study tools in existing Atelier; page count is not the goal. Photography must be relevant and rights-labelled, vary scale/role purposefully, and never become generic equal thumbnails. Artwork detail must not be described as a newly found documentary photograph.
+
+Music classification spans genres/styles/scenes/regions/eras/movements, multi-parent/related terms, aliases, cultural context and sourced confidence. Official catalog ingestion is identity evidence, not thousands of completed cultural reviews; relations need independent support. No giant UI menus, title-only merges or direct genre→color/personality inference. Preserve explicit Apple/iTunes preview versus user-requested YouTube playback.
+
+Future recommendation research is required now; large personalized algorithms, daily30 and time/context playlists are later. Stage according to actual data/scale/cost. Separate domain preferences and visual taste, explicit mood/context from inferred behavior; consent, erase/off/edit/explain/exploration/diversity are contract gates. No new passive telemetry while only the research contract exists. Time never rigidly excludes genres. Optimize cultural discovery, not solely session length/plays.
+
+User now authorizes downloading lawful project resources and publishing explicitly redistributable ones to the existing repository. This does not license protected magazine scans, article bodies or unreviewed images. Keep item-level author/source/rights/relation/conditions; do not retry previously rejected private screenshot publication via another transport.

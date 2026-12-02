@@ -41,3 +41,14 @@ A video found by the API may be unavailable for the viewer's region or rights. V
 | VIS-05 | 20 works in each domain × five rendered recommendations | local_tested (eight-work subset) | 80 works/400 real renders, current/fixed/cover-color/new comparisons, desktop/mobile/task/performance/a11y results |
 
 New deliverables remain required: VISUAL_DESIGN_RESEARCH.md, VISUAL_THEME_REGISTRY.json, VISUAL_MATCHING_SPEC.md, VISUAL_ASSET_REGISTRY.jsonl, DOCUMENT_SOURCE_REGISTRY.csv, DOCUMENT_RESEARCH_EVIDENCE.jsonl, VISUAL_BENCHMARKS.md, VISUAL_TEST_RESULTS.md. None may be called complete merely because its scaffold exists. Prior 120 design objects / 1200 observations / 120 content sources stay independent gates.
+
+## 2 December additional gates — no replacement of original targets
+
+| ID | Gate | Current status | Required proof |
+|---|---|---|---|
+| EDIT-01 | 50 publications ×10 independent interior/spread/case studies | research | 56 discovery candidates;3 publications partially visually observed, none passed10-case gate; exact scope in editorial ledger |
+| EDIT-02 | Composable layout capabilities, same-content controls and four-domain experiments inside Atelier | local_tested (two-work pre-final subset) |3 provisional methods; current/card controls; real Wheat Field and MM..FOOD observations. Final integration/all-domain/task/aesthetic qualification pending |
+| NAV-01 | All source routes/states/entries/redundancy audit | local_tested (static only) |80 typed nodes/67 edges/160 code anchors,8 static journeys; live task cost and consolidation proposals unverified |
+| TAX-01 | Real fine-grained multi-axis cultural classification | local_tested (catalog subset) |2228 official IDs/names,2 lexical enrichments/76 aliases/7 sourced edges; other facets/cultural histories incomplete. No actual browser search acceptance |
+| REC-01 | Scale-appropriate future recommendation research/interfaces | research | actual methods/limits/dated sources, consent/domain isolation/explanation/clear/off/diversity; no premature tracking/model |
+| PHOTO-01 | Real content-related image roles and reading rhythm | research | source/author/item rights, varied composition and responsive/cropping/task evidence; no unrelated stock or fake documentary images |

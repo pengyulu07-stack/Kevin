@@ -1,0 +1,5530 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02",
+  "title": "AILLEURS 全站静态导航审计",
+  "status": "static_inventory_reviewable_ui_not_tested",
+  "methodology": {
+    "scope": "当前源 HTML / query-hash 路由 / Today和Library状态 / 活跃脚本主要dialogs和panels",
+    "evidence_type": "local_source_inspection",
+    "click_cost_basis": "static_estimate",
+    "actual_ui_tests": 0,
+    "counting": "物理文件、screen、局部状态和面板分别计数，不相加称为独立页面。",
+    "not_claimed": [
+      "用户任务实测",
+      "真实点击成功",
+      "权限安全通过",
+      "数据库保存或外部媒体播放成功"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "page-index",
+      "label": "主站",
+      "type": "page",
+      "parent": null,
+      "url": "index.html",
+      "task": "主站",
+      "content": [
+        "Today",
+        "Library",
+        "Lobby",
+        "详情",
+        "播放",
+        "分享"
+      ],
+      "entry_points": [
+        "直接 URL"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "Today",
+          "Library",
+          "Lobby",
+          "详情",
+          "播放",
+          "分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "public_shell",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 1,
+          "anchor": "<!doctype",
+          "match": "case_insensitive"
+        },
+        {
+          "file": "scripts/build.mjs",
+          "line": 12,
+          "anchor": "await cp(join(root, 'public'), out",
+          "match": "case_sensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "page-atelier",
+      "label": "Atelier 实验比较",
+      "type": "page",
+      "parent": null,
+      "url": "atelier.html",
+      "task": "Atelier 实验比较",
+      "content": [
+        "主题比较",
+        "结构比较",
+        "文献入口",
+        "新作品检索",
+        "版式研究",
+        "任务记录",
+        "导航审计",
+        "分类研究"
+      ],
+      "entry_points": [
+        "直接 URL",
+        "Preferences → Atelier"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "主题比较",
+          "结构比较",
+          "文献入口",
+          "新作品检索",
+          "版式研究",
+          "任务记录",
+          "导航审计",
+          "分类研究"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_or_prototype",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 1,
+          "anchor": "<!doctype",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "page-work-view",
+      "label": "作品原型渲染",
+      "type": "page",
+      "parent": null,
+      "url": "work-view.html",
+      "task": "作品原型渲染",
+      "content": [
+        "三种结构",
+        "五主题",
+        "媒体/阅读",
+        "本机表达"
+      ],
+      "entry_points": [
+        "直接 URL"
+      ],
+      "duplicates_with": [
+        "dialog-editorial",
+        "dialog-music-discussion-dialog"
+      ],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "三种结构",
+          "五主题",
+          "媒体/阅读",
+          "本机表达"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_or_prototype",
+      "evidence": [
+        {
+          "file": "work-view.html",
+          "line": 1,
+          "anchor": "<!doctype",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "page-admin",
+      "label": "编辑管理",
+      "type": "internal",
+      "parent": null,
+      "url": "admin.html",
+      "task": "编辑管理",
+      "content": [
+        "登录",
+        "策展台",
+        "内容管理"
+      ],
+      "entry_points": [
+        "直接 URL"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "登录",
+          "策展台",
+          "内容管理"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_or_prototype",
+      "evidence": [
+        {
+          "file": "admin.html",
+          "line": 1,
+          "anchor": "<!doctype",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "page-qa",
+      "label": "音乐分享测试 fixture",
+      "type": "internal",
+      "parent": null,
+      "url": "qa/music-share-fixture.html",
+      "task": "音乐分享测试 fixture",
+      "content": [
+        "隔离测试"
+      ],
+      "entry_points": [
+        "直接 URL"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "隔离测试"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_or_prototype",
+      "evidence": [
+        {
+          "file": "qa/music-share-fixture.html",
+          "line": 1,
+          "anchor": "<!doctype",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "route-welcome",
+      "label": "Today",
+      "type": "route",
+      "parent": "page-index",
+      "url": "./",
+      "task": "Today",
+      "content": [
+        "纸质日历",
+        "房间",
+        "当日策展",
+        "成员分享"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "纸质日历",
+          "房间",
+          "当日策展",
+          "成员分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 0,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "welcome",
+      "selector": "#welcome"
+    },
+    {
+      "id": "route-following",
+      "label": "Following 旧入口",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?page=following",
+      "task": "Following 旧入口",
+      "content": [
+        "兼容并转入 Library/Following"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [
+        "library-following"
+      ],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "兼容并转入 Library/Following"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "following",
+      "selector": "#following-screen"
+    },
+    {
+      "id": "route-explore",
+      "label": "Library",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?page=explore",
+      "task": "Library",
+      "content": [
+        "Selected songs",
+        "Likes",
+        "Following",
+        "Your shares",
+        "All shares"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "Selected songs",
+          "Likes",
+          "Following",
+          "Your shares",
+          "All shares"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "explore",
+      "selector": "#explore-screen"
+    },
+    {
+      "id": "route-lobby",
+      "label": "Lobby",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?page=lobby&day={day}",
+      "task": "Lobby",
+      "content": [
+        "六个空间入口",
+        "Your entrance"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "六个空间入口",
+          "Your entrance"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "lobby",
+      "selector": "#taxi-lobby"
+    },
+    {
+      "id": "route-music-hub",
+      "label": "Music hub",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=music&day={day}&view=hub",
+      "task": "Music hub",
+      "content": [
+        "分类/语言榜",
+        "关注榜",
+        "小组",
+        "播放列表",
+        "创建分类"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "分类/语言榜",
+          "关注榜",
+          "小组",
+          "播放列表",
+          "创建分类"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 2,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "music-hub",
+      "selector": "#music-hub"
+    },
+    {
+      "id": "route-playlists",
+      "label": "Playlists",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=playlists[&list={id}][&group={id}]",
+      "task": "Playlists",
+      "content": [
+        "公共/小组列表",
+        "曲目",
+        "创建/编辑/名称整理"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "公共/小组列表",
+          "曲目",
+          "创建/编辑/名称整理"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "playlists",
+      "selector": "#playlists-screen"
+    },
+    {
+      "id": "route-music",
+      "label": "音乐 Top 榜",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=music&day={day}&view=top[&genre={key}][&period=all]",
+      "task": "音乐 Top 榜",
+      "content": [
+        "排名",
+        "全部音乐",
+        "分享"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [
+        "route-music-all",
+        "today-music"
+      ],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "排名",
+          "全部音乐",
+          "分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "music",
+      "selector": "#music-gallery"
+    },
+    {
+      "id": "route-music-all",
+      "label": "全部音乐",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=music&day={day}&view=all[&genre={key}]",
+      "task": "全部音乐",
+      "content": [
+        "日期",
+        "单曲/专辑",
+        "播放",
+        "讨论",
+        "点赞",
+        "编辑"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [
+        "route-music",
+        "library-all"
+      ],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期",
+          "单曲/专辑",
+          "播放",
+          "讨论",
+          "点赞",
+          "编辑"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "music-all",
+      "selector": "#today"
+    },
+    {
+      "id": "route-group",
+      "label": "私密音乐小组",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=group&group={id}&day={day}&view=top[&period=all]",
+      "task": "私密音乐小组",
+      "content": [
+        "成员音乐",
+        "榜单",
+        "讨论",
+        "播放列表",
+        "视觉建议",
+        "邀请码"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "成员音乐",
+          "榜单",
+          "讨论",
+          "播放列表",
+          "视觉建议",
+          "邀请码"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "group",
+      "selector": "#group-screen"
+    },
+    {
+      "id": "route-forum",
+      "label": "Forum 排行",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=forum&day={day}&view=top",
+      "task": "Forum 排行",
+      "content": [
+        "排行",
+        "全部帖子",
+        "发帖"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "排行",
+          "全部帖子",
+          "发帖"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "forum",
+      "selector": "#forum-rank"
+    },
+    {
+      "id": "route-forum-all",
+      "label": "Forum 全部分享",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=forum&day={day}&view=all",
+      "task": "Forum 全部分享",
+      "content": [
+        "日期",
+        "图文",
+        "发帖",
+        "讨论"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期",
+          "图文",
+          "发帖",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "forum-all",
+      "selector": "#generic-feed"
+    },
+    {
+      "id": "route-daily-all",
+      "label": "Daily Life 全部分享",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=daily&day={day}&view=all",
+      "task": "Daily Life 全部分享",
+      "content": [
+        "日期",
+        "图文",
+        "发帖",
+        "讨论"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期",
+          "图文",
+          "发帖",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "daily-all",
+      "selector": "#generic-feed"
+    },
+    {
+      "id": "route-film-all",
+      "label": "Film 全部分享",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=film&day={day}&view=all",
+      "task": "Film 全部分享",
+      "content": [
+        "日期",
+        "图文",
+        "发帖",
+        "讨论"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期",
+          "图文",
+          "发帖",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "film-all",
+      "selector": "#generic-feed"
+    },
+    {
+      "id": "route-art-all",
+      "label": "Art 全部分享",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=art&day={day}&view=all",
+      "task": "Art 全部分享",
+      "content": [
+        "日期",
+        "图文",
+        "发帖",
+        "讨论"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期",
+          "图文",
+          "发帖",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "art-all",
+      "selector": "#generic-feed"
+    },
+    {
+      "id": "route-books-all",
+      "label": "Books 全部分享",
+      "type": "route",
+      "parent": "page-index",
+      "url": "?space=books&day={day}&view=all",
+      "task": "Books 全部分享",
+      "content": [
+        "日期",
+        "图文",
+        "发帖",
+        "讨论"
+      ],
+      "entry_points": [
+        "routeScreen(URLSearchParams)",
+        "页面内事件，见 edges"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期",
+          "图文",
+          "发帖",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "route_supported",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 21,
+          "anchor": "const screens =",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "screen_key": "books-all",
+      "selector": "#generic-feed"
+    },
+    {
+      "id": "today-music",
+      "label": "Today / Music",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Today / Music",
+      "content": [
+        "主题发现",
+        "编辑内容",
+        "成员分享"
+      ],
+      "entry_points": [
+        "Today 房间按钮",
+        "横向手势"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留领域视觉差异；把房间状态纳入 URL 的方案待比较。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "主题发现",
+          "编辑内容",
+          "成员分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 13,
+          "anchor": "key:'music'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 0,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "today-film",
+      "label": "Today / Film",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Today / Film",
+      "content": [
+        "主题发现",
+        "编辑内容",
+        "成员分享"
+      ],
+      "entry_points": [
+        "Today 房间按钮",
+        "横向手势"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留领域视觉差异；把房间状态纳入 URL 的方案待比较。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "主题发现",
+          "编辑内容",
+          "成员分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 14,
+          "anchor": "key:'film'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "today-art",
+      "label": "Today / Art",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Today / Art",
+      "content": [
+        "主题发现",
+        "编辑内容",
+        "成员分享"
+      ],
+      "entry_points": [
+        "Today 房间按钮",
+        "横向手势"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留领域视觉差异；把房间状态纳入 URL 的方案待比较。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "主题发现",
+          "编辑内容",
+          "成员分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 15,
+          "anchor": "key:'art'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "today-books",
+      "label": "Today / Books",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Today / Books",
+      "content": [
+        "主题发现",
+        "编辑内容",
+        "成员分享"
+      ],
+      "entry_points": [
+        "Today 房间按钮",
+        "横向手势"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留领域视觉差异；把房间状态纳入 URL 的方案待比较。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "主题发现",
+          "编辑内容",
+          "成员分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 16,
+          "anchor": "key:'books'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "today-daily",
+      "label": "Today / Daily Life",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Today / Daily Life",
+      "content": [
+        "主题发现",
+        "编辑内容",
+        "成员分享"
+      ],
+      "entry_points": [
+        "Today 房间按钮",
+        "横向手势"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留领域视觉差异；把房间状态纳入 URL 的方案待比较。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "主题发现",
+          "编辑内容",
+          "成员分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 17,
+          "anchor": "key:'daily'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "today-news",
+      "label": "Today / News",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Today / News",
+      "content": [
+        "新闻搜索/分类",
+        "文化文章",
+        "外部来源",
+        "建议投稿",
+        "讨论"
+      ],
+      "entry_points": [
+        "Today 房间按钮",
+        "横向手势",
+        "Lobby / News"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留领域视觉差异；把房间状态纳入 URL 的方案待比较。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "新闻搜索/分类",
+          "文化文章",
+          "外部来源",
+          "建议投稿",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 18,
+          "anchor": "key:'news'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "library-selection",
+      "label": "Library / Selected songs",
+      "type": "state",
+      "parent": "route-explore",
+      "url": null,
+      "task": "Library / Selected songs",
+      "content": [
+        "选曲库"
+      ],
+      "entry_points": [
+        "Library 标签"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留五类真实任务；需支持细分状态直接链接与返回恢复。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "选曲库"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 106,
+          "anchor": "libraryView='selection'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 1,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "library-likes",
+      "label": "Library / Likes",
+      "type": "state",
+      "parent": "route-explore",
+      "url": null,
+      "task": "Library / Likes",
+      "content": [
+        "搜索",
+        "类别筛选",
+        "列表/网格",
+        "播放"
+      ],
+      "entry_points": [
+        "Library 标签"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留五类真实任务；需支持细分状态直接链接与返回恢复。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "搜索",
+          "类别筛选",
+          "列表/网格",
+          "播放"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 106,
+          "anchor": "libraryView='selection'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 2,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "library-following",
+      "label": "Library / Following",
+      "type": "state",
+      "parent": "route-explore",
+      "url": null,
+      "task": "Library / Following",
+      "content": [
+        "关注榜单",
+        "小组",
+        "人物",
+        "启发式推荐",
+        "最新分享"
+      ],
+      "entry_points": [
+        "Library 标签"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留五类真实任务；需支持细分状态直接链接与返回恢复。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "关注榜单",
+          "小组",
+          "人物",
+          "启发式推荐",
+          "最新分享"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 106,
+          "anchor": "libraryView='selection'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 2,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "library-mine",
+      "label": "Library / Your shares",
+      "type": "state",
+      "parent": "route-explore",
+      "url": null,
+      "task": "Library / Your shares",
+      "content": [
+        "搜索",
+        "类别筛选",
+        "列表/网格",
+        "播放"
+      ],
+      "entry_points": [
+        "Library 标签"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留五类真实任务；需支持细分状态直接链接与返回恢复。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "搜索",
+          "类别筛选",
+          "列表/网格",
+          "播放"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 106,
+          "anchor": "libraryView='selection'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 2,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "library-all",
+      "label": "Library / All shares",
+      "type": "state",
+      "parent": "route-explore",
+      "url": null,
+      "task": "Library / All shares",
+      "content": [
+        "搜索",
+        "类别筛选",
+        "列表/网格",
+        "播放"
+      ],
+      "entry_points": [
+        "Library 标签"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留五类真实任务；需支持细分状态直接链接与返回恢复。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "搜索",
+          "类别筛选",
+          "列表/网格",
+          "播放"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 106,
+          "anchor": "libraryView='selection'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": 2,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-auth-dialog",
+      "label": "登录 / 注册",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "登录 / 注册",
+      "content": [
+        "登录",
+        "注册",
+        "昵称"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "登录",
+          "注册",
+          "昵称"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 84,
+          "anchor": "id=\"auth-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#auth-dialog"
+    },
+    {
+      "id": "dialog-profile-dialog",
+      "label": "Account & playback",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "Account & playback",
+      "content": [
+        "本人资料",
+        "默认平台",
+        "登出"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [
+        "dialog-appearance",
+        "panel-preferences"
+      ],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "本人资料",
+          "默认平台",
+          "登出"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 85,
+          "anchor": "id=\"profile-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#profile-dialog"
+    },
+    {
+      "id": "dialog-upload-dialog",
+      "label": "分享单曲 / 专辑",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "分享单曲 / 专辑",
+      "content": [
+        "录音搜索",
+        "版本确认",
+        "Song/Album",
+        "YouTube 候选/试听",
+        "封面/图片",
+        "笔记",
+        "分类/语种",
+        "发布"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [
+        "dialog-group-song-dialog"
+      ],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "录音搜索",
+          "版本确认",
+          "Song/Album",
+          "YouTube 候选/试听",
+          "封面/图片",
+          "笔记",
+          "分类/语种",
+          "发布"
+        ]
+      },
+      "priority": "P0",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 86,
+          "anchor": "id=\"upload-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#upload-dialog"
+    },
+    {
+      "id": "dialog-generic-post-dialog",
+      "label": "文化图文分享",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "文化图文分享",
+      "content": [
+        "标题",
+        "文字",
+        "图片",
+        "来源"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "标题",
+          "文字",
+          "图片",
+          "来源"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 87,
+          "anchor": "id=\"generic-post-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#generic-post-dialog"
+    },
+    {
+      "id": "dialog-generic-discussion-dialog",
+      "label": "文化图文讨论",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "文化图文讨论",
+      "content": [
+        "分享正文",
+        "点赞",
+        "评论",
+        "图片",
+        "回复"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "分享正文",
+          "点赞",
+          "评论",
+          "图片",
+          "回复"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 88,
+          "anchor": "id=\"generic-discussion-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#generic-discussion-dialog"
+    },
+    {
+      "id": "dialog-feedback-dialog",
+      "label": "反馈",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "反馈",
+      "content": [
+        "反馈文字"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "反馈文字"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 89,
+          "anchor": "id=\"feedback-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#feedback-dialog"
+    },
+    {
+      "id": "dialog-music-discussion-dialog",
+      "label": "成员音乐详情 / 讨论",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "成员音乐详情 / 讨论",
+      "content": [
+        "单曲/专辑语境",
+        "播放",
+        "点赞",
+        "评论",
+        "图片",
+        "回复",
+        "作者/编辑"
+      ],
+      "entry_points": [
+        "相应页面按钮"
+      ],
+      "duplicates_with": [
+        "dialog-editorial",
+        "page-work-view"
+      ],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "单曲/专辑语境",
+          "播放",
+          "点赞",
+          "评论",
+          "图片",
+          "回复",
+          "作者/编辑"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 90,
+          "anchor": "id=\"music-discussion-dialog\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#music-discussion-dialog"
+    },
+    {
+      "id": "dialog-author",
+      "label": "编辑本人分享 / 回复",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "编辑本人分享 / 回复",
+      "content": [
+        "本人内容编辑",
+        "图片/来源",
+        "音乐版本字段"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "本人内容编辑",
+          "图片/来源",
+          "音乐版本字段"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/author-tools.js",
+          "line": 3,
+          "anchor": "author-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-appearance",
+      "label": "Your entrance",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "Your entrance",
+      "content": [
+        "入口背景",
+        "图片",
+        "菜单布局",
+        "通知偏好"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [
+        "dialog-profile-dialog",
+        "panel-preferences"
+      ],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "入口背景",
+          "图片",
+          "菜单布局",
+          "通知偏好"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/appearance.js",
+          "line": 6,
+          "anchor": "appearance-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-category",
+      "label": "创建音乐分类",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "创建音乐分类",
+      "content": [
+        "名称",
+        "说明"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "名称",
+          "说明"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/categories.js",
+          "line": 3,
+          "anchor": "category-create-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-guide",
+      "label": "使用教程",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "使用教程",
+      "content": [
+        "中英文说明"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "中英文说明"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-guide.js",
+          "line": 3,
+          "anchor": "site-guide",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-playlist",
+      "label": "播放列表创建 / 编辑",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "播放列表创建 / 编辑",
+      "content": [
+        "标题",
+        "说明",
+        "封面",
+        "名称整理",
+        "来源"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "标题",
+          "说明",
+          "封面",
+          "名称整理",
+          "来源"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/playlists.js",
+          "line": 8,
+          "anchor": "playlist-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-member",
+      "label": "成员资料",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "成员资料",
+      "content": [
+        "关注",
+        "成员音乐",
+        "其他分享",
+        "粉丝"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "关注",
+          "成员音乐",
+          "其他分享",
+          "粉丝"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/social.js",
+          "line": 3,
+          "anchor": "member-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-editorial",
+      "label": "编辑策展作品详情",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "编辑策展作品详情",
+      "content": [
+        "介绍",
+        "曲目",
+        "媒体",
+        "图像",
+        "来源",
+        "相关阅读",
+        "点赞/讨论"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [
+        "dialog-music-discussion-dialog",
+        "page-work-view"
+      ],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "介绍",
+          "曲目",
+          "媒体",
+          "图像",
+          "来源",
+          "相关阅读",
+          "点赞/讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/editorial-detail.js",
+          "line": 4,
+          "anchor": "editorial-detail",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-news",
+      "label": "文化文章详情",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "文化文章详情",
+      "content": [
+        "文章或摘要",
+        "图片",
+        "来源",
+        "讨论"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "文章或摘要",
+          "图片",
+          "来源",
+          "讨论"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/news.js",
+          "line": 94,
+          "anchor": "ailleurs-news-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-news-suggest",
+      "label": "推荐文化资讯",
+      "type": "dialog",
+      "parent": "page-index",
+      "url": null,
+      "task": "推荐文化资讯",
+      "content": [
+        "URL",
+        "类别",
+        "备注",
+        "人工审核反馈"
+      ],
+      "entry_points": [
+        "对应页面操作；具体 handler 见源文件"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "URL",
+          "类别",
+          "备注",
+          "人工审核反馈"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/news.js",
+          "line": 198,
+          "anchor": "ailleurs-news-suggest",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "dialog-group-create-dialog",
+      "label": "创建私密小组",
+      "type": "dialog",
+      "parent": "route-music-hub",
+      "url": null,
+      "task": "创建私密小组",
+      "content": [
+        "名称",
+        "密码"
+      ],
+      "entry_points": [
+        "小组相应按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "名称",
+          "密码"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 207,
+          "anchor": "addDialog('group-create-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#group-create-dialog"
+    },
+    {
+      "id": "dialog-group-join-dialog",
+      "label": "加入私密小组",
+      "type": "dialog",
+      "parent": "route-music-hub",
+      "url": null,
+      "task": "加入私密小组",
+      "content": [
+        "邀请码",
+        "密码"
+      ],
+      "entry_points": [
+        "小组相应按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "邀请码",
+          "密码"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 208,
+          "anchor": "addDialog('group-join-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#group-join-dialog"
+    },
+    {
+      "id": "dialog-group-song-dialog",
+      "label": "小组音乐分享",
+      "type": "dialog",
+      "parent": "route-group",
+      "url": null,
+      "task": "小组音乐分享",
+      "content": [
+        "歌曲",
+        "艺人",
+        "笔记",
+        "分类",
+        "音频",
+        "链接",
+        "封面",
+        "可选公共同步"
+      ],
+      "entry_points": [
+        "小组相应按钮"
+      ],
+      "duplicates_with": [
+        "dialog-upload-dialog"
+      ],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "歌曲",
+          "艺人",
+          "笔记",
+          "分类",
+          "音频",
+          "链接",
+          "封面",
+          "可选公共同步"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 209,
+          "anchor": "addDialog('group-song-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#group-song-dialog"
+    },
+    {
+      "id": "dialog-group-discussion-dialog",
+      "label": "小组音乐讨论",
+      "type": "dialog",
+      "parent": "route-group",
+      "url": null,
+      "task": "小组音乐讨论",
+      "content": [
+        "歌曲",
+        "点赞/反应",
+        "评论/回复"
+      ],
+      "entry_points": [
+        "小组相应按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "歌曲",
+          "点赞/反应",
+          "评论/回复"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 210,
+          "anchor": "addDialog('group-discussion-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#group-discussion-dialog"
+    },
+    {
+      "id": "dialog-group-art-dialog",
+      "label": "小组视觉建议",
+      "type": "dialog",
+      "parent": "route-group",
+      "url": null,
+      "task": "小组视觉建议",
+      "content": [
+        "成员上传",
+        "位置选择",
+        "创建者选用"
+      ],
+      "entry_points": [
+        "小组相应按钮"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "成员上传",
+          "位置选择",
+          "创建者选用"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 211,
+          "anchor": "addDialog('group-art-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#group-art-dialog"
+    },
+    {
+      "id": "panel-player",
+      "label": "持续播放 dock",
+      "type": "panel",
+      "parent": "page-index",
+      "url": null,
+      "task": "持续播放 dock",
+      "content": [
+        "当前曲目",
+        "上/下一首",
+        "连续队列",
+        "详情",
+        "原平台",
+        "关闭"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "当前曲目",
+          "上/下一首",
+          "连续队列",
+          "详情",
+          "原平台",
+          "关闭"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/listen.js",
+          "line": 9,
+          "anchor": "daytone-player-dock",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-notifications",
+      "label": "通知",
+      "type": "panel",
+      "parent": "page-index",
+      "url": null,
+      "task": "通知",
+      "content": [
+        "通知列表",
+        "事件定位",
+        "回复焦点",
+        "设置"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "通知列表",
+          "事件定位",
+          "回复焦点",
+          "设置"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/notifications.js",
+          "line": 8,
+          "anchor": "notification-panel",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-preferences",
+      "label": "Preferences",
+      "type": "panel",
+      "parent": "page-index",
+      "url": null,
+      "task": "Preferences",
+      "content": [
+        "语言",
+        "账户播放",
+        "教程",
+        "Atelier"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "语言",
+          "账户播放",
+          "教程",
+          "Atelier"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 33,
+          "anchor": "id=\"site-preferences\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-calendar",
+      "label": "纸质日历",
+      "type": "panel",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "纸质日历",
+      "content": [
+        "日期/月切换",
+        "日预览",
+        "关注榜单",
+        "反馈"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "日期/月切换",
+          "日预览",
+          "关注榜单",
+          "反馈"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 50,
+          "anchor": "id=\"calendar-grid\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-layout",
+      "label": "Edition / Scenes",
+      "type": "state",
+      "parent": "route-welcome",
+      "url": null,
+      "task": "Edition / Scenes",
+      "content": [
+        "编辑布局",
+        "场景布局",
+        "本机偏好"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "编辑布局",
+          "场景布局",
+          "本机偏好"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 63,
+          "anchor": "daytone-display-mode",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-library-filters",
+      "label": "Library 搜索 / 筛选 / 排列",
+      "type": "state",
+      "parent": "route-explore",
+      "url": null,
+      "task": "Library 搜索 / 筛选 / 排列",
+      "content": [
+        "搜索",
+        "领域/单曲/专辑筛选",
+        "网格/列表",
+        "播放可用曲目",
+        "Playlists"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "搜索",
+          "领域/单曲/专辑筛选",
+          "网格/列表",
+          "播放可用曲目",
+          "Playlists"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 106,
+          "anchor": "libraryLayout='grid'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-playlist-detail",
+      "label": "播放列表详情",
+      "type": "state",
+      "parent": "route-playlists",
+      "url": null,
+      "task": "播放列表详情",
+      "content": [
+        "曲目",
+        "复制名称",
+        "来源",
+        "所有者编辑",
+        "返回"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "曲目",
+          "复制名称",
+          "来源",
+          "所有者编辑",
+          "返回"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/playlists.js",
+          "line": 54,
+          "anchor": "function openItem(",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-group-options",
+      "label": "小组时间范围与全列表",
+      "type": "state",
+      "parent": "route-group",
+      "url": null,
+      "task": "小组时间范围与全列表",
+      "content": [
+        "Today/All time",
+        "日期",
+        "列表展开"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "Today/All time",
+          "日期",
+          "列表展开"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 289,
+          "anchor": "group-toggle-list",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-image",
+      "label": "编辑作品图像放大",
+      "type": "panel",
+      "parent": "dialog-editorial",
+      "url": null,
+      "task": "编辑作品图像放大",
+      "content": [
+        "大图",
+        "关闭",
+        "Escape"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "retain",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "大图",
+          "关闭",
+          "Escape"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/editorial-detail.js",
+          "line": 127,
+          "anchor": "editorial-lightbox",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-composer-options",
+      "label": "录音 / 视频 / 素材选择",
+      "type": "panel",
+      "parent": "dialog-upload-dialog",
+      "url": null,
+      "task": "录音 / 视频 / 素材选择",
+      "content": [
+        "录音候选",
+        "版本",
+        "视频试听/确认",
+        "素材",
+        "错误可见"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "panel",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "录音候选",
+          "版本",
+          "视频试听/确认",
+          "素材",
+          "错误可见"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/music-composer.js",
+          "line": 16,
+          "anchor": "YouTube",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "panel-local-work",
+      "label": "作品原型本机表达",
+      "type": "panel",
+      "parent": "page-work-view",
+      "url": null,
+      "task": "作品原型本机表达",
+      "content": [
+        "本机收藏",
+        "笔记",
+        "外观",
+        "图像",
+        "关闭动效"
+      ],
+      "entry_points": [
+        "父页面/面板内相应操作"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "本机收藏",
+          "笔记",
+          "外观",
+          "图像",
+          "关闭动效"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/work-view.js",
+          "line": 4,
+          "anchor": "localStorage",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "anchor-song",
+      "label": "歌曲定位链接",
+      "type": "anchor",
+      "parent": "route-music-all",
+      "url": "?day={day}#song-{id}",
+      "task": "歌曲定位链接",
+      "content": [
+        "加载日期/类别",
+        "定位列表行；不等于自动打开详情"
+      ],
+      "entry_points": [
+        "复制分享链接",
+        "成员资料链接"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "加载日期/类别",
+          "定位列表行；不等于自动打开详情"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/main.js",
+          "line": 348,
+          "anchor": "#song-",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "anchor-post",
+      "label": "图文定位链接",
+      "type": "anchor",
+      "parent": "route-forum-all",
+      "url": "?space={space}&day={day}&view=all#post-{id}",
+      "task": "图文定位链接",
+      "content": [
+        "加载日期/类别",
+        "定位列表行；不等于自动打开详情"
+      ],
+      "entry_points": [
+        "复制分享链接",
+        "成员资料链接"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "integrate",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "加载日期/类别",
+          "定位列表行；不等于自动打开详情"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "source_defined",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 287,
+          "anchor": "#post-",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "admin-auth",
+      "label": "管理登录",
+      "type": "internal",
+      "parent": "page-admin",
+      "url": null,
+      "task": "管理登录",
+      "content": [
+        "管理页相应表单；客户端结构不证明授权安全"
+      ],
+      "entry_points": [
+        "直接管理页 → 登录/角色状态"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "管理页相应表单；客户端结构不证明授权安全"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_role_conditioned",
+      "evidence": [
+        {
+          "file": "admin.html",
+          "line": 5,
+          "anchor": "id=\"admin-auth\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#admin-auth"
+    },
+    {
+      "id": "admin-curator",
+      "label": "策展台",
+      "type": "internal",
+      "parent": "page-admin",
+      "url": null,
+      "task": "策展台",
+      "content": [
+        "管理页相应表单；客户端结构不证明授权安全"
+      ],
+      "entry_points": [
+        "直接管理页 → 登录/角色状态"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "管理页相应表单；客户端结构不证明授权安全"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_role_conditioned",
+      "evidence": [
+        {
+          "file": "admin.html",
+          "line": 6,
+          "anchor": "id=\"curator-desk\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#curator-desk"
+    },
+    {
+      "id": "admin-desk",
+      "label": "内容管理台",
+      "type": "internal",
+      "parent": "page-admin",
+      "url": null,
+      "task": "内容管理台",
+      "content": [
+        "管理页相应表单；客户端结构不证明授权安全"
+      ],
+      "entry_points": [
+        "直接管理页 → 登录/角色状态"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "管理页相应表单；客户端结构不证明授权安全"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_role_conditioned",
+      "evidence": [
+        {
+          "file": "admin.html",
+          "line": 7,
+          "anchor": "id=\"admin-desk\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#admin-desk"
+    },
+    {
+      "id": "admin-edit",
+      "label": "管理编辑",
+      "type": "internal",
+      "parent": "page-admin",
+      "url": null,
+      "task": "管理编辑",
+      "content": [
+        "管理页相应表单；客户端结构不证明授权安全"
+      ],
+      "entry_points": [
+        "直接管理页 → 登录/角色状态"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": [
+          "管理页相应表单；客户端结构不证明授权安全"
+        ]
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "internal_role_conditioned",
+      "evidence": [
+        {
+          "file": "admin.html",
+          "line": 8,
+          "anchor": "id=\"admin-edit\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#admin-edit"
+    },
+    {
+      "id": "atelier-compare",
+      "label": "作品主题 / 结构比较",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "作品主题 / 结构比较",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 7,
+          "anchor": "id=\"preview-grid\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#preview-grid"
+    },
+    {
+      "id": "atelier-reading",
+      "label": "Reading table",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "Reading table",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 8,
+          "anchor": "id=\"document-list\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#document-list"
+    },
+    {
+      "id": "atelier-discover",
+      "label": "新作品策展实验",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "新作品策展实验",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 9,
+          "anchor": "id=\"discover-form\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#discover-form"
+    },
+    {
+      "id": "atelier-editorial",
+      "label": "Editorial Design / Magazine Layout",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "Editorial Design / Magazine Layout",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 11,
+          "anchor": "id=\"editorial-study\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#editorial-study"
+    },
+    {
+      "id": "atelier-tasks",
+      "label": "本机任务记录",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "本机任务记录",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 16,
+          "anchor": "id=\"task-start\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#task-start"
+    },
+    {
+      "id": "atelier-navigation",
+      "label": "导航审计",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "导航审计",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 18,
+          "anchor": "id=\"navigation-study\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#navigation-study"
+    },
+    {
+      "id": "atelier-taxonomy",
+      "label": "分类研究",
+      "type": "internal",
+      "parent": "page-atelier",
+      "url": null,
+      "task": "分类研究",
+      "content": [],
+      "entry_points": [
+        "Atelier 内区域"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "internal",
+        "rationale": "保留任务；比较整合入口与返回关系，未经验证不删除功能。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "current_html_definition_runtime_pending",
+      "evidence": [
+        {
+          "file": "atelier.html",
+          "line": 19,
+          "anchor": "id=\"taxonomy-study\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      },
+      "selector": "#taxonomy-study"
+    },
+    {
+      "id": "residue-listen",
+      "label": "旧 Listen dialog",
+      "type": "residue",
+      "parent": "page-index",
+      "url": null,
+      "task": "旧 Listen dialog",
+      "content": [],
+      "entry_points": [
+        "定义存在；未证明当前可打开"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "compatibility_review",
+        "rationale": "先查兼容调用再清理；不能把残留和未加载模块计为可达独立页面。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "definition_or_hidden_only",
+      "evidence": [
+        {
+          "file": "src/listen.js",
+          "line": 4,
+          "anchor": "dialog.id='listen-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "residue-hidden",
+      "label": "隐藏旧 Hero / how / footer",
+      "type": "residue",
+      "parent": "page-index",
+      "url": null,
+      "task": "隐藏旧 Hero / how / footer",
+      "content": [],
+      "entry_points": [
+        "定义存在；未证明当前可打开"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "compatibility_review",
+        "rationale": "先查兼容调用再清理；不能把残留和未加载模块计为可达独立页面。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "definition_or_hidden_only",
+      "evidence": [
+        {
+          "file": "src/community-v2.css",
+          "line": 7,
+          "anchor": ".hero,.ritual-bar,.how,footer{display:none}",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "residue-community",
+      "label": "未加载 community.js",
+      "type": "residue",
+      "parent": "page-index",
+      "url": null,
+      "task": "未加载 community.js",
+      "content": [],
+      "entry_points": [
+        "定义存在；未证明当前可打开"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "compatibility_review",
+        "rationale": "先查兼容调用再清理；不能把残留和未加载模块计为可达独立页面。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "definition_or_hidden_only",
+      "evidence": [
+        {
+          "file": "src/community.js",
+          "line": 1,
+          "anchor": "/* The five rooms share one identity; music keeps its existing collection and database. */",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    },
+    {
+      "id": "residue-chart-presets",
+      "label": "未加载 chart-presets.js",
+      "type": "residue",
+      "parent": "page-index",
+      "url": null,
+      "task": "未加载 chart-presets.js",
+      "content": [],
+      "entry_points": [
+        "定义存在；未证明当前可打开"
+      ],
+      "duplicates_with": [],
+      "proposal": {
+        "action": "compatibility_review",
+        "rationale": "先查兼容调用再清理；不能把残留和未加载模块计为可达独立页面。",
+        "status": "proposal_not_implemented",
+        "preserve_features": []
+      },
+      "priority": "P1",
+      "status": "static_source_verified",
+      "reachability": "definition_or_hidden_only",
+      "evidence": [
+        {
+          "file": "src/chart-presets.js",
+          "line": 1,
+          "anchor": "/* Each music chart has ten selectable art directions. Choices live on this device. */",
+          "match": "case_insensitive"
+        }
+      ],
+      "click_cost": {
+        "basis": "static_estimate",
+        "from_node": "route-welcome",
+        "minimum_activations": null,
+        "actual_measured": null,
+        "conditions": "只计导航激活；不计登录、输入、滚动、等待；须满足数据与权限条件。"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_node": "route-welcome",
+      "to_node": "today-music",
+      "trigger": "主题房间",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 279,
+          "anchor": "function selectRoom",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "today-music"
+    },
+    {
+      "from_node": "route-welcome",
+      "to_node": "today-film",
+      "trigger": "主题房间",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 279,
+          "anchor": "function selectRoom",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "today-film"
+    },
+    {
+      "from_node": "route-welcome",
+      "to_node": "today-art",
+      "trigger": "主题房间",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 279,
+          "anchor": "function selectRoom",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "today-art"
+    },
+    {
+      "from_node": "route-welcome",
+      "to_node": "today-books",
+      "trigger": "主题房间",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 279,
+          "anchor": "function selectRoom",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "today-books"
+    },
+    {
+      "from_node": "route-welcome",
+      "to_node": "today-daily",
+      "trigger": "主题房间",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 279,
+          "anchor": "function selectRoom",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "today-daily"
+    },
+    {
+      "from_node": "route-welcome",
+      "to_node": "today-news",
+      "trigger": "主题房间",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 279,
+          "anchor": "function selectRoom",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "today-news"
+    },
+    {
+      "from_node": "route-explore",
+      "to_node": "library-selection",
+      "trigger": "选择 Library 标签",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 115,
+          "anchor": "button.dataset.libraryTab",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-explore",
+      "to": "library-selection"
+    },
+    {
+      "from_node": "route-explore",
+      "to_node": "library-likes",
+      "trigger": "选择 Library 标签",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 115,
+          "anchor": "button.dataset.libraryTab",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-explore",
+      "to": "library-likes"
+    },
+    {
+      "from_node": "route-explore",
+      "to_node": "library-following",
+      "trigger": "选择 Library 标签",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 115,
+          "anchor": "button.dataset.libraryTab",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-explore",
+      "to": "library-following"
+    },
+    {
+      "from_node": "route-explore",
+      "to_node": "library-mine",
+      "trigger": "选择 Library 标签",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 115,
+          "anchor": "button.dataset.libraryTab",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-explore",
+      "to": "library-mine"
+    },
+    {
+      "from_node": "route-explore",
+      "to_node": "library-all",
+      "trigger": "选择 Library 标签",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 115,
+          "anchor": "button.dataset.libraryTab",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-explore",
+      "to": "library-all"
+    },
+    {
+      "from_node": "page-index",
+      "to_node": "route-welcome",
+      "trigger": "Today",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 35,
+          "anchor": "data-go=\"welcome\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "page-index",
+      "to": "route-welcome"
+    },
+    {
+      "from_node": "page-index",
+      "to_node": "route-explore",
+      "trigger": "Library",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 35,
+          "anchor": "data-go=\"explore\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "page-index",
+      "to": "route-explore"
+    },
+    {
+      "from_node": "route-welcome",
+      "to_node": "route-lobby",
+      "trigger": "Explore the rooms",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 357,
+          "anchor": "$v('start-day')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-welcome",
+      "to": "route-lobby"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "route-welcome",
+      "trigger": "Back",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 358,
+          "anchor": "$v('lobby-back')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "route-welcome"
+    },
+    {
+      "from_node": "route-following",
+      "to_node": "library-following",
+      "trigger": "兼容重定向",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 110,
+          "anchor": "if(screen==='following')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-following",
+      "to": "library-following"
+    },
+    {
+      "from_node": "route-music",
+      "to_node": "route-music-hub",
+      "trigger": "Back to rooms",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 361,
+          "anchor": "$v('music-back-lobby')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music",
+      "to": "route-music-hub"
+    },
+    {
+      "from_node": "route-music",
+      "to_node": "route-music-all",
+      "trigger": "All songs",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 363,
+          "anchor": "$v('music-gallery-all')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music",
+      "to": "route-music-all"
+    },
+    {
+      "from_node": "route-music-all",
+      "to_node": "route-music",
+      "trigger": "Top songs",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 382,
+          "anchor": "$v('show-top-songs')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music-all",
+      "to": "route-music"
+    },
+    {
+      "from_node": "route-forum",
+      "to_node": "route-forum-all",
+      "trigger": "All posts",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 367,
+          "anchor": "$v('forum-rank-all')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-forum",
+      "to": "route-forum-all"
+    },
+    {
+      "from_node": "route-forum",
+      "to_node": "route-lobby",
+      "trigger": "Back",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 362,
+          "anchor": "$v('forum-back-lobby')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-forum",
+      "to": "route-lobby"
+    },
+    {
+      "from_node": "route-group",
+      "to_node": "route-playlists",
+      "trigger": "小组播放列表",
+      "evidence": [
+        {
+          "file": "src/playlists.js",
+          "line": 55,
+          "anchor": "byId('group-playlists')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-group",
+      "to": "route-playlists"
+    },
+    {
+      "from_node": "route-playlists",
+      "to_node": "route-music-hub",
+      "trigger": "Back",
+      "evidence": [
+        {
+          "file": "src/playlists.js",
+          "line": 55,
+          "anchor": "byId('playlists-back')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-playlists",
+      "to": "route-music-hub"
+    },
+    {
+      "from_node": "page-index",
+      "to_node": "panel-preferences",
+      "trigger": "Preferences",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 33,
+          "anchor": "id=\"site-preferences\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "page-index",
+      "to": "panel-preferences"
+    },
+    {
+      "from_node": "panel-preferences",
+      "to_node": "page-atelier",
+      "trigger": "Atelier",
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 33,
+          "anchor": "atelier.html",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "panel-preferences",
+      "to": "page-atelier"
+    },
+    {
+      "from_node": "panel-preferences",
+      "to_node": "dialog-guide",
+      "trigger": "How to use",
+      "evidence": [
+        {
+          "file": "src/site-guide.js",
+          "line": 25,
+          "anchor": "site-guide-open",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "panel-preferences",
+      "to": "dialog-guide"
+    },
+    {
+      "from_node": "page-index",
+      "to_node": "panel-notifications",
+      "trigger": "铃铛",
+      "evidence": [
+        {
+          "file": "src/notifications.js",
+          "line": 6,
+          "anchor": "notification-bell",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "page-index",
+      "to": "panel-notifications"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "dialog-appearance",
+      "trigger": "Your entrance",
+      "evidence": [
+        {
+          "file": "src/appearance.js",
+          "line": 22,
+          "anchor": "lobby-settings",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "dialog-appearance"
+    },
+    {
+      "from_node": "today-music",
+      "to_node": "dialog-music-discussion-dialog",
+      "trigger": "封面/标题",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 235,
+          "anchor": "function songRow",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "today-music",
+      "to": "dialog-music-discussion-dialog"
+    },
+    {
+      "from_node": "library-all",
+      "to_node": "panel-player",
+      "trigger": "显式 30s / YouTube 操作（本轮源码已实现，未 UI 验收）",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 104,
+          "anchor": "const preview=collectionButton('30s'",
+          "match": "case_sensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "library-all",
+      "to": "panel-player",
+      "current_status": "implemented_source_only"
+    },
+    {
+      "from_node": "today-music",
+      "to_node": "panel-player",
+      "trigger": "显式 Play",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 235,
+          "anchor": "function songRow",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "today-music",
+      "to": "panel-player"
+    },
+    {
+      "from_node": "today-music",
+      "to_node": "dialog-editorial",
+      "trigger": "策展作品封面",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 58,
+          "anchor": "AilleursEditorial",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "today-music",
+      "to": "dialog-editorial"
+    },
+    {
+      "from_node": "dialog-editorial",
+      "to_node": "panel-image",
+      "trigger": "放大图片",
+      "evidence": [
+        {
+          "file": "src/editorial-detail.js",
+          "line": 127,
+          "anchor": "editorial-lightbox",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "dialog-editorial",
+      "to": "panel-image"
+    },
+    {
+      "from_node": "page-atelier",
+      "to_node": "page-work-view",
+      "trigger": "iframe 预览",
+      "evidence": [
+        {
+          "file": "src/atelier.js",
+          "line": 8,
+          "anchor": "work-view.html",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "page-atelier",
+      "to": "page-work-view"
+    },
+    {
+      "from_node": "today-news",
+      "to_node": "dialog-news",
+      "trigger": "文章",
+      "evidence": [
+        {
+          "file": "src/news.js",
+          "line": 243,
+          "anchor": "function open(",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "today-news",
+      "to": "dialog-news"
+    },
+    {
+      "from_node": "today-news",
+      "to_node": "dialog-news-suggest",
+      "trigger": "建议投稿",
+      "evidence": [
+        {
+          "file": "src/news.js",
+          "line": 229,
+          "anchor": "function openSuggestion",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "today-news",
+      "to": "dialog-news-suggest"
+    },
+    {
+      "from_node": "route-playlists",
+      "to_node": "panel-playlist-detail",
+      "trigger": "列表卡片",
+      "evidence": [
+        {
+          "file": "src/playlists.js",
+          "line": 54,
+          "anchor": "function openItem(",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-playlists",
+      "to": "panel-playlist-detail"
+    },
+    {
+      "from_node": "route-playlists",
+      "to_node": "dialog-playlist",
+      "trigger": "创建播放列表",
+      "evidence": [
+        {
+          "file": "src/playlists.js",
+          "line": 55,
+          "anchor": "byId('playlist-create')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-playlists",
+      "to": "dialog-playlist"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "route-music-hub",
+      "trigger": "领域入口",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 360,
+          "anchor": ".taxi-mirror button[data-space]",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "route-music-hub"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "route-daily-all",
+      "trigger": "领域入口",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 360,
+          "anchor": ".taxi-mirror button[data-space]",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "route-daily-all"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "route-film-all",
+      "trigger": "领域入口",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 360,
+          "anchor": ".taxi-mirror button[data-space]",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "route-film-all"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "route-art-all",
+      "trigger": "领域入口",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 360,
+          "anchor": ".taxi-mirror button[data-space]",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "route-art-all"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "route-books-all",
+      "trigger": "领域入口",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 360,
+          "anchor": ".taxi-mirror button[data-space]",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "route-books-all"
+    },
+    {
+      "from_node": "route-lobby",
+      "to_node": "today-news",
+      "trigger": "News 回到 Today / News",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 360,
+          "anchor": "window.AilleursRooms?.select('news')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-lobby",
+      "to": "today-news"
+    },
+    {
+      "from_node": "route-forum-all",
+      "to_node": "route-forum",
+      "trigger": "Top 按钮；类别一致性待复核",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 283,
+          "anchor": "$v('generic-top')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-forum-all",
+      "to": "route-forum"
+    },
+    {
+      "from_node": "route-forum-all",
+      "to_node": "dialog-generic-post-dialog",
+      "trigger": "发帖",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 282,
+          "anchor": "$v('generic-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-forum-all",
+      "to": "dialog-generic-post-dialog"
+    },
+    {
+      "from_node": "route-forum-all",
+      "to_node": "dialog-generic-discussion-dialog",
+      "trigger": "内容/评论",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 257,
+          "anchor": "generic-discussion-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-forum-all",
+      "to": "dialog-generic-discussion-dialog"
+    },
+    {
+      "from_node": "route-daily-all",
+      "to_node": "route-forum",
+      "trigger": "Top 按钮；类别一致性待复核",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 283,
+          "anchor": "$v('generic-top')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-daily-all",
+      "to": "route-forum"
+    },
+    {
+      "from_node": "route-daily-all",
+      "to_node": "dialog-generic-post-dialog",
+      "trigger": "发帖",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 282,
+          "anchor": "$v('generic-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-daily-all",
+      "to": "dialog-generic-post-dialog"
+    },
+    {
+      "from_node": "route-daily-all",
+      "to_node": "dialog-generic-discussion-dialog",
+      "trigger": "内容/评论",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 257,
+          "anchor": "generic-discussion-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-daily-all",
+      "to": "dialog-generic-discussion-dialog"
+    },
+    {
+      "from_node": "route-film-all",
+      "to_node": "route-forum",
+      "trigger": "Top 按钮；类别一致性待复核",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 283,
+          "anchor": "$v('generic-top')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-film-all",
+      "to": "route-forum"
+    },
+    {
+      "from_node": "route-film-all",
+      "to_node": "dialog-generic-post-dialog",
+      "trigger": "发帖",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 282,
+          "anchor": "$v('generic-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-film-all",
+      "to": "dialog-generic-post-dialog"
+    },
+    {
+      "from_node": "route-film-all",
+      "to_node": "dialog-generic-discussion-dialog",
+      "trigger": "内容/评论",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 257,
+          "anchor": "generic-discussion-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-film-all",
+      "to": "dialog-generic-discussion-dialog"
+    },
+    {
+      "from_node": "route-art-all",
+      "to_node": "route-forum",
+      "trigger": "Top 按钮；类别一致性待复核",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 283,
+          "anchor": "$v('generic-top')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-art-all",
+      "to": "route-forum"
+    },
+    {
+      "from_node": "route-art-all",
+      "to_node": "dialog-generic-post-dialog",
+      "trigger": "发帖",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 282,
+          "anchor": "$v('generic-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-art-all",
+      "to": "dialog-generic-post-dialog"
+    },
+    {
+      "from_node": "route-art-all",
+      "to_node": "dialog-generic-discussion-dialog",
+      "trigger": "内容/评论",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 257,
+          "anchor": "generic-discussion-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-art-all",
+      "to": "dialog-generic-discussion-dialog"
+    },
+    {
+      "from_node": "route-books-all",
+      "to_node": "route-forum",
+      "trigger": "Top 按钮；类别一致性待复核",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 283,
+          "anchor": "$v('generic-top')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-books-all",
+      "to": "route-forum"
+    },
+    {
+      "from_node": "route-books-all",
+      "to_node": "dialog-generic-post-dialog",
+      "trigger": "发帖",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 282,
+          "anchor": "$v('generic-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-books-all",
+      "to": "dialog-generic-post-dialog"
+    },
+    {
+      "from_node": "route-books-all",
+      "to_node": "dialog-generic-discussion-dialog",
+      "trigger": "内容/评论",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 257,
+          "anchor": "generic-discussion-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-books-all",
+      "to": "dialog-generic-discussion-dialog"
+    },
+    {
+      "from_node": "route-music",
+      "to_node": "dialog-upload-dialog",
+      "trigger": "分享音乐",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 366,
+          "anchor": "$v('music-gallery-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music",
+      "to": "dialog-upload-dialog"
+    },
+    {
+      "from_node": "route-music-all",
+      "to_node": "dialog-upload-dialog",
+      "trigger": "分享音乐",
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 381,
+          "anchor": "$v('music-post')",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music-all",
+      "to": "dialog-upload-dialog"
+    },
+    {
+      "from_node": "route-music-hub",
+      "to_node": "dialog-group-create-dialog",
+      "trigger": "对应小组操作",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 207,
+          "anchor": "addDialog('group-create-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music-hub",
+      "to": "dialog-group-create-dialog"
+    },
+    {
+      "from_node": "route-music-hub",
+      "to_node": "dialog-group-join-dialog",
+      "trigger": "对应小组操作",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 208,
+          "anchor": "addDialog('group-join-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-music-hub",
+      "to": "dialog-group-join-dialog"
+    },
+    {
+      "from_node": "route-group",
+      "to_node": "dialog-group-song-dialog",
+      "trigger": "对应小组操作",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 209,
+          "anchor": "addDialog('group-song-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-group",
+      "to": "dialog-group-song-dialog"
+    },
+    {
+      "from_node": "route-group",
+      "to_node": "dialog-group-discussion-dialog",
+      "trigger": "对应小组操作",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 210,
+          "anchor": "addDialog('group-discussion-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-group",
+      "to": "dialog-group-discussion-dialog"
+    },
+    {
+      "from_node": "route-group",
+      "to_node": "dialog-group-art-dialog",
+      "trigger": "对应小组操作",
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 211,
+          "anchor": "addDialog('group-art-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "from": "route-group",
+      "to": "dialog-group-art-dialog"
+    },
+    {
+      "from_node": "library-all",
+      "to_node": "dialog-music-discussion-dialog",
+      "from": "library-all",
+      "to": "dialog-music-discussion-dialog",
+      "trigger": "音乐封面/标题 → 详情（本轮源码已实现）",
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 102,
+          "anchor": "cover.addEventListener('click',discuss)",
+          "match": "case_sensitive"
+        }
+      ],
+      "cost_basis": "static_estimate",
+      "activation_count": 1,
+      "actual_measured": null,
+      "current_status": "implemented_source_only"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "selection",
+      "task": "打开选曲库",
+      "current_path": [
+        "Today",
+        "Library / Selected songs"
+      ],
+      "minimum_activations": 1,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Today",
+        "Library / Selected songs"
+      ],
+      "proposal_minimum_estimate": 1,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "从 Today 起算，仅计导航激活，不含身份/输入/滚动/等待且内容必须存在。"
+    },
+    {
+      "id": "likes",
+      "task": "找回喜欢的音乐",
+      "current_path": [
+        "Today",
+        "Library",
+        "Likes"
+      ],
+      "minimum_activations": 2,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Today",
+        "Likes 快捷深链接"
+      ],
+      "proposal_minimum_estimate": 1,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "提案依赖新增且可发现的快捷入口，尚未实现。"
+    },
+    {
+      "id": "film",
+      "task": "打开电影分享列表",
+      "current_path": [
+        "Today",
+        "Lobby",
+        "Film"
+      ],
+      "minimum_activations": 2,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Today / Film",
+        "全部分享"
+      ],
+      "proposal_minimum_estimate": 2,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "从 Today 起算，仅计导航激活，不含身份/输入/滚动/等待且内容必须存在。"
+    },
+    {
+      "id": "curated-work",
+      "task": "打开策展作品",
+      "current_path": [
+        "Today",
+        "作品封面"
+      ],
+      "minimum_activations": 1,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Today",
+        "Work 容器"
+      ],
+      "proposal_minimum_estimate": 1,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "从 Today 起算，仅计导航激活，不含身份/输入/滚动/等待且内容必须存在。"
+    },
+    {
+      "id": "play-detail",
+      "task": "播放后查看详情",
+      "current_path": [
+        "Today",
+        "Play",
+        "dock Details"
+      ],
+      "minimum_activations": 2,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Today",
+        "Play",
+        "伴随详情"
+      ],
+      "proposal_minimum_estimate": 2,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "从 Today 起算，仅计导航激活，不含身份/输入/滚动/等待且内容必须存在。"
+    },
+    {
+      "id": "group",
+      "task": "进入已加入小组",
+      "current_path": [
+        "Today",
+        "Lobby",
+        "Music hub",
+        "小组卡片"
+      ],
+      "minimum_activations": 3,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Library / Following",
+        "小组卡片"
+      ],
+      "proposal_minimum_estimate": null,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "小组卡片需存在；提案起点不同，不宣称净减少点击。"
+    },
+    {
+      "id": "album-share",
+      "task": "完成专辑分享",
+      "current_path": [
+        "分享音乐",
+        "Album",
+        "作品搜索",
+        "版本确认",
+        "视频试听/选择",
+        "保存"
+      ],
+      "minimum_activations": null,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "统一分享",
+        "Album",
+        "版本/视频选择",
+        "保存"
+      ],
+      "proposal_minimum_estimate": null,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "输入、候选数量、认证与错误会改变流程，不能给固定点击数。"
+    },
+    {
+      "id": "structure",
+      "task": "比较信息组织",
+      "current_path": [
+        "Preferences",
+        "Atelier",
+        "比较轴/结构参数"
+      ],
+      "minimum_activations": null,
+      "basis": "static_estimate",
+      "actual_measured": null,
+      "proposal_path": [
+        "Atelier",
+        "结构比较"
+      ],
+      "proposal_minimum_estimate": null,
+      "proposal_status": "not_implemented_or_tested",
+      "conditions": "参数与初始状态不同，未做真实浏览器计数。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "cover-meaning",
+      "title": "音乐封面点击差异已在本轮源码修复，真实点击待验收",
+      "node_ids": [
+        "today-music",
+        "library-all"
+      ],
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 102,
+          "anchor": "cover.addEventListener('click',discuss)",
+          "match": "case_sensitive"
+        },
+        {
+          "file": "src/site-navigation.js",
+          "line": 104,
+          "anchor": "const preview=collectionButton('30s'",
+          "match": "case_sensitive"
+        }
+      ],
+      "impact": "修复前 Today 封面开讨论、Library 音乐封面启动播放；本轮 root 已统一 Library 封面开讨论，并新增独立 30s 与 YouTube 操作。",
+      "proposal": "保留本轮封面/标题开详情与显式媒体入口；下一步检查 Today、Library、榜单和成员资料的真实点击、移动端尺寸与键盘操作。",
+      "priority": "P0",
+      "status": "observed_pre_patch",
+      "actual_ui_test": false,
+      "current_status": "implemented_source_only"
+    },
+    {
+      "id": "url-context",
+      "title": "房间 / Library 标签未进入稳定 URL",
+      "node_ids": [
+        "route-welcome",
+        "route-explore"
+      ],
+      "evidence": [
+        {
+          "file": "src/site-navigation.js",
+          "line": 107,
+          "anchor": "function openLibrary",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "内部状态无法直接分享；刷新/back 恢复尚未实测。",
+      "proposal": "保留旧 query，比较 room/library-view/filter URL 状态并做刷新和返回测试。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "top-context",
+      "title": "通用列表 Top handler 固定返回 Forum",
+      "node_ids": [
+        "route-film-all",
+        "route-art-all",
+        "route-books-all",
+        "route-daily-all"
+      ],
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 283,
+          "anchor": "$v('generic-top')",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "源码方向与当前领域可能不符；按钮是否可见尚未浏览器复核。",
+      "proposal": "逐领域核对可见性，再以当前类别定义返回目标。",
+      "priority": "P0",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "back-label",
+      "title": "Back to rooms 返回 Music hub",
+      "node_ids": [
+        "route-music",
+        "route-lobby",
+        "route-music-hub"
+      ],
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 361,
+          "anchor": "$v('music-back-lobby')",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "rooms/Lobby/hub 语义交错。",
+      "proposal": "把标签写成真实目的地；测试场景入口与直接入口各自作用。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "details-duplicate",
+      "title": "策展详情 / 用户分享详情 / 原型详情并存",
+      "node_ids": [
+        "dialog-editorial",
+        "dialog-music-discussion-dialog",
+        "page-work-view"
+      ],
+      "evidence": [
+        {
+          "file": "src/editorial-detail.js",
+          "line": 4,
+          "anchor": "editorial-detail",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "作品资料与用户表达应关联，不能以重复详情堆叠代替清晰架构。",
+      "proposal": "比较 Work 容器+独立 Share/讨论语境；默认作品主题与个人分享主题分离。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "settings-scatter",
+      "title": "账户播放、入口视觉、通知设置分散",
+      "node_ids": [
+        "dialog-profile-dialog",
+        "dialog-appearance",
+        "panel-preferences"
+      ],
+      "evidence": [
+        {
+          "file": "src/appearance.js",
+          "line": 6,
+          "anchor": "appearance-dialog",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "个人设置需要理解多个入口。",
+      "proposal": "一个清楚 Settings 入口中的相关分区；无需每项单独页面。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "group-composer",
+      "title": "小组与公共音乐表单能力分岔",
+      "node_ids": [
+        "dialog-group-song-dialog",
+        "dialog-upload-dialog"
+      ],
+      "evidence": [
+        {
+          "file": "src/music-rooms.js",
+          "line": 209,
+          "anchor": "addDialog('group-song-dialog'",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "小组有私有音频/封面与公开同步；公共表单有真实版本/视频候选。",
+      "proposal": "共用识别和选择能力，保留权限与素材隔离；两条发布流程独立测试。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "forum-entry",
+      "title": "Forum route 存在但 Lobby 无显式按钮",
+      "node_ids": [
+        "route-forum",
+        "route-lobby"
+      ],
+      "evidence": [
+        {
+          "file": "index.html",
+          "line": 51,
+          "anchor": "id=\"taxi-lobby\"",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "可达 route 不等于显著可发现。",
+      "proposal": "先决定跨领域讨论层还是独立房间，再整合入口；保留旧链接。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "hash-detail",
+      "title": "hash 定位列表不等于打开详情",
+      "node_ids": [
+        "anchor-song",
+        "anchor-post"
+      ],
+      "evidence": [
+        {
+          "file": "src/community-v2.js",
+          "line": 287,
+          "anchor": "#post-",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "外部分享还依赖正确日期/类别和整列加载。",
+      "proposal": "建立稳定分享详情链接并保留定位兼容；检查跨设备和失效内容。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "prototype-boundary",
+      "title": "本机原型状态不是公开发布验收",
+      "node_ids": [
+        "page-work-view",
+        "panel-local-work"
+      ],
+      "evidence": [
+        {
+          "file": "src/work-view.js",
+          "line": 4,
+          "anchor": "localStorage",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "本机笔记/收藏/主题不能证明数据库和跨用户保存。",
+      "proposal": "实验标识清楚；服务器模型、独立主题版本和公开访问另外验收。",
+      "priority": "P1",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    },
+    {
+      "id": "legacy-count",
+      "title": "残留代码 / 隐藏元素不能计为新页面",
+      "node_ids": [
+        "residue-listen",
+        "residue-hidden",
+        "residue-community",
+        "residue-chart-presets"
+      ],
+      "evidence": [
+        {
+          "file": "src/community-v2.css",
+          "line": 7,
+          "anchor": ".hero,.ritual-bar,.how,footer{display:none}",
+          "match": "case_insensitive"
+        }
+      ],
+      "impact": "源码文件数会夸大用户可见页面数。",
+      "proposal": "依赖与兼容确认后再清理；不删除有用功能。",
+      "priority": "P2",
+      "status": "static_risk_not_ui_verified",
+      "actual_ui_test": false
+    }
+  ],
+  "coverage": {
+    "physical_html": [
+      {
+        "file": "index.html",
+        "role": "public_shell"
+      },
+      {
+        "file": "atelier.html",
+        "role": "research"
+      },
+      {
+        "file": "work-view.html",
+        "role": "prototype"
+      },
+      {
+        "file": "admin.html",
+        "role": "internal"
+      },
+      {
+        "file": "qa/music-share-fixture.html",
+        "role": "fixture"
+      }
+    ],
+    "route_screens": [
+      "welcome",
+      "following",
+      "explore",
+      "lobby",
+      "music-hub",
+      "playlists",
+      "music",
+      "music-all",
+      "group",
+      "forum",
+      "forum-all",
+      "daily-all",
+      "film-all",
+      "art-all",
+      "books-all"
+    ],
+    "today_rooms": [
+      "music",
+      "film",
+      "art",
+      "books",
+      "daily",
+      "news"
+    ],
+    "library_views": [
+      "selection",
+      "likes",
+      "following",
+      "mine",
+      "all"
+    ],
+    "static_dialog_selectors": [
+      "#auth-dialog",
+      "#profile-dialog",
+      "#upload-dialog",
+      "#generic-post-dialog",
+      "#generic-discussion-dialog",
+      "#feedback-dialog",
+      "#music-discussion-dialog"
+    ],
+    "active_index_scripts": [
+      "config.js",
+      "vendor/supabase.js",
+      "src/main.js",
+      "src/music-search.js",
+      "src/music-video-player.js",
+      "src/music-catalog.js",
+      "src/music-sharing.js",
+      "src/music-composer.js",
+      "src/music-videos.js",
+      "src/listen.js",
+      "src/music-video-search.js",
+      "src/music-playback.js",
+      "src/link-enrichment.js",
+      "src/song-research.js",
+      "src/song-photo-picker.js",
+      "src/work-research.js",
+      "src/share-previews.js",
+      "src/community-v2.js",
+      "src/social.js",
+      "src/music-rooms.js",
+      "src/appearance.js",
+      "src/playlists.js",
+      "src/notifications.js",
+      "src/categories.js",
+      "src/author-tools.js",
+      "src/site-language.js",
+      "src/site-guide.js",
+      "src/editorial-covers.js",
+      "src/album-themes.js",
+      "src/news.js",
+      "src/site-navigation.js",
+      "src/editorial-stories.js",
+      "src/editorial-detail.js"
+    ],
+    "excluded_modules": [
+      "src/community.js",
+      "src/chart-presets.js"
+    ],
+    "excluded_trees": [
+      "dist/",
+      "repo-publish/",
+      "repo-* snapshots",
+      "node_modules/"
+    ],
+    "ui_tests_this_audit": 0,
+    "source_checked_at": "2026-12-02",
+    "limits": [
+      "只检查源定义、主要事件与路由；不能证明可见性、响应式、键盘操作、数据库或媒体成功。",
+      "本轮无浏览器工具；未追加任何真实 UI 验收。",
+      "Atelier 新区域以当前 HTML 存在为证据，运行交互尚待另行验证。"
+    ],
+    "build_path_note": "HTML references config.js/vendor/supabase.js from public/; scripts/build.mjs copies public/ into output root. Dist is not a second source page set.",
+    "current_atelier_studies": [
+      "editorial-study",
+      "task-start",
+      "navigation-study",
+      "taxonomy-study"
+    ],
+    "patch_note": "本轮 Library 封面语义修复已复读源码；真实主站点击仍未验收。Atelier 新四 study area 已作为同一页面内部区域记录。"
+  },
+  "proposal_clusters": [
+    {
+      "id": "public",
+      "label": "Today / Library / Work 语境",
+      "node_ids": [
+        "route-welcome",
+        "route-explore",
+        "dialog-editorial",
+        "dialog-music-discussion-dialog"
+      ],
+      "status": "comparison_proposal",
+      "principle": "Today发现、Library整理找回、Work关联资料和个人表达；并非已选定唯一结构。"
+    },
+    {
+      "id": "culture",
+      "label": "保留 Lobby、纸质日历和 Scenes",
+      "node_ids": [
+        "route-lobby",
+        "panel-calendar",
+        "panel-layout"
+      ],
+      "status": "comparison_proposal",
+      "principle": "比较直接入口与有艺术表达的探索路径，不把它们简化成 SaaS 菜单。"
+    },
+    {
+      "id": "community",
+      "label": "公共讨论和私密小组",
+      "node_ids": [
+        "route-group",
+        "route-forum",
+        "route-playlists"
+      ],
+      "status": "comparison_proposal",
+      "principle": "权限与任务边界清楚，共用必要能力。"
+    },
+    {
+      "id": "internal",
+      "label": "研究 / 管理内部工具",
+      "node_ids": [
+        "page-atelier",
+        "page-admin",
+        "page-qa"
+      ],
+      "status": "comparison_proposal",
+      "principle": "研究、测试与管理不占据公众发现主导航。"
+    }
+  ]
+}

@@ -101,3 +101,13 @@ Code commit d2d85cd12786790ae2ed8b4c11b6ab7b5ec15d68, tree21241a63391693ee8d18f7
 - Console audit retained repeated MutationObserver.observe non-Node errors with no source URL/stack supplied by the browser log tool. No matching failing call was located in the newly added static Atelier/curation/visual bootstrap paths. Attribution is unresolved; do not claim a globally clean console, or assert an injected-browser origin without evidence. Observed identity/filter/reader workflows completed despite these errors.
 
 No database writes, credential changes or additional public member content in this final release check. Original broader acceptance gates remain open.
+
+## 2026-12-02 — editorial layout, navigation and taxonomy extension
+
+Actual pre-final local browser evidence is in research/editorial/browser-runs-20261202.jsonl. Wheat Field photo-essay and Atelier same-content current/card/editorial controls rendered. MM..FOOD parallel-notes at320px had document width320, flex stacking. Explicit Apple/iTunes native preview played7.989994s of30.000998s with readyState4/noerror; no YouTube request/iframe. Stop removed audio. This is actual local playback, not a mocked or production result.
+
+Browser tool became unavailable before final compact controls, taxonomy/navigation area, task-history UI, Library cover/read action and expanded cross-domain/layout render review. No alternate browser automation was used. Those final changes have code/mock-contract/build verification only; no claim of final-browser or production acceptance. Earlier40+40 baseline renders do not certify these new compositions.
+
+check-editorial-study.mjs checks source/method/evidence/slots; check-atelier-research.mjs exercises real2228 data through mocked DOM, blank/bounded/failure/paging; check-library-actions.mjs covers actual renderer in mocked DOM; check-music-playback.mjs additionally covers native-preview branch/no-video fallback. Existing music, sharing, video-flow, curation and visual-engine checks pass. These are not user preference experiments or aesthetic winners.
+
+Final source inventory check:80 typed nodes,15 routed screens,67 edges,160 code anchors. Taxonomy check:2228 core identities against23 original pages and hashes;2 lexical enrichments/76 aliases/7 source-backed edges. Actual study-area UI after integration remains unverified. New runtime ranking excludes unsourced features and genre-as-visual-taste, reports image eligibility and experimental score, retains explicit manual choice; mocked/schema checks passed. Original research --acceptance still fails fewer than30/design-domain; editorial --acceptance still fails no publication meeting10 cases. These are correctly unpassed final gates, not test failures hidden by implementation success.

@@ -36,3 +36,5 @@ GitHub Pages hosts the static files in the public `main` branch root. Supabase p
 Run the local build with `node scripts/build.mjs`, then serve `dist/`. The published site uses the files in `dist/` at the repository root.
 
 Free hosting and storage have limits. The site owner should keep a backup of this source and the database/media. No free provider can guarantee that one URL will work unchanged for ten years.
+
+2 December extension: Atelier now has a dedicated editorial-study region at atelier.html?section=editorial, keeping the same work and size controls. See EDITORIAL_LAYOUT_RESEARCH.md, NAVIGATION_AUDIT.md, MUSIC_TAXONOMY_RESEARCH.md and RECOMMENDATION_RESEARCH.md for actual scope and limits. Original corpus and functional acceptance targets are unchanged.

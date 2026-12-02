@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-02",
+  "records": [
+    {
+      "url": "https://everynoise.com/",
+      "status": "robots_blocked",
+      "reading_depth": "not_read",
+      "action": "no_retry_or_alternate_extraction"
+    },
+    {
+      "url": "https://www.allmusic.com/genres",
+      "status": "403",
+      "reading_depth": "not_read",
+      "action": "no_retry_or_alternate_extraction"
+    },
+    {
+      "url": "https://musicbrainz.org/genre/2377ff19-83e7-4873-b425-dce6d1ad4ef4",
+      "status": "429",
+      "reading_depth": "not_read",
+      "action": "further_MusicBrainz_browsing_stopped"
+    },
+    {
+      "url": "https://musicbrainz.org/ws/2/genre/5fef47af-772b-48e2-8e49-855f7d999e81?fmt=json&inc=aliases%2Bgenre-rels%2Barea-rels",
+      "status": "received_without_requested_optional_fields",
+      "reading_depth": "actual_response_inspected",
+      "artifact": "research/taxonomy/city-pop-lookup.json",
+      "action": "did_not_assume_aliases_or_relations_returned"
+    }
+  ]
+}

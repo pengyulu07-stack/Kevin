@@ -36,3 +36,9 @@ atelier.html and work-view.html now render eight works across four domains with 
 Actual checks: appearance and structure switching; fixed/cover/feature modes; true cover pixel extraction and explicit no-image fallback; local note/design restore; real new Apple release → tracks → five renders. A 320px overflow was found and fixed, then 40 work/theme combinations checked. No participant task winner or conversion improvement is declared. The ordinary site's current route and paper calendar remain intact; a small Preferences entry opens the comparison. Reading Table connects five verified document resources with sample/full and reading/processing distinctions.
 
 Historical findings above about missing key and auto-filled member notes are resolved as recorded in TEST_RESULTS.md; remaining all-room and navigation audit continues.
+
+## 2 December — complete source inventory and task regions
+
+NAVIGATION_AUDIT.md and public/navigation-audit.json now inventory4 main HTML entries plus a QA fixture,15 routed screens,6 Today rooms,5 Library states and major dialogs/panels.80 nodes are typed structures, not80 independent pages;67 source-backed edges and160 verified code anchors. Eight journeys report conditional static navigation activations with actual_measured=null. Current source-only cover/read correction is distinguished from its pre-patch finding. Four new Atelier research regions remain inside the same page.
+
+Three consolidation proposals in the audit must be compared through actual tasks before removing routes. New Atelier comparisons now include same-content current/card and three editorial composition methods, with independent art direction. Initial two-work local browser and standalone Apple audio checks happened before final integration. Final navigation/taxonomy/compact controls and all-domain method task tests remain unpassed due to browser tool removal. No overall IA winner or reduced-click benefit asserted.

@@ -1,0 +1,57 @@
+id,publication,discovery_source,status,interiors_reviewed,ten_case_gate,selection_reason
+EMIGRE11,Emigre,https://www.emigre.com/Magazine/11,interiors_partial,3,not_passed,专业评论旁的来源与异议；作品研究笔记。
+CITIZEN,Citizen,https://www.pentagram.com/work/citizen,interiors_partial,3,not_passed,专题开篇、图像与短文交替、长内容中的章节节奏。
+CIRCULAR22,Circular,https://www.pentagram.com/work/circular-22,interiors_partial,2,not_passed,作品相关资料的局部拼贴；短专题的标题与图像关系。
+WEPRESENT5,WePresent,https://www.pentagram.com/work/wepresent-no-5,designer_text_only,0,not_passed,同一作品的不同审美方案比较。
+ED-LEAD-005,Sight and Sound,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-006,Ray Gun,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-007,The Face,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-008,032c,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-009,Flaneur,https://eyeondesign.aiga.org/flaneur-magazine-is-studio-yukikos-typographic-love-letter-to-a-different-street-with-each-issue/,designer_interview_read_no_interior_review,0,not_passed,街区现场研究、双语、侧边主题带；不能从流派或取色替代文化语境
+ED-LEAD-010,Cereal,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-011,Kinfolk,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-012,Aperture,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-013,Wallpaper*,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-014,Fantastic Man,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-015,Eye,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-016,Printed Pages,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-017,The Paris Review,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-018,Monocle,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-019,IDEA,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-020,AXIS,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选
+ED-LEAD-021,POPEYE,https://magazineworld.jp/popeye/popeye-911/,publisher_contents_read_no_interior_review,0,not_passed,日本出版者目录与正式试读入口；图像未完整核看，候选观察日常空间与细部的阅读组织
+ED-LEAD-022,0_100,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-023,2HB,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-024,2-UP,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-025,A3 Series,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-026,A Prior,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-027,An Architektur,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-028,aTree zine,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-029,Club Donny,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-030,Conveyor,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-031,Correspondencia,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-032,Dear Reader,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-033,der die das,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-034,Elk,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-035,Esopus,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-036,The Exhibitionist,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-037,Fabrikzeitung,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-038,Fillip,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-039,Gagarin,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-040,GRAPHIC,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-041,The Happy Hypocrite,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-042,Here and There,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-043,HOT AND COLD,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-044,Junk Jet,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-045,Kaleidoscope,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-046,K48,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-047,KnitKnit,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-048,Lay Flat,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-049,Log,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-050,Pages,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-051,Piktogram,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-052,The Plant Journal,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-053,Point d’ironie,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-054,Showpaper,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-055,Triple Canopy,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核
+ED-LEAD-056,umool umool,https://www.moma.org/interactives/exhibitions/2012/millenniummagazines/,archive_statement_screened_no_interior_review,0,not_passed,馆藏展览中的出版者陈述已筛看；内页、适配价值、当前原始档案与权利未逐项复核

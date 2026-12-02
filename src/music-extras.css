@@ -23,3 +23,7 @@
 
 /* Shared album/track video queue; visible native player, no audio extraction. */
 .music-playback-controls{display:flex;gap:.55rem;flex-wrap:wrap;margin:.8rem 0}.music-playback-continuous{display:flex;gap:.5rem;align-items:center;font-size:.875rem;margin:.75rem 0}.music-playback-tracks{padding-left:1.6rem}.music-playback-tracks button{width:100%;text-align:left;margin:.25rem 0;min-height:44px}.music-playback-candidates{display:grid;gap:.5rem;margin:.75rem 0}.music-playback-candidate{text-align:left;min-height:44px}.music-playback-stage .music-video-stage{min-height:200px}.music-playback-status{font-size:.875rem;line-height:1.65}.music-playback-now{font-weight:650}.atelier-entry{display:block;padding:.75rem;min-height:44px}
+
+.collection-media-actions{display:flex;gap:.5rem;grid-column:1/-1}.collection-media-actions button{min-height:44px;font-size:.875rem;padding:.4rem .8rem}.music-playback-status:empty{display:none}.music-playback-native-preview{width:100%;margin:1rem 0}
+
+.collection-item{flex-wrap:wrap}.collection-item-copy{flex:1;min-width:0}.collection-media-actions{flex-basis:100%;margin-top:.4rem}.collection-media-actions .collection-link{font:inherit;letter-spacing:normal}

@@ -1,0 +1,52 @@
+{
+  "snapshot_frozen_at": "2026-12-02T15:05:36.250736+00:00",
+  "public_data_changed_after_20261202_1213_shanghai": false,
+  "concepts": 2228,
+  "relations": 7,
+  "aliases": 76,
+  "files": [
+    {
+      "path": "public/music-taxonomy.json",
+      "bytes": 196303,
+      "sha256": "50855313d687a3ef712154258568d10588c31e10d91b2f9ea713bdcd357492d5",
+      "git_blob_sha": "5293d48b499ad1c0b75652a6845cdb0cb894bc0a"
+    },
+    {
+      "path": "src/music-taxonomy.js",
+      "bytes": 5350,
+      "sha256": "358118d3b6033f069cdf2f73eaec1b476218711e604e2c64ecab3ecea48a08ad",
+      "git_blob_sha": "d0232d6faeb47352037e64275d92a63e34d6ae10"
+    },
+    {
+      "path": "scripts/check-music-taxonomy.mjs",
+      "bytes": 5864,
+      "sha256": "e65d7fd0b8d99eabdc2e7a54ab50183399692507ac28eae673d9b6daafe3c4c5",
+      "git_blob_sha": "031f3b8f1d3d89616e361ea73139bebded46f093"
+    },
+    {
+      "path": "MUSIC_TAXONOMY_RESEARCH.md",
+      "bytes": 10928,
+      "sha256": "6e93b0c74e7754d5d23c39e423aab11d6c2535915f025a5bd93b6e0411feecd2",
+      "git_blob_sha": "2cd7ab97ce80f279e8cc59288bb4eb1008413b5e"
+    },
+    {
+      "path": "research/taxonomy/source-rights.json",
+      "bytes": 2816,
+      "sha256": "8311f3aa9e09c1af3e04da929d471bdbb2d5e52935ac414869cc025c56586aa1",
+      "git_blob_sha": "5c555c06b90258a27c9f3f54fa0cad71a33a9a0b"
+    },
+    {
+      "path": "research/taxonomy/evidence.jsonl",
+      "bytes": 4697,
+      "sha256": "41139576e500a97af5f3b2d2f91a824d622ca4ef989482a4a88d96fd81141422",
+      "git_blob_sha": "75e55a146c044358df360336003f2dbd29136497"
+    },
+    {
+      "path": "research/taxonomy/access-limitations.json",
+      "bytes": 988,
+      "sha256": "78285cf76ee49e8eeb9f43ad478db3accb921183dcb223179bf0c79f266609d2",
+      "git_blob_sha": "96cef462c18152f56a0a7dab4d25fafb714ce076"
+    }
+  ],
+  "validation": "node scripts/check-music-taxonomy.mjs"
+}

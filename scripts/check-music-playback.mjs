@@ -5,7 +5,10 @@ import vm from 'node:vm';
 // Exercises asynchronous queue orchestration, not YouTube media or transport.
 class Element extends EventTarget {
   constructor(tag=''){super();Object.assign(this,{tagName:tag.toUpperCase(),children:[],dataset:{},attributes:{},className:'',textContent:'',hidden:false,isConnected:true,checked:false});this.classList={add:(name)=>{this.className+=' '+name;}};}
-  append(...nodes){this.children.push(...nodes);}
+  append(...nodes){this.children.push(...nodes);for(const n of nodes)n.parent=this;}
+  play(){this.paused=false;return Promise.resolve();}
+  pause(){this.paused=true;}
+  remove(){if(this.parent)this.parent.children=this.parent.children.filter(x=>x!==this);this.isConnected=false;}
   replaceChildren(...nodes){this.children=nodes;}
   setAttribute(key,value){this.attributes[key]=value;}
   closest(){return null;}
@@ -44,4 +47,5 @@ const pausedPending=queue.play(0);api.pauseAll();release({available:true,items:[
 mode='failure';await queue.play(0);assert.equal(queue.getState().state,'unavailable');assert.equal(host.dataset.searchReason,'quota_exceeded');
 queue.destroy();const before=searches.length;await queue.play(1);assert.equal(searches.length,before,'destroyed controller cannot restart');
 mode='alternates';const alternateHost=new Element('section'),alternate=api.mount(alternateHost,{title:'Recording',artist:'Artist'});const playerCount=players.length;await alternate.play();assert.equal(alternate.getState().state,'needs_choice');assert.equal(players.length,playerCount,'unrequested live-only search must not silently become studio playback');alternateHost.children.find(n=>n.className==='music-playback-candidates').children[0].dispatchEvent(new Event('click'));assert.equal(players.length,playerCount+1,'explicit alternative remains playable');alternate.destroy();
+mode='normal';const previewHost=new Element('section'),previewQueue=api.mount(previewHost,{title:'Preview work',artist:'Artist',previewUrl:'https://audio-ssl.itunes.apple.com/test-only.m4a'});const beforePreview=searches.length;const previewList=previewHost.children.find(n=>n.className==='music-playback-tracks');previewList.children[0].children[1].dispatchEvent(new Event('click'));await flush();assert.equal(searches.length,beforePreview,'Apple preview never invokes YouTube search');assert.equal(previewQueue.getState().state,'preview');const previewStage=previewHost.children.find(n=>n.className==='music-playback-stage'),audio=previewStage.children.at(-1);assert.equal(audio.tagName,'AUDIO');assert.equal(audio.paused,false);audio.dispatchEvent(new Event('error'));assert.equal(previewQueue.getState().state,'error');assert.equal(searches.length,beforePreview,'preview failure never silently switches to YouTube');previewQueue.stop();assert.equal(audio.isConnected,false);previewQueue.destroy();
 console.log('PASS: saved video preservation, album/track identity, lazy real-search contract, one END/one advance, explicit alternative, native error/autoplay block without retry, stale search cancellation, cross-frame pause/resume without new search, quota visibility, disposed controller. Fake transport/player; browser playback unverified.');

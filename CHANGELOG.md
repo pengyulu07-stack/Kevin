@@ -46,3 +46,12 @@ Pages46675833963 completed success; actual public frames/resources/new-provider 
 ## 2026-12-02 — identity preservation and reader availability
 
 Published follow-up4870ce623a530e8653dcf442b72f11baf22e0f2f, then final code d2d85cd12786790ae2ed8b4c11b6ab7b5ec15d68 (Pages46679511596 success). Actual public reload/type-filter/no-duplicate and Gutenberg warning/link checks passed narrowly as recorded in TEST_RESULTS.md. Exact provider identity preserves reviewed baseline material; custom selection state persists locally and in URL. Local screenshots were not uploaded. Unattributed console MutationObserver errors retained as an unresolved diagnostic, not called clean.
+
+## 2026-12-02 — taxonomy, real editorial studies and existing-site task corrections
+
+- Retained new user supplement in requirements/2026-12-02-editorial-taxonomy.txt and merged all additional gates into AGENTS/protocol/acceptance without replacing120/1200/120/1000.
+- Existing Atelier gains grouped editorial/navigation/taxonomy areas; no new top-level HTML route. Three sourced provisional editorial capabilities independent of art direction; current/card controls, local task records and clear function, explicit source/rights/reading boundaries. No human-qualified theme or50×10 corpus claim.
+- Real MusicBrainz CC0 directory2228 IDs/names imported with23 raw responses/hashes, limited sourced aliases/relations and bounded retrieval. No work tag reassignment or genre→color/identity inference.
+- Static all-route audit is a separate source-derived record, not live task testing. Library cover now opens reading; explicit30s/YouTube actions remain distinct. Standalone Apple preview native fallback actually played locally with no YouTube request.
+- Future recommendation research/interfaces preserve consent, separate domain/visual preference and scale/cost gates; no new event tracking or model. Existing Following heuristic remains for migration audit.
+- Browser access ended mid-phase. Pre-final real two-work layout/audio checks and320px observation recorded separately from final source/mock/build checks; final production UI verification pending. Source publication recorded only after actual Git update.

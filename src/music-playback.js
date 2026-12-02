@@ -53,7 +53,7 @@
     if(!host)return null;mounted.get(host)?.destroy();host.replaceChildren();host.classList.add('music-playback');
     const tracks=tracksFor(work);if(!tracks.length)return null;
     const title=el('h3','',tracks.length>1?tr('曲目与视频','Tracks & video'):tr('在这里听','Listen here'));
-    const controls=el('div','music-playback-controls'),start=el('button','',tracks.length>1?tr('播放专辑','Play album'):tr('播放','Play'));
+    const controls=el('div','music-playback-controls'),start=el('button','',tracks.length>1?tr('YouTube 连续播放','Play album on YouTube'):tr('YouTube 播放','Play on YouTube'));
     const previous=el('button','',tr('上一首','Previous')),next=el('button','',tr('下一首','Next')),stop=el('button','',tr('停止','Stop'));
     for(const button of [start,previous,next,stop])button.type='button';
     const label=el('label','music-playback-continuous'),continuous=el('input');continuous.type='checkbox';continuous.checked=Boolean(options.continuous);label.append(continuous,document.createTextNode(tr('连续播放','Continue through tracks')));
@@ -61,11 +61,12 @@
     const stage=el('div','music-playback-stage'),candidates=el('div','music-playback-candidates'),retry=el('button','',tr('重新搜索','Search again'));retry.type='button';retry.hidden=true;
     const list=el('ol','music-playback-tracks'),listMore=el('details','music-playback-more'),summary=el('summary','',tr('全部 '+tracks.length+' 首曲目','All '+tracks.length+' tracks'));
     const extra=el('ol');extra.start=4;listMore.append(summary,extra);listMore.hidden=tracks.length<=3;
+    let previewAudio=null;
     let index=Math.max(0,Math.min(tracks.length-1,Number(options.startIndex)||0)),generation=0,controller=null,disposed=false,played=false,ended=false,currentVideo='',state='idle',searchRequests=0;
     const rows=[];
-    function showState(value){state=value;host.dataset.playbackState=value;host.dataset.trackId=tracks[index].id;host.dataset.trackIndex=String(index);start.textContent=value==='paused'?tr('继续播放','Resume'):(tracks.length>1?tr('播放专辑','Play album'):tr('播放','Play'));}
+    function showState(value){state=value;host.dataset.playbackState=value;host.dataset.trackId=tracks[index].id;host.dataset.trackIndex=String(index);start.textContent=value==='paused'?tr('继续 YouTube','Resume YouTube'):(tracks.length>1?tr('YouTube 连续播放','Play album on YouTube'):tr('YouTube 播放','Play on YouTube'));}
     function update(){previous.disabled=index===0;next.disabled=index===tracks.length-1;now.textContent=(index+1)+' / '+tracks.length+' · '+tracks[index].title+' · '+tracks[index].artist;rows.forEach((button,i)=>button.setAttribute('aria-current',i===index?'true':'false'));}
-    function stopPlayback(){++generation;controller?.destroy();controller=null;window.AilleursVideoPlayer?.destroy(stage);stage.replaceChildren();currentVideo='';played=false;ended=false;showState('stopped');}
+    function stopPlayback(){if(previewAudio){previewAudio.pause();previewAudio.remove();previewAudio=null;}++generation;controller?.destroy();controller=null;window.AilleursVideoPlayer?.destroy(stage);stage.replaceChildren();currentVideo='';played=false;ended=false;showState('stopped');}
     async function play(at=index,refresh=false){
       if(disposed||!Number.isInteger(at)||at<0||at>=tracks.length)return false;
       stopPlayback();index=at;const own=++generation;update();retry.hidden=true;candidates.replaceChildren();showState('searching');status.textContent=tr('正在查找 '+tracks[index].title+' 的视频版本…','Finding video versions of '+tracks[index].title+'…');
@@ -89,18 +90,18 @@
       return true;
     }
     function change(step){const at=index+step;if(at>=0&&at<tracks.length)return play(at);return Promise.resolve(false);}
-    function pause(){if(disposed)return;++generation;controller?.pause?.();played=false;ended=false;showState('paused');}
+    function pause(){if(disposed)return;previewAudio?.pause();++generation;controller?.pause?.();played=false;ended=false;showState('paused');}
     const onState=event=>{if(disposed||event.detail?.id!==currentVideo)return;const code=event.detail.state;if(code===1){played=true;ended=false;showState('playing');}else if(code===2)showState('paused');else if(code===3)showState('buffering');else if(code===0&&played&&!ended){ended=true;showState('ended');if(continuous.checked&&index<tracks.length-1)void change(1);else{status.textContent=tr('播放结束。','Playback finished.');options.onEnded?.({track:tracks[index],video_id:currentVideo});}}};
     const onError=event=>{if(event.detail?.id!==currentVideo)return;showState('error');status.textContent=window.AilleursVideoPlayer?.errorText(event.detail.code)||tr('视频暂时无法播放，请选择其他版本。','The video cannot play. Choose another version.');};
     const onBlocked=event=>{if(event.detail?.id!==currentVideo)return;showState('blocked');status.textContent=tr('浏览器需要你点击播放器中的播放按钮。','Press play inside the player to continue.');};
     stage.addEventListener('ailleurs:video-state',onState);stage.addEventListener('ailleurs:video-error',onError);stage.addEventListener('ailleurs:video-autoplay-blocked',onBlocked);
-    tracks.forEach((track,i)=>{const row=el('li'),button=el('button','music-playback-track',track.title);button.type='button';button.setAttribute('aria-label',tr('播放曲目：','Play track: ')+track.title);button.addEventListener('click',()=>void play(i));row.append(button);
-      if(track.previewUrl){const preview=el('button','music-playback-preview',tr('试听 30 秒','30-second preview'));preview.type='button';preview.addEventListener('click',()=>{stopPlayback();window.DaytoneListen?.open({...track,playback_mode:'preview'});});row.append(preview);}
+    tracks.forEach((track,i)=>{const row=el('li'),button=el('button','music-playback-track',track.title);button.type='button';button.setAttribute('aria-label',tr('YouTube 曲目：','YouTube track: ')+track.title);button.addEventListener('click',()=>void play(i));row.append(button);
+      if(track.previewUrl){const preview=el('button','music-playback-preview',tr('试听 30 秒','30-second preview'));preview.type='button';preview.addEventListener('click',()=>{stopPlayback();if(window.DaytoneListen?.open){window.DaytoneListen.open({...track,playback_mode:'preview'});return;}index=i;update();window.AilleursVideoPlayer?.claim?.(host);previewAudio=el('audio','music-playback-native-preview');previewAudio.controls=true;previewAudio.preload='none';previewAudio.src=track.previewUrl;previewAudio.setAttribute('aria-label',tr('Apple Music 试听：','Apple Music preview: ')+track.title);stage.append(previewAudio);status.textContent=tr('Apple Music / iTunes 试听片段，非完整 YouTube 视频。','Apple Music / iTunes preview, separate from full YouTube video.');showState('preview');previewAudio.addEventListener('error',()=>{status.textContent=tr('试听片段不可用；没有自动切换 YouTube。','Preview unavailable; YouTube was not started automatically.');showState('error');});void previewAudio.play().catch(()=>{status.textContent=tr('请点击音频控件播放试听。','Press play in the audio control.');});});row.append(preview);}
       rows.push(button);(i<3?list:extra).append(row);
     });
     start.addEventListener('click',()=>{if(state==='paused'&&controller?.resume){controller.resume();return;}if(tracks.length>1)continuous.checked=true;void play(index);});previous.addEventListener('click',()=>void change(-1));next.addEventListener('click',()=>void change(1));stop.addEventListener('click',stopPlayback);retry.addEventListener('click',()=>void play(index,true));
     controls.append(start,previous,next,stop);if(tracks.length>1)controls.append(label);else{previous.hidden=true;next.hidden=true;}
-    host.append(title,controls,now,status,stage,candidates,retry,list,listMore);status.textContent=tr('选择曲目即可自动查找视频；试听片段单独提供。','Choose a track to find videos automatically; short previews are separate.');update();showState('idle');
+    host.append(title,controls,now,status,stage,candidates,retry,list,listMore);status.textContent='';update();showState('idle');
     const observer=new MutationObserver(()=>{if(!host.isConnected||host.closest('dialog:not([open])'))api.destroy();});observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
     const api={play,pause,next:()=>change(1),previous:()=>change(-1),stop:stopPlayback,getState:()=>({index,state,track:tracks[index],videoId:currentVideo,continuous:continuous.checked,searchRequests}),destroy(){if(disposed)return;stopPlayback();disposed=true;observer.disconnect();stage.removeEventListener('ailleurs:video-state',onState);stage.removeEventListener('ailleurs:video-error',onError);stage.removeEventListener('ailleurs:video-autoplay-blocked',onBlocked);mounted.delete(host);activeControllers.delete(api);}};
     mounted.set(host,api);activeControllers.add(api);if(options.autoplay)void play(index);return api;

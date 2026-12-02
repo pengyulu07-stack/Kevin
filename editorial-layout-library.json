@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "version": "editorial-20261202-1",
+  "status": "research_candidates_not_aesthetic_acceptance",
+  "targets": {
+    "publications": 50,
+    "independent_cases_per_publication": 10
+  },
+  "references": [
+    {
+      "id": "EMIGRE11",
+      "publication": "Emigre",
+      "issue": "11 · Ambition/Fear · 1989",
+      "creator": "Rudy VanderLans; typeface design Zuzana Licko",
+      "url": "https://www.emigre.com/Magazine/11",
+      "interiorUrl": "https://letterformarchive.org/news/emigre-issue-11/",
+      "accessed": "2026-12-02",
+      "depth": "Three interior spreads visually observed; publisher issue credits read. Not full issue text read.",
+      "observed": "2–3、4–5、6–7：不同宽度与字重的访谈、穿插的小图、与文字并置的图像页。",
+      "rationale": "并行声音具有各自的排印身份。网页需同时保留明确阅读顺序。",
+      "application": "专业评论旁的来源与异议；作品研究笔记。",
+      "limit": "不复制难读字号、重叠正文或整本扫描；完整原文未读。",
+      "rights": "© Emigre, Inc. all rights reserved; reference links only",
+      "evidence": [
+        "research/editorial/screenshots/emigre11-02-03.jpg",
+        "research/editorial/screenshots/emigre11-04-05.jpg",
+        "research/editorial/screenshots/emigre11-06-07.jpg"
+      ]
+    },
+    {
+      "id": "CITIZEN",
+      "publication": "Citizen",
+      "issue": "Matter · inaugural issue",
+      "creator": "Pentagram project team; exact individual credits in original case study",
+      "url": "https://www.pentagram.com/work/citizen",
+      "interiorUrl": "https://www.pentagram.com/work/citizen",
+      "accessed": "2026-12-02",
+      "depth": "Designer case description and three interior compositions visually observed; not complete magazine.",
+      "observed": "人物照片与正文对页；This Land 的跨页大标题；Family Affair 的照片与侧向标题。",
+      "rationale": "设计团队说明过去、现在、未来三章以字重递进表达 Matter 的主题。",
+      "application": "专题开篇、图像与短文交替、长内容中的章节节奏。",
+      "limit": "文化语境不能抽空为通用装饰；不自动加粗所有长文或旋转操作文字。",
+      "rights": "No redistribution license established; reference links only",
+      "evidence": [
+        "research/editorial/screenshots/citizen-interiors.jpg"
+      ]
+    },
+    {
+      "id": "CIRCULAR22",
+      "publication": "Circular",
+      "issue": "22",
+      "creator": "Domenic Lippa and Jim Sutherland; photographed by Tian Khee Siong",
+      "url": "https://www.pentagram.com/work/circular-22",
+      "interiorUrl": "https://www.pentagram.com/work/circular-22",
+      "accessed": "2026-12-02",
+      "depth": "Designer explanation and open interior/contents compositions visually observed; not full publication read.",
+      "observed": "叠印的图像与大字；紧密但有规律的跨页目录。",
+      "rationale": "团队以双字体的张力、图像叠印和印刷偶然性联系不同讲者。",
+      "application": "作品相关资料的局部拼贴；短专题的标题与图像关系。",
+      "limit": "正文、署名与操作始终可见；不照搬部分图像被遮挡或把前言藏至后段。",
+      "rights": "No redistribution license established; reference links only",
+      "evidence": [
+        "research/editorial/screenshots/circular22-interior.jpg"
+      ]
+    },
+    {
+      "id": "WEPRESENT5",
+      "publication": "WePresent",
+      "issue": "5 · Paula Scher variation",
+      "creator": "Paula Scher / Pentagram",
+      "url": "https://www.pentagram.com/work/wepresent-no-5",
+      "interiorUrl": "https://www.pentagram.com/work/wepresent-no-5",
+      "accessed": "2026-12-02",
+      "depth": "Designer text sections read; interior visuals not inspected in browser.",
+      "observed": "案例明确区分同一期三种设计，并披露此版本中的狗与地图图像由 AI 生成。",
+      "rationale": "可研究同一内容的多种艺术指导；不能将其当作真实档案摄影。",
+      "application": "同一作品的不同审美方案比较。",
+      "limit": "不将生成图像用作 AILLEURS 真实作品资料；本条不计已看内页案例。",
+      "rights": "Reference link only",
+      "evidence": [
+        "research/editorial/reading-2026-12-02.md#wepresent"
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "id": "photo-essay",
+      "name": "图像开篇与停顿",
+      "references": [
+        "CITIZEN"
+      ],
+      "slots": [
+        "identity",
+        "lead",
+        "primary_image",
+        "caption",
+        "context",
+        "sources",
+        "media",
+        "notes"
+      ],
+      "rules": {
+        "image": "full original ratio; no cover cropped into a fake photograph",
+        "type": "large title band and shorter lead; body stays readable",
+        "rhythm": "large image → concise context → useful detail",
+        "mobile": "one reading order; bounded image height; no sideways title"
+      },
+      "fit": [
+        "具有明确图像的作品",
+        "摄影或艺术专题",
+        "简短策展引言"
+      ],
+      "avoid": [
+        "无图却填无关图库",
+        "只有长篇技术正文"
+      ],
+      "composition": "title_band / image_stage / context_pair",
+      "implementation": "CSS Grid + clamp + container queries; existing actual text/media controls",
+      "validation": "identity, image ratio, caption, keyboard order, task reachability, 320/390/desktop; human aesthetic and task comparison pending",
+      "fitTraits": [
+        "painterly",
+        "intimate"
+      ],
+      "requiresImage": true
+    },
+    {
+      "id": "parallel-notes",
+      "name": "正文与页边对话",
+      "references": [
+        "EMIGRE11"
+      ],
+      "slots": [
+        "identity",
+        "primary_image",
+        "lead",
+        "context",
+        "sources",
+        "notes",
+        "media"
+      ],
+      "rules": {
+        "image": "asymmetric, original artwork remains visible",
+        "type": "main argument and separately attributed notes; never competing text overlap",
+        "rhythm": "one main reading column with optional evidence beside it",
+        "mobile": "source/context follow the related text in normal document flow"
+      },
+      "fit": [
+        "多种专业观点",
+        "作品研究",
+        "短注与长文并存"
+      ],
+      "avoid": [
+        "让所有用户先读密集资料",
+        "无来源的伪评论"
+      ],
+      "composition": "offset_hero / reading_column / evidence_margin",
+      "implementation": "named Grid columns; Subgrid enhancement with ordinary Grid fallback",
+      "validation": "same information preserved, source access, focus sequence, short/long text, mobile stack",
+      "fitTraits": [
+        "textual"
+      ],
+      "requiresImage": false
+    },
+    {
+      "id": "type-rhythm",
+      "name": "标题、图像与留白节奏",
+      "references": [
+        "CITIZEN",
+        "CIRCULAR22"
+      ],
+      "slots": [
+        "identity",
+        "lead",
+        "primary_image",
+        "context",
+        "sources",
+        "media",
+        "notes"
+      ],
+      "rules": {
+        "image": "one original work image; accent shapes stay behind content",
+        "type": "display type on section openers, normal body paragraphs",
+        "rhythm": "wide title / offset image / narrow text / clear section break",
+        "mobile": "type shrinks with clamp; offset becomes ordinary flow"
+      },
+      "fit": [
+        "短专题",
+        "作品标题具有识别价值",
+        "多种媒介的策展"
+      ],
+      "avoid": [
+        "长标题溢出",
+        "使用变形字体替代可读正文",
+        "用材质遮住图片署名"
+      ],
+      "composition": "display_title / offset_image / narrow_reading",
+      "implementation": "Grid placement + pseudo-element ink panel; no random layout positions",
+      "validation": "long-title wrap, source visibility, contrast, no overlap; not yet human-qualified",
+      "fitTraits": [
+        "fragmented",
+        "geometric"
+      ],
+      "requiresImage": false
+    },
+    {
+      "id": "cards",
+      "name": "普通卡片基线",
+      "references": [],
+      "slots": [
+        "identity",
+        "primary_image",
+        "lead",
+        "context",
+        "sources",
+        "media",
+        "notes"
+      ],
+      "rules": {
+        "image": "bounded image",
+        "type": "uniform heading scale",
+        "rhythm": "uniform section cards",
+        "mobile": "single column"
+      },
+      "fit": [
+        "比较基线"
+      ],
+      "avoid": [
+        "将其误称研究结论或最终设计"
+      ],
+      "composition": "uniform_cards",
+      "implementation": "same content and controls, uniform Grid cards",
+      "validation": "control condition only; not an editorial research case",
+      "fitTraits": [],
+      "requiresImage": false
+    }
+  ]
+}

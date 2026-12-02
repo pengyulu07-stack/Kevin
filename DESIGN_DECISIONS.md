@@ -51,3 +51,15 @@ Publisher/full PDF/sample metadata and Munsell selected PDF pages are documented
 ## D-ID-006 — filter entity type before the confirmation click
 
 Production In the Mood for Love query offered a same-name EP and scientific article alongside the actual film; post-click P31 validation would reject them, but would waste the user's choice. Fetch candidate entity types in one bounded batch before displaying, retain strict validation on resolve and explicit unsupported-type outcome. Local mixed-type fixture verifies only film is offered. Cache the exact fetched entity within that candidate to avoid duplicate entity reads. Also preserve a newly selected local work and current theme/layout/size in the comparison URL so refresh does not drop it back to the sample set.
+
+## D-EDIT-007 — composition as sourced capabilities
+
+Evidence: research/editorial/reading-2026-12-02.md and EDITORIAL_EVIDENCE.jsonl. Same content formerly mostly changed family/palette; alternatives were raster spreads, random overlays or controlled text/image rules. Chose photo opening, parallel evidence margin and display-title rhythm with fixed media/source/note controls, plus current/card controls. Specific print exclusions are documented; no hidden captions or rotated controls. Implementation: editorial-layout.js/editorial-study.css, existing Atelier area. Two works initially observed locally; final browser/aesthetic/task gates open. Methods×families are not additional qualified themes.
+
+## D-NAV-008 — one study location, explicit reading vs playback
+
+New research remains in existing Atelier, grouped by actual task with URLs/back restoration. Static route audit separates reachable source routes from old snapshots. Found Today/Library cover inconsistency; chose cover→reading in Library with explicit30s and YouTube actions. Actual collection renderer passes mocked event tests; public clicking remains unverified. Standalone Apple preview had no DaytoneListen dependency, now native audio fallback plays and never silently switches to YouTube; real local playback recorded.
+
+## D-TAX-009 — provider identity is not cultural certainty
+
+Official MusicBrainz core directory supplies2228 stable IDs/names; only selected aliases/relations enriched with provenance. Public bounded search, no blank menu; exact labels may be ambiguous and do not auto-merge. No bulk user-post retagging, invented hierarchy, genre→color mapping or implied personality. Recommendation stays separate research/interfaces without new tracking.

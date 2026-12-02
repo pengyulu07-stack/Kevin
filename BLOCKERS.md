@@ -49,3 +49,9 @@ Native per-track failure retained: Cocoon returned valid API candidates but two 
 Final public Atelier checks exposed repeated MutationObserver.observe non-Node exceptions without source URL/stack in tool logs. Current added Atelier/curation/bootstrap paths do not contain that call; no proven root cause yet. Identity restoration, filtering and reader checks still completed. Keep open until attributable stack/reproduction is obtained; do not infer extension origin or claim a clean console.
 
 Gutenberg official landing/HTML access503/timeouts: preserve official reader links with visible unavailable/edition-unconfirmed state; no full-text intake or newly verified source count.
+
+## B-VERIFY-007 — final editorial integration browser access
+
+The current browser tool was removed during this phase. Pre-final actual local layout/audio observations remain valid as bounded records. Final updated CSS/Library reading contract, taxonomy/route-study UI, local task-history UI, cross-domain method combinations and public release still need real browser review. No substitute UI automation, invented screenshot or success claim. Source-level/mock-contract checks continue. This is a verification dependency, not a reason to reset or remove original features.
+
+Existing Following code already has liked-artist/genre/word and peer co-like heuristics; this phase added no tracking/model. Future consent/domain-isolation/deletion design must audit that legacy path. Do not claim the old implementation already meets the new preference-control contract.
