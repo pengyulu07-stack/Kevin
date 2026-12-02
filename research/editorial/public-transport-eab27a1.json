@@ -1,0 +1,42 @@
+{
+  "check": "transport_and_artifact_only_not_browser_UI",
+  "commit": "eab27a1fbed9093f355afef617424f2cc02c7545",
+  "python_attempt": "local issuer certificate unavailable; validation not disabled",
+  "results": [
+    {
+      "path": "atelier.html",
+      "transport": "system curl with default certificate validation",
+      "bytes": 8163,
+      "matches_local_bytes": true,
+      "sha256": "f6d315945d178d8ca4bd3c6709fdc03418ac81047e28f04d7c9bdc82aa247aa3"
+    },
+    {
+      "path": "src/editorial-layout.js",
+      "transport": "system curl with default certificate validation",
+      "bytes": 2326,
+      "matches_local_bytes": true,
+      "sha256": "d03ef1e9847b59ecda9d63ed7869d06a501b373d2d3f1c8e09d9e217ae60daf8"
+    },
+    {
+      "path": "music-taxonomy.json",
+      "transport": "system curl with default certificate validation",
+      "bytes": 196303,
+      "matches_local_bytes": true,
+      "sha256": "50855313d687a3ef712154258568d10588c31e10d91b2f9ea713bdcd357492d5"
+    },
+    {
+      "path": "navigation-audit.json",
+      "transport": "system curl with default certificate validation",
+      "bytes": 159156,
+      "matches_local_bytes": true,
+      "sha256": "dd1876a5a7e193494efbfcb378654769f7dc06f1df1939b5886a3bfd6bf91108"
+    },
+    {
+      "path": "src/music-playback.js",
+      "transport": "system curl with default certificate validation",
+      "bytes": 14858,
+      "matches_local_bytes": true,
+      "sha256": "cdb164d4737b7af3760bb66ffb8482e9fa33ea5b1f4ba13a294eafe73fff293e"
+    }
+  ]
+}

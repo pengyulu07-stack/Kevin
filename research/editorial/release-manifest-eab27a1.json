@@ -1,0 +1,576 @@
+{
+  "commit": "eab27a1fbed9093f355afef617424f2cc02c7545",
+  "tree": "d04846e82f52686eb55124c9abae0c2302b25318",
+  "files": [
+    {
+      "local": "AGENTS.md",
+      "remote": "AGENTS.md",
+      "bytes": 8931,
+      "chars": 8904,
+      "sha": "af74d54b3e9d180683993562d3f8289d69db4d75"
+    },
+    {
+      "local": "BLOCKERS.md",
+      "remote": "BLOCKERS.md",
+      "bytes": 8110,
+      "chars": 8096,
+      "sha": "635c206c9b98c7229a5a4cadf37a45bfe0766a40"
+    },
+    {
+      "local": "CHANGELOG.md",
+      "remote": "CHANGELOG.md",
+      "bytes": 8772,
+      "chars": 8758,
+      "sha": "f0ca34672b3a559d949bf6e053ee3f7010daf6d1"
+    },
+    {
+      "local": "CONTENT_SOURCE_REGISTRY.csv",
+      "remote": "CONTENT_SOURCE_REGISTRY.csv",
+      "bytes": 5969,
+      "chars": 5967,
+      "sha": "61670d0d57482b0c8fa46d981f388b35a16c7ef5"
+    },
+    {
+      "local": "DESIGN_DECISIONS.md",
+      "remote": "DESIGN_DECISIONS.md",
+      "bytes": 9519,
+      "chars": 9476,
+      "sha": "a41888359dc3cf5bf7f3e4468871e629fa6fbdb7"
+    },
+    {
+      "local": "EDITORIAL_EVIDENCE.jsonl",
+      "remote": "EDITORIAL_EVIDENCE.jsonl",
+      "bytes": 10222,
+      "chars": 9878,
+      "sha": "9916afe464c9f1535577ac4501b03c2dd384baa0"
+    },
+    {
+      "local": "EDITORIAL_LAYOUT_RESEARCH.md",
+      "remote": "EDITORIAL_LAYOUT_RESEARCH.md",
+      "bytes": 4463,
+      "chars": 4454,
+      "sha": "2d63423e15b3536057b2cfdad2e9f6e4192946c6"
+    },
+    {
+      "local": "EDITORIAL_PUBLICATION_REGISTRY.csv",
+      "remote": "EDITORIAL_PUBLICATION_REGISTRY.csv",
+      "bytes": 13160,
+      "chars": 9580,
+      "sha": "c2e90995cb34339ebff9faae1564200e8007b2ea"
+    },
+    {
+      "local": "FEATURE_ACCEPTANCE.md",
+      "remote": "FEATURE_ACCEPTANCE.md",
+      "bytes": 8252,
+      "chars": 8224,
+      "sha": "56d50699e6ce3cb9f6570373c49ee13227fa0a67"
+    },
+    {
+      "local": "INFORMATION_ARCHITECTURE.md",
+      "remote": "INFORMATION_ARCHITECTURE.md",
+      "bytes": 6635,
+      "chars": 6615,
+      "sha": "ae38cd74a1e77c87e81ca22a9c4669e6ce9004af"
+    },
+    {
+      "local": "MUSIC_TAXONOMY_RESEARCH.md",
+      "remote": "MUSIC_TAXONOMY_RESEARCH.md",
+      "bytes": 10928,
+      "chars": 10916,
+      "sha": "2cd7ab97ce80f279e8cc59288bb4eb1008413b5e"
+    },
+    {
+      "local": "NAVIGATION_AUDIT.md",
+      "remote": "NAVIGATION_AUDIT.md",
+      "bytes": 29089,
+      "chars": 17726,
+      "sha": "d713807a3a012a213eb84f43e1d1d70d7936bee9"
+    },
+    {
+      "local": "README.md",
+      "remote": "README.md",
+      "bytes": 5234,
+      "chars": 5195,
+      "sha": "747342b8631bbdbc91b6af2643e258c04476d99c"
+    },
+    {
+      "local": "RECOMMENDATION_INTERFACE_SPEC.md",
+      "remote": "RECOMMENDATION_INTERFACE_SPEC.md",
+      "bytes": 13730,
+      "chars": 7814,
+      "sha": "88d7fb2c23e4fd76524e1a157050158d0b15f1d5"
+    },
+    {
+      "local": "RECOMMENDATION_RESEARCH.md",
+      "remote": "RECOMMENDATION_RESEARCH.md",
+      "bytes": 16767,
+      "chars": 7785,
+      "sha": "b681468bd7bc3d87b04b27ba92b4948371fb2e2d"
+    },
+    {
+      "local": "RESEARCH_PROTOCOL.md",
+      "remote": "RESEARCH_PROTOCOL.md",
+      "bytes": 9152,
+      "chars": 9147,
+      "sha": "4c455a0f66e1d559730fdef67f386aebeb94585e"
+    },
+    {
+      "local": "SOURCE_RIGHTS_MATRIX.csv",
+      "remote": "SOURCE_RIGHTS_MATRIX.csv",
+      "bytes": 4242,
+      "chars": 4242,
+      "sha": "68326a1c72e7c86e608899691d150864df6ac920"
+    },
+    {
+      "local": "TEST_RESULTS.md",
+      "remote": "TEST_RESULTS.md",
+      "bytes": 17181,
+      "chars": 17136,
+      "sha": "103a0327e1bcbb5f8f6dfd84ad3e2d5cede8f563"
+    },
+    {
+      "local": "VISUAL_MATCHING_SPEC.md",
+      "remote": "VISUAL_MATCHING_SPEC.md",
+      "bytes": 6377,
+      "chars": 6353,
+      "sha": "b1713e05b3c8a6b35fe0dd267758b8d24d1a1103"
+    },
+    {
+      "local": "VISUAL_TEST_RESULTS.md",
+      "remote": "VISUAL_TEST_RESULTS.md",
+      "bytes": 9057,
+      "chars": 9044,
+      "sha": "c1e10ca92361116aeb15844322106430a39990f9"
+    },
+    {
+      "local": "atelier.html",
+      "remote": "atelier.html",
+      "bytes": 8163,
+      "chars": 6353,
+      "sha": "b257f9a3a9b9bb6d93eaf0d863e777780f6b0030"
+    },
+    {
+      "local": "index.html",
+      "remote": "index.html",
+      "bytes": 28639,
+      "chars": 28431,
+      "sha": "71067cb753768d8a0865922eff9b4691e8015031"
+    },
+    {
+      "local": "public/editorial-layout-library.json",
+      "remote": "editorial-layout-library.json",
+      "bytes": 9018,
+      "chars": 7845,
+      "sha": "b8a12a7e5113d8a81d767ecb6d28f55f5d87dfb1"
+    },
+    {
+      "local": "public/music-taxonomy.json",
+      "remote": "music-taxonomy.json",
+      "bytes": 196303,
+      "chars": 195608,
+      "sha": "5293d48b499ad1c0b75652a6845cdb0cb894bc0a"
+    },
+    {
+      "local": "public/navigation-audit.json",
+      "remote": "navigation-audit.json",
+      "bytes": 159156,
+      "chars": 140720,
+      "sha": "bede643e47a99ca2136b4f7a92d6d4c256c67ddf"
+    },
+    {
+      "local": "requirements/2026-12-02-editorial-taxonomy.txt",
+      "remote": "requirements/2026-12-02-editorial-taxonomy.txt",
+      "bytes": 15236,
+      "chars": 6428,
+      "sha": "e1a17350557e3c283837b27ab8895f98e43cab62"
+    },
+    {
+      "local": "research/editorial/browser-runs-20261202.jsonl",
+      "remote": "research/editorial/browser-runs-20261202.jsonl",
+      "bytes": 1772,
+      "chars": 1772,
+      "sha": "87f53bcc8bdf3a3e30e5b56e3ebd3562d6927eaf"
+    },
+    {
+      "local": "research/editorial/reading-2026-12-02.md",
+      "remote": "research/editorial/reading-2026-12-02.md",
+      "bytes": 8532,
+      "chars": 8505,
+      "sha": "3d3f3b2941a09c120d2e08a5a9b0da5483a8806a"
+    },
+    {
+      "local": "research/recommendation/evidence.jsonl",
+      "remote": "research/recommendation/evidence.jsonl",
+      "bytes": 28219,
+      "chars": 28073,
+      "sha": "43ac42db087b982f9d93d46950836f9cdab3ab14"
+    },
+    {
+      "local": "research/taxonomy/access-limitations.json",
+      "remote": "research/taxonomy/access-limitations.json",
+      "bytes": 988,
+      "chars": 988,
+      "sha": "96cef462c18152f56a0a7dab4d25fafb714ce076"
+    },
+    {
+      "local": "research/taxonomy/build-taxonomy.py",
+      "remote": "research/taxonomy/build-taxonomy.py",
+      "bytes": 5846,
+      "chars": 5846,
+      "sha": "f063287121c6850ccb3fc9ee75e7144baca275b6"
+    },
+    {
+      "local": "research/taxonomy/city-pop-lookup.json",
+      "remote": "research/taxonomy/city-pop-lookup.json",
+      "bytes": 83,
+      "chars": 83,
+      "sha": "3bb5e2ff88ed1729df01d55fcac29badd440fc88"
+    },
+    {
+      "local": "research/taxonomy/evidence.jsonl",
+      "remote": "research/taxonomy/evidence.jsonl",
+      "bytes": 4697,
+      "chars": 4693,
+      "sha": "75e55a146c044358df360336003f2dbd29136497"
+    },
+    {
+      "local": "research/taxonomy/fetch-musicbrainz.py",
+      "remote": "research/taxonomy/fetch-musicbrainz.py",
+      "bytes": 2643,
+      "chars": 2643,
+      "sha": "e1799c236abd7dd4c07a3a539b80b15989e7fb61"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0000.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0000.json",
+      "bytes": 8802,
+      "chars": 8800,
+      "sha": "1d0074e34b68bf38380fbb48f30734f1c11590f8"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0100.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0100.json",
+      "bytes": 8783,
+      "chars": 8775,
+      "sha": "bbd90f8a37e06aa6a2eb96522b0a0816d428a03e"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0200.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0200.json",
+      "bytes": 8753,
+      "chars": 8746,
+      "sha": "efe56d1c5e2e55cbf847f1c972599c74c03ad9fb"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0300.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0300.json",
+      "bytes": 8911,
+      "chars": 8893,
+      "sha": "dda210a58beaec8bdc1f8a670b0daf4bbb9502a3"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0400.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0400.json",
+      "bytes": 8904,
+      "chars": 8893,
+      "sha": "53eabd96a70be7c3b38847984a7a25fbd5998bee"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0500.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0500.json",
+      "bytes": 8765,
+      "chars": 8760,
+      "sha": "a80977e3484a3a92305c966cd6c0b6a291696482"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0600.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0600.json",
+      "bytes": 8695,
+      "chars": 8693,
+      "sha": "6837cc28f0e1d688dc5ea9d1d07805673eb36a03"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0700.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0700.json",
+      "bytes": 8785,
+      "chars": 8770,
+      "sha": "e06967d8b1ccc3d7c38fd7e959b27d61849038a8"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0800.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0800.json",
+      "bytes": 8765,
+      "chars": 8761,
+      "sha": "c201531c905e598cb3ae6d9d6ae444eb68e1fa77"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-0900.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-0900.json",
+      "bytes": 8766,
+      "chars": 8758,
+      "sha": "37755729ef110991c00d6d217265c43fdbbd948e"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1000.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1000.json",
+      "bytes": 8760,
+      "chars": 8756,
+      "sha": "a5fa015b6b965b2abc57eac4e2547f458cce8c55"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1100.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1100.json",
+      "bytes": 8569,
+      "chars": 8561,
+      "sha": "834c3d67df2d58978db536793dad2c3fe6f2e067"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1200.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1200.json",
+      "bytes": 8680,
+      "chars": 8669,
+      "sha": "1362c243918d3a2730243f20cdd2a57f90288b42"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1300.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1300.json",
+      "bytes": 8863,
+      "chars": 8844,
+      "sha": "2294474c208a24e81ec09f322b97a32bd4d840b5"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1400.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1400.json",
+      "bytes": 8783,
+      "chars": 8754,
+      "sha": "1f80d9995dfecdd153635c1245b49653af84cad7"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1500.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1500.json",
+      "bytes": 8721,
+      "chars": 8712,
+      "sha": "415de1a7a4f6e76ad2f03a70ab3895374e2cb32e"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1600.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1600.json",
+      "bytes": 8743,
+      "chars": 8738,
+      "sha": "3c9e68f3a7479637c9bbad85ce43b5da172a92ff"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1700.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1700.json",
+      "bytes": 8756,
+      "chars": 8741,
+      "sha": "5cc46102773dafe884218042b4c49b66b9a95e5d"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1800.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1800.json",
+      "bytes": 8673,
+      "chars": 8664,
+      "sha": "3c07e0785dc89b10a738f7a94ddf5801efc1d7a3"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-1900.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-1900.json",
+      "bytes": 8738,
+      "chars": 8729,
+      "sha": "92d8222de030cd01052368991191bc74e4420c40"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-2000.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-2000.json",
+      "bytes": 8849,
+      "chars": 8842,
+      "sha": "93f1fda25003044a45452eeee33f1364d69fdd07"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-2100.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-2100.json",
+      "bytes": 8669,
+      "chars": 8663,
+      "sha": "cf65e18418e37d308173916ebd233dd0afa2bab7"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-2026-12-02/genres-2200.json",
+      "remote": "research/taxonomy/musicbrainz-2026-12-02/genres-2200.json",
+      "bytes": 2391,
+      "chars": 2391,
+      "sha": "41a9558194f0aaa48a3c387c39fd000e0a1208c5"
+    },
+    {
+      "local": "research/taxonomy/musicbrainz-core-genres.json",
+      "remote": "research/taxonomy/musicbrainz-core-genres.json",
+      "bytes": 269868,
+      "chars": 269657,
+      "sha": "eef42e5704b5f1ab732e74573916178b395c57eb"
+    },
+    {
+      "local": "research/taxonomy/requests.jsonl",
+      "remote": "research/taxonomy/requests.jsonl",
+      "bytes": 9060,
+      "chars": 9060,
+      "sha": "1560dc71dd84fac3f4dfa872db9e839a048105b3"
+    },
+    {
+      "local": "research/taxonomy/snapshot-manifest.json",
+      "remote": "research/taxonomy/snapshot-manifest.json",
+      "bytes": 1876,
+      "chars": 1876,
+      "sha": "3a8219efb50f0afee957f8b8dbdbdf29a392d088"
+    },
+    {
+      "local": "research/taxonomy/source-rights.json",
+      "remote": "research/taxonomy/source-rights.json",
+      "bytes": 2816,
+      "chars": 2816,
+      "sha": "5c555c06b90258a27c9f3f54fa0cad71a33a9a0b"
+    },
+    {
+      "local": "research/taxonomy/wikidata-Q11307326.json",
+      "remote": "research/taxonomy/wikidata-Q11307326.json",
+      "bytes": 16795,
+      "chars": 16795,
+      "sha": "62dabc58ff2fb302d2d2e14dec2baa8a939dac86"
+    },
+    {
+      "local": "research/taxonomy/wikidata-Q205560.json",
+      "remote": "research/taxonomy/wikidata-Q205560.json",
+      "bytes": 35532,
+      "chars": 35532,
+      "sha": "7fcdfdaa49a2798a883ab7904f22eab113214189"
+    },
+    {
+      "local": "scripts/check-atelier-research.mjs",
+      "remote": "scripts/check-atelier-research.mjs",
+      "bytes": 3355,
+      "chars": 3335,
+      "sha": "a2fbb594a0f2d95415d37f8b481bae13b1a2b54e"
+    },
+    {
+      "local": "scripts/check-editorial-study.mjs",
+      "remote": "scripts/check-editorial-study.mjs",
+      "bytes": 3127,
+      "chars": 3127,
+      "sha": "202a302c87e57cb6ad5e234519db076d62bd3521"
+    },
+    {
+      "local": "scripts/check-library-actions.mjs",
+      "remote": "scripts/check-library-actions.mjs",
+      "bytes": 2168,
+      "chars": 2164,
+      "sha": "e20739d86c7cfbd0588ef7a999934e76d84b94af"
+    },
+    {
+      "local": "scripts/check-music-playback.mjs",
+      "remote": "scripts/check-music-playback.mjs",
+      "bytes": 8427,
+      "chars": 8395,
+      "sha": "ae20c4c1f219e4bf6f68d2dad714461c53ad93d0"
+    },
+    {
+      "local": "scripts/check-music-taxonomy.mjs",
+      "remote": "scripts/check-music-taxonomy.mjs",
+      "bytes": 5864,
+      "chars": 5844,
+      "sha": "031f3b8f1d3d89616e361ea73139bebded46f093"
+    },
+    {
+      "local": "scripts/check-navigation-audit.py",
+      "remote": "scripts/check-navigation-audit.py",
+      "bytes": 6279,
+      "chars": 6275,
+      "sha": "d36f08f3c890c472b6f72107f4190c4e60cdfa48"
+    },
+    {
+      "local": "src/atelier-research.js",
+      "remote": "src/atelier-research.js",
+      "bytes": 5782,
+      "chars": 5268,
+      "sha": "c2f632f32bac47fb934d3981fcde80a58fb273c0"
+    },
+    {
+      "local": "src/atelier-sections.js",
+      "remote": "src/atelier-sections.js",
+      "bytes": 994,
+      "chars": 994,
+      "sha": "39fedfac7b8860c37f662a8096782bca83546426"
+    },
+    {
+      "local": "src/atelier.js",
+      "remote": "src/atelier.js",
+      "bytes": 8946,
+      "chars": 8211,
+      "sha": "c1b84e62fdbc110b56ccb8e751ca14f1ab5e2d3d"
+    },
+    {
+      "local": "src/editorial-layout.js",
+      "remote": "src/editorial-layout.js",
+      "bytes": 2326,
+      "chars": 2185,
+      "sha": "724587901933a488a4495f46e357d12e1549ae2a"
+    },
+    {
+      "local": "src/editorial-study.css",
+      "remote": "src/editorial-study.css",
+      "bytes": 7864,
+      "chars": 7864,
+      "sha": "df1ff6c7fd7efd84f8207e8db19bdf9b090b093f"
+    },
+    {
+      "local": "src/editorial-study.js",
+      "remote": "src/editorial-study.js",
+      "bytes": 6567,
+      "chars": 6098,
+      "sha": "2e6944867a2f60773ad08f3e7581d21c1c32fbe6"
+    },
+    {
+      "local": "src/music-extras.css",
+      "remote": "src/music-extras.css",
+      "bytes": 11163,
+      "chars": 11161,
+      "sha": "3d1575b60e841c0937e75445dbc71d9ccafb7a82"
+    },
+    {
+      "local": "src/music-playback.js",
+      "remote": "src/music-playback.js",
+      "bytes": 14858,
+      "chars": 14061,
+      "sha": "df78bac4d6b47167a0236743560e4719f90d2a06"
+    },
+    {
+      "local": "src/music-taxonomy.js",
+      "remote": "src/music-taxonomy.js",
+      "bytes": 5350,
+      "chars": 5350,
+      "sha": "d0232d6faeb47352037e64275d92a63e34d6ae10"
+    },
+    {
+      "local": "src/site-navigation.js",
+      "remote": "src/site-navigation.js",
+      "bytes": 53816,
+      "chars": 53512,
+      "sha": "ec486c89956408353b341d9f1fdfdd45fb7a7789"
+    },
+    {
+      "local": "src/work-view.js",
+      "remote": "src/work-view.js",
+      "bytes": 14304,
+      "chars": 12702,
+      "sha": "f0f8b6536005ff66225429159e8eed93104e2e5e"
+    },
+    {
+      "local": "work-view.html",
+      "remote": "work-view.html",
+      "bytes": 1081,
+      "chars": 1057,
+      "sha": "d554771f431389507e95b39e8cd22bda9e3f959d"
+    }
+  ],
+  "independent_git_blob_check": "all81_match_before_ref_update",
+  "screenshots": "local_only_not_published",
+  "production_ui": "not_verified_browser_unavailable"
+}
