@@ -42,3 +42,7 @@ Repair verification: Pages 46617079687 succeeded; actual 20261201c asset loaded,
 Published prototype/playback source commit 2e449e2120cb627b36878e39058d6549cfc14058, tree f1d263d17164452a496a5deeb6cdf025e3d4159b, parent583082f883fad2f65508d84b205d165b236c6e97. All48 text/source entries independently match local Git blob SHA before ref update; latest external news-feed preserved. Pages/production checks pending.
 
 Pages46675833963 completed success; actual public frames/resources/new-provider flows and real system track playback verified narrowly. Retained Cocoon native failure, seek-assisted queue progression limitation and original-preset mutual exclusion. Added follow-up type-before-confirmation and same-browser custom-work/selection refresh preservation patch based on actual clicking. No provider secret or database change.
+
+## 2026-12-02 — identity preservation and reader availability
+
+Published follow-up4870ce623a530e8653dcf442b72f11baf22e0f2f, then final code d2d85cd12786790ae2ed8b4c11b6ab7b5ec15d68 (Pages46679511596 success). Actual public reload/type-filter/no-duplicate and Gutenberg warning/link checks passed narrowly as recorded in TEST_RESULTS.md. Exact provider identity preserves reviewed baseline material; custom selection state persists locally and in URL. Local screenshots were not uploaded. Unattributed console MutationObserver errors retained as an unresolved diagnostic, not called clean.

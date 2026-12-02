@@ -89,3 +89,15 @@ Music structured records: research/youtube-queue-production-20261201.jsonl. Hidd
 Failure retained: Cocoon candidate3vbiWbx6Hos and explicit alternativef2QNR-r4IDs both embed-denied; Instrumental-labelled candidate was not automatically selected. No quota loop or silent skip. Seek-assisted Hidden Place end advanced to Cocoon and stopped on the same native error; initial selector wait timed out, later DOM confirmed index1. This is not a full-duration uninterrupted listen or success for all album tracks. Exact native Cocoon error number was not captured, so none is invented.
 
 No database mutations or new public test shares in this evening phase. Local snapshot/notes do not satisfy public multi-user theme publication/isolation. Document provider intake remains blocked as recorded; fixture checks pass with the specified bundled Python interpreter.
+
+## 2026-12-02 — final identity and reading-entry release verification
+
+Code commit d2d85cd12786790ae2ed8b4c11b6ab7b5ec15d68, tree21241a63391693ee8d18f77bc39817e29a0950c8; all11 transferred text/source blobs independently matched local Git hashes before branch update. Pages46679511596 completed success. Actual public DOM loaded curation/atelier20261201f.
+
+- Reload of the custom In the Mood for Love work restored wikidata-Q1056853, five candidate frames, selected identity and URL axis/theme/layout/size. Exact same identity confirmed again: only one matching option, total remains9. This verifies one browser's local workflow, not shared cloud persistence.
+- Actual film search In the Mood for Love returned two films:2000WongKar-wai and2015AakritiKohli. Same-name2000EP and unrelated article no longer offered. Same-title different films remain separate; no title-only merge.
+- Pride and Prejudice media area now has the actual official Gutenberg1342 landing link and visible temporary-unavailability/edition-unconfirmed warning. Official landing/HTML attempts returned503/timeouts; underlying electronic print source was not verified. Keeping an external link is not a successful ebook ingestion claim.
+- Public final MM..FOOD single cut-paper page selected and rendered; screenshot research/benchmarks/atelier-production-final.jpg remains local. Main system music code unchanged from the already recorded real playback checks.
+- Console audit retained repeated MutationObserver.observe non-Node errors with no source URL/stack supplied by the browser log tool. No matching failing call was located in the newly added static Atelier/curation/visual bootstrap paths. Attribution is unresolved; do not claim a globally clean console, or assert an injected-browser origin without evidence. Observed identity/filter/reader workflows completed despite these errors.
+
+No database writes, credential changes or additional public member content in this final release check. Original broader acceptance gates remain open.

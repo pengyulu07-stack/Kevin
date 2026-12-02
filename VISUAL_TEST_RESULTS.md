@@ -29,3 +29,15 @@ Human aesthetic acceptance, experimental weight calibration, keyboard/zoom/reduc
 Pages46675833963 succeeded for2e449e2120cb627b36878e39058d6549cfc14058. Public Atelier's actual comparison frames reached renderState=ready, document cards count5, no new script errors. Public work renderer shares real authenticated server search with the main music system. Hidden Place auto search/native playback and existing main-system Potholderz auto playback passed narrowly; Cocoon failed embedding and remained visible. Same-page preset/queue mutual exclusion passed. Full records in research/youtube-queue-production-20261201.jsonl and TEST_RESULTS.md.
 
 Actual production new-book and new-film lookups generated five page previews after exact identity/type confirmation; no licensed image inferred from the film's P18/title. Research/edition gaps remained explicit. A discovered same-name EP/article nuisance is corrected by the next type-before-confirmation adapter patch; its separate release verification is still required.
+
+## 2026-12-02 — final identity and reading-entry release verification
+
+Code commit d2d85cd12786790ae2ed8b4c11b6ab7b5ec15d68, tree21241a63391693ee8d18f77bc39817e29a0950c8; all11 transferred text/source blobs independently matched local Git hashes before branch update. Pages46679511596 completed success. Actual public DOM loaded curation/atelier20261201f.
+
+- Reload of the custom In the Mood for Love work restored wikidata-Q1056853, five candidate frames, selected identity and URL axis/theme/layout/size. Exact same identity confirmed again: only one matching option, total remains9. This verifies one browser's local workflow, not shared cloud persistence.
+- Actual film search In the Mood for Love returned two films:2000WongKar-wai and2015AakritiKohli. Same-name2000EP and unrelated article no longer offered. Same-title different films remain separate; no title-only merge.
+- Pride and Prejudice media area now has the actual official Gutenberg1342 landing link and visible temporary-unavailability/edition-unconfirmed warning. Official landing/HTML attempts returned503/timeouts; underlying electronic print source was not verified. Keeping an external link is not a successful ebook ingestion claim.
+- Public final MM..FOOD single cut-paper page selected and rendered; screenshot research/benchmarks/atelier-production-final.jpg remains local. Main system music code unchanged from the already recorded real playback checks.
+- Console audit retained repeated MutationObserver.observe non-Node errors with no source URL/stack supplied by the browser log tool. No matching failing call was located in the newly added static Atelier/curation/visual bootstrap paths. Attribution is unresolved; do not claim a globally clean console, or assert an injected-browser origin without evidence. Observed identity/filter/reader workflows completed despite these errors.
+
+No database writes, credential changes or additional public member content in this final release check. Original broader acceptance gates remain open.

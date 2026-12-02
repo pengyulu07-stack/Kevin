@@ -43,3 +43,9 @@ Document intake: original Munsell selected PDF pages were read in web reader; lo
 Full autonomous specialist research, semantic document retrieval, GIF controls, cloud theme publish/isolation and qualified 1000-plan/80-work acceptance remain open. Local prototype snapshots are not public multi-user theme persistence. See VISUAL_TEST_RESULTS.md for executed subset and limitations.
 
 Native per-track failure retained: Cocoon returned valid API candidates but two actually tried Topic videos were embed-denied on the public origin. A differently labelled instrumental was not substituted automatically. More provider result/version/channel quality and coverage work remains; no missing-key diagnosis or manual configuration request is appropriate for this failure.
+
+## B-CONSOLE-006 — unattributed browser console diagnostic
+
+Final public Atelier checks exposed repeated MutationObserver.observe non-Node exceptions without source URL/stack in tool logs. Current added Atelier/curation/bootstrap paths do not contain that call; no proven root cause yet. Identity restoration, filtering and reader checks still completed. Keep open until attributable stack/reproduction is obtained; do not infer extension origin or claim a clean console.
+
+Gutenberg official landing/HTML access503/timeouts: preserve official reader links with visible unavailable/edition-unconfirmed state; no full-text intake or newly verified source count.
