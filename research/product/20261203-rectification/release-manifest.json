@@ -15,5 +15,10 @@
   ],
   "general_youtube_complete": false,
   "continuity_deployment": "success",
-  "recording_identity": "failed_film_duet_for_solo_album; client_guard_added_pending_native_UI"
+  "recording_identity": "failed_film_duet_for_solo_album; client_guard_added_pending_native_UI",
+  "final_code_commit": "2f88deec73e7c01bcee9b05ddf115d66787ace7d",
+  "final_pages_run": 47081367880,
+  "final_deployment": "success",
+  "wrong_version_auto_selection": "native_UI_needs_choice_zero_frames_passed",
+  "correct_album_recording": "unverified"
 }

@@ -63,10 +63,10 @@
     const title=el('h3','',tracks.length>1?tr('曲目与视频','Tracks & video'):tr('在这里听','Listen here'));
     const controls=el('div','music-playback-controls'),start=el('button','',tracks.length>1?tr('YouTube 连续播放','Play album on YouTube'):tr('YouTube 播放','Play on YouTube'));
     const previous=el('button','',tr('上一首','Previous')),next=el('button','',tr('下一首','Next')),stop=el('button','',tr('停止','Stop'));
-    for(const button of [start,previous,next,stop])button.type='button';
+    for(const button of [start,previous,next,stop]){button.type='button';button.className='outline-button';}
     const label=el('label','music-playback-continuous'),continuous=el('input');continuous.type='checkbox';continuous.checked=Boolean(options.continuous);label.append(continuous,document.createTextNode(tr('连续播放','Continue through tracks')));
     const now=el('p','music-playback-now'),status=el('p','music-playback-status');status.setAttribute('role','status');
-    const stage=el('div','music-playback-stage'),candidates=el('div','music-playback-candidates'),retry=el('button','',tr('重新搜索','Search again'));retry.type='button';retry.hidden=true;
+    const stage=el('div','music-playback-stage'),candidates=el('div','music-playback-candidates'),retry=el('button','',tr('重新搜索','Search again'));retry.type='button';retry.className='outline-button';retry.hidden=true;
     const list=el('ol','music-playback-tracks'),listMore=el('details','music-playback-more'),summary=el('summary','',tr('全部 '+tracks.length+' 首曲目','All '+tracks.length+' tracks'));
     const extra=el('ol');extra.start=4;listMore.append(summary,extra);listMore.hidden=tracks.length<=3;
     let previewAudio=null;
@@ -97,7 +97,7 @@
         host.dispatchEvent(new CustomEvent('ailleurs:playback-choice',{detail:{track_id:track.id,video_id:video.id,origin:result.origin,persisted:false}}));
         options.onChoice?.({track,video,origin:result.origin});
       };
-      for(const video of result.items){const button=el('button','music-playback-candidate');button.type='button';button.dataset.videoId=video.id;button.setAttribute('aria-label',tr('选择 YouTube 视频：','Choose YouTube video: ')+video.title);button.append(el('strong','',video.title),el('small','',[video.kind,video.channel,video.versionFit?.observed?.map(label=>label.replaceAll('_',' ')).join(', ')].filter(Boolean).join(' · ')));button.addEventListener('click',()=>select(video));candidates.append(button);}
+      for(const video of result.items){const button=el('button','music-playback-candidate outline-button');button.type='button';button.dataset.videoId=video.id;button.setAttribute('aria-label',tr('选择 YouTube 视频：','Choose YouTube video: ')+video.title);button.append(el('strong','',video.title),el('small','',[video.kind,video.channel,video.versionFit?.observed?.map(label=>label.replaceAll('_',' ')).join(', ')].filter(Boolean).join(' · ')));button.addEventListener('click',()=>select(video));candidates.append(button);}
       const suggested=result.origin==='saved'?result.items[0]:result.items.find(item=>item.versionFit?.canAutoSelect);
       candidates.hidden=result.items.length<2&&Boolean(suggested);
       if(suggested)select(suggested);else{showState('needs_choice');status.textContent=tr('找到的候选标有不同录音版本，请先选择。','The candidates have different recording-version labels. Choose a version before playing.');}

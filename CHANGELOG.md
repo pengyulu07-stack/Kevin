@@ -79,3 +79,9 @@ First release built successfully and real server recovery/native playback verifi
 
 ### beaf0bb native lifetime proof and version guard
 Stable presentation-layer release passed real native progress acrossDetailsclose andToday; originalMFDOOMBeefRappbaseline remains playable. Actual narrowviewport418px recorded honestly. General search exposed a separate wrong-version auto-selection (film duet vsHarlequinsolo); add visible-metadata soundtrack/additional-performer guard and exact regression cases. No media matching completion inferred from the lifetime success.
+
+### Final 2f88dee validation
+Pages47081367880 success; actualpublictransportmatches4criticalfiles. RealservercandidateUI passedneeds_choice/0iframe check for unrequestedfilmduet. Priorbeaf0bb native45→51→64s continuity andMMFOOD11.68→12.52s remain boundedproof. PublicbrowserreturnedtoLibrary/playerstopped; copyrightedreferenceimages/privateproofscreenshotsremainlocal. Originalresearchtotalsandfullfeaturegatesnotpassed.
+
+### Control skin repair
+Final screenshot exposed unclassified native-gray playback/candidate buttons. Cause: generated controls lacked the already-established outline-button class, not a new aesthetic direction. Reuse the existing palette/control skin and44px minimum controls; candidate spacing/type remains component-scoped. No new palette, shape system or layout family introduced.

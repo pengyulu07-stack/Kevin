@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    {
+      "id": "MAPpDQj6Cj0",
+      "label": "Lady Gaga - 'Close To You' Music Video (Joker: Folie à Deux soundtrack)Music video · Ben Oakman · soundtrack"
+    },
+    {
+      "id": "I2zS0mWRW58",
+      "label": "Lady Gaga, Joaquin Phoenix - (They Long To Be) Close To You (Music From The Motion Picture)Video · Interscope Records · soundtrack, additional performer"
+    }
+  ],
+  "frames": 0,
+  "loaded": [
+    "src/music-playback.js?v=20261203f"
+  ],
+  "request": "5fc9cbe0-3d64-4cd3-978a-748660e92ee3",
+  "state": "needs_choice"
+}

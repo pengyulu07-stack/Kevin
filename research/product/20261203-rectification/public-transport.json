@@ -1,0 +1,22 @@
+[
+  {
+    "path": "index.html",
+    "matches_local": true,
+    "sha256": "5d0ccd2762b68ea8b6124c61fccb86db20eefe1f8f31e6365171e5fd94c25ed5"
+  },
+  {
+    "path": "src/listen.js",
+    "matches_local": true,
+    "sha256": "17d4a5cf3463b40b75dcd904d243e246937b327ed0028c8d464f7f970ad0aeae"
+  },
+  {
+    "path": "src/music-playback.js",
+    "matches_local": true,
+    "sha256": "5dcdf025c06eb5a9cd2390d50dcc1071b4a1adafe3467ff70a06af31ecf7f61f"
+  },
+  {
+    "path": "src/music-index.css",
+    "matches_local": true,
+    "sha256": "dd093bc3c442f084f4bb4efbd4e55b89805cb5aca856d3cd3682e1a7958015a3"
+  }
+]

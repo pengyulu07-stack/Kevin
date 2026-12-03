@@ -177,3 +177,6 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 #music-global-layer::backdrop{background:#151617;backdrop-filter:none}
 #music-global-layer>dialog[open]{position:fixed;inset:0;pointer-events:auto}
 #music-global-layer>#daytone-player-dock{pointer-events:auto;z-index:2147483000}
+
+/* Use the established site control skin instead of native gray button defaults. */
+.music-playback-controls>.outline-button{min-height:44px;font-size:14px}

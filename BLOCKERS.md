@@ -79,3 +79,6 @@ Actual production de5bc99 recovery search/play succeeded, but moving the dock wh
 
 ### Resolved lifetime, remaining recording selection
 Native beaf0bb actual45.11→51.07→64.24s acrossDetailsclose/Today proves this lifetime path fixed; MFDOOMsavedbaseline also continued. Exact CloseToYou version matching failed independently: official film duet was automatically suggested for Harlequinsolo. Client gates now reject unrequested explicit soundtrack/additional-performer labels from auto-selection; real post-gate candidate UI test remains pending. Provider ranking still lacks full release/recording identity. No saved memberURLchanged, no hiddenplayer/audioextraction, no new key needed. Drag/resize/player-art variants and original research quantities remain open.
+
+### Final regression state
+2f88dee production candidate UI correctlyrequireschoice for actual soundtrack/extra-performer results,0autoplayframes. Earlier saved150error remains real, and no correct Harlequinsolo candidate has passed independentnative identity comparison. Mediacontinuity and wrong-labelauto-choice are narrowpassedregressions, not fullYouTubefunctioncompletion. No active credential/configuration/approval request required for these completed checks.
