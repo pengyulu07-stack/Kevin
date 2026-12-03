@@ -88,3 +88,6 @@ Final screenshot exposed unclassified native-gray playback/candidate buttons. Ca
 
 ### Explicit recovery choice
 Provider results vary, including candidates with no version labels. After a failed saved video, Find other versions now always asks for a candidate choice before playback. This keeps recovery/search from silently becoming an unverified replacement, while ordinary qualified system discovery remains separate. No database edit or forced version substitution.
+
+###3465eb9 final recovery proof
+OfficialPages47082833293success. Realproviderrequestandexplicitcandidateclickpassednativeplayback6.16s;beforeclick0iframes. Originalshareunchanged,playerstoppedaftertests. Currentproofdoesnotclaimtheunverifiedalbumrecordingidentityorfullprojectcompletion.

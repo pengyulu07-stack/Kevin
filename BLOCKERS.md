@@ -82,3 +82,6 @@ Native beaf0bb actual45.11→51.07→64.24s acrossDetailsclose/Today proves this
 
 ### Final regression state
 2f88dee production candidate UI correctlyrequireschoice for actual soundtrack/extra-performer results,0autoplayframes. Earlier saved150error remains real, and no correct Harlequinsolo candidate has passed independentnative identity comparison. Mediacontinuity and wrong-labelauto-choice are narrowpassedregressions, not fullYouTubefunctioncompletion. No active credential/configuration/approval request required for these completed checks.
+
+### Latest native recovery acceptance
+3465eb9 actualhcodepassedzeroiframesbeforechoiceandnative6.16safterexplicitclick,withrealproviderresultsincludinganunlabelledcandidate. Thisresolvesunrequestedreplacementautoplayinthesaved-failurerecoveryflow. Correctalbumversionverification,composersave/refresh/relogin/cross-user,30casecoverageandfullplayercontrolsremainopen.

@@ -136,5 +136,28 @@
     ],
     "request": "5fc9cbe0-3d64-4cd3-978a-748660e92ee3",
     "state": "needs_choice"
+  },
+  "recovery_final": {
+    "beforeChoice": {
+      "candidates": [
+        {
+          "id": "VLFEscJoHZI",
+          "label": "Lady Gaga - Close To You (Lyrics)Video · Iyan Music"
+        },
+        {
+          "id": "MAPpDQj6Cj0",
+          "label": "Lady Gaga - 'Close To You' Music Video (Joker: Folie à Deux soundtrack)Music video · Ben Oakman · soundtrack"
+        }
+      ],
+      "frames": 0,
+      "request": "99a5ab78-4cb4-4e99-a976-209d5a1ee478",
+      "state": "needs_choice",
+      "version": "src/music-playback.js?v=20261203h"
+    },
+    "afterChoice": {
+      "paused": false,
+      "ready": 4,
+      "time": 6.161016
+    }
   }
 }

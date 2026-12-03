@@ -20,5 +20,13 @@
   "final_pages_run": 47081367880,
   "final_deployment": "success",
   "wrong_version_auto_selection": "native_UI_needs_choice_zero_frames_passed",
-  "correct_album_recording": "unverified"
+  "correct_album_recording": "unverified",
+  "control_style_commit": "9074c31a811090b7d665ff10b0e4bbdad1e091e8",
+  "control_style_pages_run": 47082238330,
+  "control_style_deployment": "success",
+  "recovery_choice_commit": "3465eb92597fc39402b4f8eca44df22932a4a991",
+  "recovery_choice_native_acceptance": "real_search_zero_frames_before_choice_then_native_progress_after_click_passed",
+  "recovery_choice_pages_run": 47082833293,
+  "recovery_choice_deployment": "success",
+  "owned_local_server": "stopped"
 }
