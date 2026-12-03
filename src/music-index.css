@@ -213,10 +213,17 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 #daytone-player-dock.player-floating{left:var(--player-left)!important;top:var(--player-top)!important;right:auto!important;bottom:auto!important;width:var(--player-width)!important;max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px);padding:12px 14px;box-sizing:border-box;display:flex;flex-direction:column;border:1px solid var(--dt-rule,#777);border-radius:6px}
 #daytone-player-dock.player-floating #player-dock-content{min-height:0;overflow:auto;overscroll-behavior:contain}
 #daytone-player-dock[data-view=compact] .music-playback:is([data-playback-state=playing],[data-playback-state=paused]) :is(.music-playback-tracks,.music-playback-more,.music-playback-candidates,.music-playback-continuous){display:none}
+#daytone-player-dock[data-view=compact] .music-playback:is([data-playback-state=playing],[data-playback-state=paused]) .music-playback-controls>button:is(:first-child,:last-child),#daytone-player-dock[data-view=compact] .music-playback[data-playback-state=playing] .music-playback-status{display:none}
+#daytone-player-dock[data-view=compact] .music-playback-controls{margin:4px 0}
+#daytone-player-dock[data-view=compact] .music-playback-now{margin:6px 0;font:600 12px/1.4 system-ui,sans-serif}
 #daytone-player-dock.player-floating .player-dock-head{display:block;padding-right:40px;position:relative}
 #daytone-player-dock.player-floating .player-dock-head>div:first-child{display:block}
 #daytone-player-dock.player-floating #player-dock-close{position:absolute;right:0;top:0;min-width:44px;min-height:44px}
 #daytone-player-dock.player-floating .player-dock-actions{flex-wrap:wrap;gap:8px}
+#daytone-player-dock.player-floating[data-view=compact] .player-dock-head{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px}
+#daytone-player-dock[data-view=compact] .player-dock-head strong{display:block;font-size:14px}
+#daytone-player-dock[data-view=compact] .player-dock-head small,#daytone-player-dock[data-view=compact] #player-dock-source{display:none}
+#daytone-player-dock[data-view=compact] .player-dock-actions{margin:0!important}
 #daytone-player-dock.player-floating .music-video-stage{min-width:200px;min-height:200px}
 #daytone-player-dock.player-floating .music-video-stage iframe{min-height:200px}
 @media(max-width:600px){.player-window-tools{gap:4px}.player-window-tools :is(select,button){min-height:44px}#daytone-player-dock.player-floating{border-radius:4px}}

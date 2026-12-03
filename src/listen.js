@@ -19,6 +19,9 @@
     else{layer.setAttribute('role','presentation');layer.removeAttribute('aria-label');}
   }
   function presentReader(reader){
+    // Returning to a work makes room for its header/close action without
+    // moving or replacing the live media subtree.
+    if(!dock.hidden&&['compact','expanded'].includes(dock.dataset.view))setView('compact');
     if(!readers.includes(reader)){
       // This first adoption happens before a reader can start native media.
       layer.append(reader);readers.push(reader);
@@ -47,7 +50,7 @@
   function keepInView(){if(!floating)return;const rect=dock.getBoundingClientRect();dock.style.setProperty('--player-left',Math.max(8,Math.min(rect.left,innerWidth-rect.width-8))+'px');dock.style.setProperty('--player-top',Math.max(8,Math.min(rect.top,innerHeight-Math.min(rect.height,innerHeight-16)-8))+'px');}
   function setView(value){dock.dataset.view=value;floating=value!=='docked';dock.classList.toggle('player-floating',floating);
     if(!floating){for(const key of ['--player-left','--player-top','--player-width'])dock.style.removeProperty(key);}
-    else{const width=Math.min(innerWidth-16,value==='expanded'?840:360);dock.style.setProperty('--player-width',width+'px');dock.style.setProperty('--player-left',Math.max(8,innerWidth-width-16)+'px');dock.style.setProperty('--player-top','16px');keepInView();}
+    else{const width=Math.min(innerWidth-16,value==='expanded'?840:360);dock.style.setProperty('--player-width',width+'px');dock.style.setProperty('--player-left',Math.max(8,innerWidth-width-16)+'px');dock.style.setProperty('--player-top',(value==='compact'?Math.max(16,innerHeight-dock.getBoundingClientRect().height-16):16)+'px');keepInView();}
     viewSelect.value=value;moveHandle.disabled=!floating;resizeHandle.disabled=!floating;}
   viewSelect.addEventListener('change',()=>setView(viewSelect.value));setView('docked');
   function moveBy(dx,dy){const r=dock.getBoundingClientRect();dock.style.setProperty('--player-left',r.left+dx+'px');dock.style.setProperty('--player-top',r.top+dy+'px');keepInView();}
