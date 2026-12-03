@@ -153,3 +153,22 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 #daytone-player-dock.video .music-auto-listen>h3{display:none}
 #daytone-player-dock.video .music-playback-candidate{display:grid;gap:4px;font-size:.875rem;line-height:1.4;padding:10px}
 #daytone-player-dock.video .music-playback-candidate small{display:block;font-weight:400}
+
+/* Explicit media choices: scoped functional repair, not a new art direction. */
+.song-connection-sleeve{width:72px;position:relative;align-self:start}
+.song-connection-item{grid-template-columns:72px minmax(0,1fr)}
+.song-connection-sleeve .song-connection-art{width:72px;height:72px}
+.song-connection-preview{display:block;position:relative;width:72px;min-height:44px;padding:5px;font:600 12px/1.2 system-ui;background:var(--dt-raised,#222);color:var(--dt-text,#eee);border:1px solid var(--dt-rule,#777);cursor:pointer}
+.song-connection-sleeve:focus-within .song-connection-preview{outline:2px solid var(--dt-accent,#efaa81);outline-offset:2px}
+.music-playback .music-playback-tracks,.music-playback .music-playback-more>ol{list-style:none;padding:0;margin:12px 0}
+.music-playback .music-playback-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:8px;border-bottom:1px solid var(--dt-rule,#777);padding:2px 0}
+.music-playback .music-playback-number{font:12px/1.4 system-ui;opacity:.75}
+.music-playback .music-playback-row button{width:auto;margin:0;min-height:44px;border:0;border-radius:0;background:transparent;color:inherit;box-shadow:none}
+.music-playback .music-playback-track{text-align:left;padding:6px 0;font:inherit;overflow-wrap:anywhere}
+.music-playback .music-playback-track[aria-current=true]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.music-playback .music-playback-row .music-playback-video{font:600 12px/1.2 system-ui;padding:6px;white-space:nowrap}
+.music-playback .music-playback-row button:hover,.music-playback .music-playback-row button:focus-visible{background:var(--dt-raised,#303030);outline:2px solid currentColor;outline-offset:-2px}
+@media(hover:hover) and (pointer:fine){.song-connection-preview{visibility:hidden}.song-connection-sleeve:hover .song-connection-preview,.song-connection-sleeve:focus-within .song-connection-preview{visibility:visible}}
+@media(prefers-reduced-motion:reduce){.song-connection-preview{transition:none}}
+
+@media(max-width:600px){.song-connection-preview{visibility:visible}}

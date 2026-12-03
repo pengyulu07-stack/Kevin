@@ -75,10 +75,11 @@
       source.href = 'https://www.youtube.com/watch?v=' + video.id;
       [...choices.children].forEach((button,index) => button.setAttribute('aria-pressed',String(valid[index] === video)));
       message(''); stage.replaceChildren();
-      if(play) { void start(); return; }
+      const requestPlay=()=>{if(options.onRequestPlay)options.onRequestPlay(video);else void start();};
+      if(play) { requestPlay(); return; }
       const poster = document.createElement('button'); poster.type = 'button'; poster.className = 'music-video-poster'; poster.setAttribute('aria-label',tr('播放完整视频：','Play full video: ') + heading.textContent);
       const image = document.createElement('img'); image.src = 'https://i.ytimg.com/vi/'+video.id+'/hqdefault.jpg'; image.alt = ''; image.loading = 'lazy';
-      const icon = document.createElement('span'); icon.textContent = '▶'; poster.append(image,icon); poster.addEventListener('click',() => void start()); stage.append(poster);
+      const icon = document.createElement('span'); icon.textContent = '▶'; poster.append(image,icon); poster.addEventListener('click',requestPlay); stage.append(poster);
     }
     for(const video of valid) {
       const button = document.createElement('button');button.type = 'button';
@@ -95,7 +96,7 @@
     const resume=()=>{if(state.player){claim(host);try{state.player.playVideo();}catch{void start();}}else void start();};
     state.pause=pause;
     choices.hidden = valid.length < 2; retry.addEventListener('click',() => void start());
-    state.observer = new MutationObserver(() => { if(!host.isConnected || host.closest('dialog:not([open])'))destroy(host); });
+    state.observer = new MutationObserver(() => { if(!host.isConnected || (!host.closest('#daytone-player-dock') && host.closest('dialog:not([open])')))destroy(host); });
     state.observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
     choose(selected,Boolean(options.autoplay));
     return {play:start,pause,resume,destroy:() => destroy(host)};

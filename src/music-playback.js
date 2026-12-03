@@ -41,7 +41,7 @@
   }
   async function resolve(track,{refresh=false}={}){
     const saved=videoId(track.video_url)||videoId(track.source_url);
-    if(saved)return {available:true,origin:'saved',request_id:'',items:[{id:saved,title:track.title,artist:track.artist,kind:tr('分享者选择的视频','Shared video'),url:'https://www.youtube.com/watch?v='+saved}]};
+    if(saved&&!refresh)return {available:true,origin:'saved',request_id:'',items:[{id:saved,title:track.title,artist:track.artist,kind:tr('分享者选择的视频','Shared video'),url:'https://www.youtube.com/watch?v='+saved}]};
     if(!window.AilleursVideoSearch?.search)return {available:false,reason:'provider_unavailable',items:[]};
     try{
       const result=await window.AilleursVideoSearch.search(track.title,track.artist,'song',refresh);
@@ -69,9 +69,15 @@
     function stopPlayback(){if(previewAudio){previewAudio.pause();previewAudio.remove();previewAudio=null;}++generation;controller?.destroy();controller=null;window.AilleursVideoPlayer?.destroy(stage);stage.replaceChildren();currentVideo='';played=false;ended=false;showState('stopped');}
     async function play(at=index,refresh=false){
       if(disposed||!Number.isInteger(at)||at<0||at>=tracks.length)return false;
-      stopPlayback();index=at;const own=++generation;update();retry.hidden=true;candidates.replaceChildren();showState('searching');status.textContent=tr('正在查找 '+tracks[index].title+' 的视频版本…','Finding video versions of '+tracks[index].title+'…');
-      const track=tracks[index];if(!videoId(track.video_url)&&!videoId(track.source_url))searchRequests++;const result=await resolve(track,{refresh});
+      if(!options.inDock&&window.DaytoneListen?.fullVideo){
+        stopPlayback();index=at;update();showState('in_global_player');
+        return window.DaytoneListen.fullVideo({...work,tracks},{startIndex:at,continuous:continuous.checked});
+      }
+      const failedVideo=refresh&&state==='error'?currentVideo:'';
+      stopPlayback();delete host.dataset.videoError;index=at;const own=++generation;update();retry.hidden=true;candidates.replaceChildren();showState('searching');status.textContent=tr('正在查找 '+tracks[index].title+' 的视频版本…','Finding video versions of '+tracks[index].title+'…');
+      const track=tracks[index];if(refresh||(!videoId(track.video_url)&&!videoId(track.source_url)))searchRequests++;const result=await resolve(track,{refresh});
       if(disposed||own!==generation||!host.isConnected)return false;
+      if(failedVideo)result.items=(result.items||[]).filter(video=>video.id!==failedVideo);
       host.dataset.searchRequest=result.request_id||'';host.dataset.searchOrigin=result.origin||'';
       if(!result.available||!result.items?.length){showState('unavailable');host.dataset.searchReason=result.reason||'no_matching_videos';status.textContent=errorMessage(result.reason||'no_matching_videos');retry.hidden=false;return false;}
       delete host.dataset.searchReason;
@@ -92,17 +98,29 @@
     function change(step){const at=index+step;if(at>=0&&at<tracks.length)return play(at);return Promise.resolve(false);}
     function pause(){if(disposed)return;previewAudio?.pause();++generation;controller?.pause?.();played=false;ended=false;showState('paused');}
     const onState=event=>{if(disposed||event.detail?.id!==currentVideo)return;const code=event.detail.state;if(code===1){played=true;ended=false;showState('playing');}else if(code===2)showState('paused');else if(code===3)showState('buffering');else if(code===0&&played&&!ended){ended=true;showState('ended');if(continuous.checked&&index<tracks.length-1)void change(1);else{status.textContent=tr('播放结束。','Playback finished.');options.onEnded?.({track:tracks[index],video_id:currentVideo});}}};
-    const onError=event=>{if(event.detail?.id!==currentVideo)return;showState('error');status.textContent=window.AilleursVideoPlayer?.errorText(event.detail.code)||tr('视频暂时无法播放，请选择其他版本。','The video cannot play. Choose another version.');};
+    const onError=event=>{if(event.detail?.id!==currentVideo)return;showState('error');host.dataset.videoError=String(event.detail.code);status.textContent=window.AilleursVideoPlayer?.errorText(event.detail.code)||tr('视频暂时无法播放，请选择其他版本。','The video cannot play. Choose another version.');retry.hidden=false;retry.textContent=tr('查找其他视频版本','Find other video versions');};
     const onBlocked=event=>{if(event.detail?.id!==currentVideo)return;showState('blocked');status.textContent=tr('浏览器需要你点击播放器中的播放按钮。','Press play inside the player to continue.');};
     stage.addEventListener('ailleurs:video-state',onState);stage.addEventListener('ailleurs:video-error',onError);stage.addEventListener('ailleurs:video-autoplay-blocked',onBlocked);
-    tracks.forEach((track,i)=>{const row=el('li'),button=el('button','music-playback-track',track.title);button.type='button';button.setAttribute('aria-label',tr('YouTube 曲目：','YouTube track: ')+track.title);button.addEventListener('click',()=>void play(i));row.append(button);
-      if(track.previewUrl){const preview=el('button','music-playback-preview',tr('试听 30 秒','30-second preview'));preview.type='button';preview.addEventListener('click',()=>{stopPlayback();if(window.DaytoneListen?.open){window.DaytoneListen.open({...track,playback_mode:'preview'});return;}index=i;update();window.AilleursVideoPlayer?.claim?.(host);previewAudio=el('audio','music-playback-native-preview');previewAudio.controls=true;previewAudio.preload='none';previewAudio.src=track.previewUrl;previewAudio.setAttribute('aria-label',tr('Apple Music 试听：','Apple Music preview: ')+track.title);stage.append(previewAudio);status.textContent=tr('Apple Music / iTunes 试听片段，非完整 YouTube 视频。','Apple Music / iTunes preview, separate from full YouTube video.');showState('preview');previewAudio.addEventListener('error',()=>{status.textContent=tr('试听片段不可用；没有自动切换 YouTube。','Preview unavailable; YouTube was not started automatically.');showState('error');});void previewAudio.play().catch(()=>{status.textContent=tr('请点击音频控件播放试听。','Press play in the audio control.');});});row.append(preview);}
-      rows.push(button);(i<3?list:extra).append(row);
+    function previewTrack(track,i){
+      stopPlayback();index=i;update();
+      if(window.DaytoneListen?.open){window.DaytoneListen.open({...track,playback_mode:'preview'});return;}
+      if(!track.previewUrl){status.textContent=tr('此曲目暂无试听；请主动选择 YouTube。','No preview is available; choose YouTube explicitly for a full video.');showState('unavailable');return;}
+      window.AilleursVideoPlayer?.claim?.(host);previewAudio=el('audio','music-playback-native-preview');previewAudio.controls=true;previewAudio.preload='none';previewAudio.src=track.previewUrl;previewAudio.setAttribute('aria-label','Apple Music preview: '+track.title);stage.append(previewAudio);showState('preview');
+      status.textContent=tr('30 秒试听由 iTunes 提供。','30-second preview provided courtesy of iTunes.');
+      previewAudio.addEventListener('timeupdate',()=>{if(previewAudio&&previewAudio.currentTime>=30)previewAudio.pause();});
+      previewAudio.addEventListener('error',()=>{status.textContent=tr('试听不可用；没有自动切换 YouTube。','Preview unavailable; YouTube was not started.');showState('error');});
+      void previewAudio.play().catch(()=>{status.textContent=tr('请点击音频控件试听。','Press play in the audio control.');});
+    }
+    tracks.forEach((track,i)=>{
+      const row=el('li','music-playback-row'),number=el('span','music-playback-number',String(track.trackNumber).padStart(2,'0'));
+      const button=el('button','music-playback-track',track.title);button.type='button';button.setAttribute('aria-label','Apple Music 30-second preview: '+track.title);button.title=tr('试听 30 秒','Preview · 30s');button.addEventListener('click',()=>previewTrack(track,i));
+      const video=el('button','music-playback-video','YouTube');video.type='button';video.setAttribute('aria-label','YouTube track: '+track.title);video.addEventListener('click',()=>void play(i));
+      row.append(number,button,video);rows.push(button);(i<3?list:extra).append(row);
     });
     start.addEventListener('click',()=>{if(state==='paused'&&controller?.resume){controller.resume();return;}if(tracks.length>1)continuous.checked=true;void play(index);});previous.addEventListener('click',()=>void change(-1));next.addEventListener('click',()=>void change(1));stop.addEventListener('click',stopPlayback);retry.addEventListener('click',()=>void play(index,true));
     controls.append(start,previous,next,stop);if(tracks.length>1)controls.append(label);else{previous.hidden=true;next.hidden=true;}
     host.append(title,controls,now,status,stage,candidates,retry,list,listMore);status.textContent='';update();showState('idle');
-    const observer=new MutationObserver(()=>{if(!host.isConnected||host.closest('dialog:not([open])'))api.destroy();});observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
+    const observer=new MutationObserver(()=>{if(!host.isConnected||(!options.inDock&&host.closest('dialog:not([open])')))api.destroy();});observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
     const api={play,pause,next:()=>change(1),previous:()=>change(-1),stop:stopPlayback,getState:()=>({index,state,track:tracks[index],videoId:currentVideo,continuous:continuous.checked,searchRequests}),destroy(){if(disposed)return;stopPlayback();disposed=true;observer.disconnect();stage.removeEventListener('ailleurs:video-state',onState);stage.removeEventListener('ailleurs:video-error',onError);stage.removeEventListener('ailleurs:video-autoplay-blocked',onBlocked);mounted.delete(host);activeControllers.delete(api);}};
     mounted.set(host,api);activeControllers.add(api);if(options.autoplay)void play(index);return api;
   }

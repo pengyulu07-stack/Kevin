@@ -453,13 +453,11 @@ function createCard(song, rank, discussion = false) {
     catch { toast("Could not copy automatically. Select the title to copy it."); }
   });
   meta.append(copyName);
-  const listen = el('button', 'listen-action', window.DaytoneListen?.canPlayHere(song) ? '▷ Play here' : '↗ Find song');
+  const listen = el('button', 'listen-action', song.audio_path ? '▷ Uploaded audio' : '▷ Preview · 30s');
   listen.type = 'button';
   listen.setAttribute('aria-label', window.DaytoneListen?.actionLabel(song) || 'Find ' + song.title);
   listen.addEventListener('click', () => {
-    const frame=discussion?document.querySelector('#music-discussion-body .song-inline-video iframe'):null;
-    if(frame){const url=new URL(frame.src);url.searchParams.set('autoplay','1');frame.src=url.href;frame.scrollIntoView({behavior:'smooth',block:'center'});}
-    else window.DaytoneListen?.open(song);
+    window.DaytoneListen?.open(song);
   });
   meta.append(listen);
   if(song.artist){const artistMore=el('button','artist-more','More by '+song.artist+' ↓');artistMore.type='button';artistMore.addEventListener('click',()=>{if(!discussion){window.DaytoneCommunity?.openMusicDiscussion(song);return;}document.querySelector('#music-discussion-body .song-connections')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});});meta.append(artistMore);}

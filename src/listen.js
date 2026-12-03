@@ -146,7 +146,7 @@
   }
   function playerFor(url){const player=typeof musicEmbed==='function'?musicEmbed(url):null;if(player){player.classList.add('listen-player');if(player.tagName==='IFRAME')player.loading='eager';}return player;}
   function canPlayHere(song){return Boolean(song?.previewUrl || song?.audio_path || (song?.source_url && playerFor(song.source_url)) || (song?.video_url && playerFor(song.video_url)) || (window.AilleursMusicPlayback&&song?.title&&song?.artist));}
-  function actionLabel(song){return (canPlayHere(song)?'Play ':'Find ') + String(song?.title||'song');}
+  function actionLabel(song){return (song?.audio_path?'Play uploaded audio: ':'Apple Music 30-second preview: ') + String(song?.title||'song');}
   function updateQueueControls(){
     const active=Boolean(queue),position=dock.querySelector('#player-dock-position');
     position.hidden=!active;position.textContent=active?(queue.index+1)+' / '+queue.items.length:'';
@@ -185,7 +185,7 @@
       const status=node('p','player-dock-status','Opening '+platform(song.source_url)+'…');dockContent.append(status,player);
       const timer=setTimeout(()=>{if(status.isConnected)status.textContent='Still loading? Use the original link above.';},6000);
       player.addEventListener('load',()=>{clearTimeout(timer);status.remove();onSoundCloudFinish(player,song);},{once:true});
-    }else{dockContent.append(player);if(player.tagName==='AUDIO'){player.addEventListener('ended',()=>{if(queue)advance(1);},{once:true});void player.play().catch(()=>{});}}
+    }else{dockContent.append(player);if(player.tagName==='AUDIO'){player.addEventListener('error',()=>{if(!player.isConnected)return;const note=node('p','listen-note',tr('试听无法载入；没有自动切换 YouTube。','Preview could not load; YouTube was not started.'));note.setAttribute('role','status');dockContent.append(note);},{once:true});player.addEventListener('ended',()=>{if(queue)advance(1);},{once:true});void player.play().catch(()=>{});}}
     dock.hidden=false;document.body.classList.add('player-dock-open');if(dialog.open)dialog.close();
   }
   function attachPlayer(player,label,sourceUrl){
@@ -204,17 +204,16 @@
     if(player){attachPlayer(player,label,source);return true;}
     body.append(directLink(source,tr('在 '+label+' 打开分享版本','Open shared version in '+label)));return true;
   }
-  async function open(song,fromQueue=false){
+  async function open(song,fromQueue=false,options={}){
     const playbackRequest=++playbackGeneration;
     const title=String(song?.title||'').trim(),artist=String(song?.artist||'').trim();if(!title)return;
     if(!fromQueue)queue=null;
-    // A normal Play action resolves the recording's full video. Preview controls
-    // opt in explicitly; an attached member video is retained by resolve().
-    if(window.AilleursMusicPlayback && song.playback_mode!=='preview' && !song.audio_path){
+    // Ordinary listening is an Apple preview. A full video always needs an
+    // explicit YouTube action, even when the post already has a saved video.
+    if(window.AilleursMusicPlayback && song.playback_mode==='video'){
       const area=node('div','music-auto-listen');
       openDock({...song,previewUrl:''},area);dock.classList.add('video');
-      const work=song.video_url?{id:song.id,title:song.title,artist:song.artist,video_url:song.video_url,source_url:song.source_url}:song;
-      dockPlayback=window.AilleursMusicPlayback.mount(area,work,{autoplay:true,continuous:Boolean(fromQueue),onEnded(){if(playbackRequest===playbackGeneration&&queue)advance(1);}});
+      dockPlayback=window.AilleursMusicPlayback.mount(area,song,{autoplay:true,inDock:true,startIndex:options.startIndex,continuous:Boolean(options.continuous||fromQueue),onEnded(){if(playbackRequest===playbackGeneration&&queue)advance(1);}});
       return;
     }
     if(song.previewUrl){
@@ -225,27 +224,35 @@
       }catch{/* Only catalog preview hosts are accepted. */}
     }
     if(song.audio_path){const audio=node('audio','listen-player');audio.controls=true;audio.preload='metadata';audio.src=publicFile('tracks',song.audio_path);openDock(song,audio);return;}
-    if(!song.video_url&&platform(song.source_url)==='Apple Music'){
+    // Stop the preceding media before waiting for a catalog response. Closing
+    // or choosing a newer work invalidates this request through the generation.
+    window.AilleursMusicPlayback?.pauseAll?.();
+    const checking=node('p','listen-note',tr('正在寻找相符的 Apple Music 试听…','Finding a matching Apple Music preview…'));
+    openDock(song,checking);
+    {
       const candidates=await previewCandidates(song);if(playbackRequest!==playbackGeneration)return;
       const match=candidates.find(row=>normalize(row.trackName)===normalize(title)&&artist&&normalize(row.artistName)===normalize(artist));
       if(match){const audio=node('audio','listen-player');audio.controls=true;audio.preload='none';audio.src=match.previewUrl;audio.addEventListener('timeupdate',()=>{if(audio.currentTime>=30&&audio.duration>30.25){audio.pause();audio.currentTime=0;if(queue)advance(1);}});openDock({...song,previewUrl:match.previewUrl},audio);return;}
     }
-    for(const source of [song.video_url,song.source_url]){if(source){const player=playerFor(source);if(player){openDock({...song,source_url:source},player);return;}}}
-    body.replaceChildren();body.append(node('h3','',title));if(artist)body.append(node('p','listen-artist',artist));
-    dialog.querySelector('h2').textContent='Where to listen';
-    openDock(song,body);
-    const hasSource=sourceSection(song);
-    if(!hasSource)body.append(node('p','listen-note',tr('这条分享没有附上可在本站播放的音源。正在查找目录试听。','No playable recording was attached to this post. Checking for a catalog preview.')));
-    addPreviewChoices(song);
-    body.append(searchLinks(title,artist));
+    if(playbackRequest!==playbackGeneration)return;
+    const unavailable=node('div','listen-preview-unavailable');
+    unavailable.setAttribute('role','status');unavailable.append(node('p','listen-note',tr('未找到歌名与歌手相符的试听。没有自动切换 YouTube。','No preview matching this title and artist is available. YouTube was not started.')));
+    const video=node('button','',tr('选择 YouTube 完整视频','Choose a full video on YouTube'));video.type='button';video.addEventListener('click',()=>fullVideo(song));unavailable.append(video,searchLinks(title,artist));
+    openDock(song,unavailable);
   }
+  function fullVideo(song,options={}){return open({...song,playback_mode:'video'},false,options);}
+  function openSource(song){const player=playerFor(song?.source_url);if(!player)return false;queue=null;++playbackGeneration;openDock(song,player);return true;}
   function openVideo(song){
     const source=song?.video_url||song?.source_url;
+    if(platform(source)==='YouTube')return fullVideo(song);
     if(!['YouTube','Bilibili'].includes(platform(source)))return;
     const player=playerFor(source);if(player){queue=null;++playbackGeneration;openDock({...song,source_url:source},player);}
   }
   dialog.addEventListener('close',()=>{body.querySelectorAll('audio').forEach(audio=>audio.pause());body.replaceChildren();});
   const attachTo=host=>{host.append(dock);};
+  // Native modal dialogs require the dock inside their top layer. Its owner is
+  // still this global controller; return it to the body when that modal closes.
+  document.addEventListener('close',event=>{if(event.target!==dialog&&event.target.contains?.(dock))document.body.append(dock);},true);
   new ResizeObserver(()=>document.documentElement.style.setProperty('--music-dock-height',dock.hidden?'0px':dock.getBoundingClientRect().height+'px')).observe(dock);
-  window.DaytoneListen={attachTo,open,openVideo,playQueue,videoSearchUrl,videoSearchLink,preferredPlatform,setPreferredPlatform,preferredSearchLink,musicServiceLinks,canPlayHere,actionLabel};
+  window.DaytoneListen={attachTo,open,fullVideo,openVideo,openSource,playQueue,videoSearchUrl,videoSearchLink,preferredPlatform,setPreferredPlatform,preferredSearchLink,musicServiceLinks,canPlayHere,actionLabel};
 })();

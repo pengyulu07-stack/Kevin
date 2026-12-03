@@ -28,8 +28,9 @@ for row in content:
     assert all(row.get(key) for key in ['id','name','domain','type','official_url','content_url','access_mode','language','fields','rights','update_method','status','last_checked','reliability','display'])
 for name in ['RESEARCH_PROTOCOL.md','INFORMATION_ARCHITECTURE.md','DESIGN_DECISIONS.md','FEATURE_ACCEPTANCE.md','TEST_RESULTS.md','BLOCKERS.md','CHANGELOG.md']:
     assert (ROOT/name).is_file()
-counts=collections.Counter(row['object_id'] for row in evidence)
-progress={'design_objects':len(design),'design_objects_with_ten_records':sum(counts[row['id']]>=10 for row in design),'evidence_records':len(evidence),
+eligible=[row for row in evidence if row.get('counts_as_product_design_evidence',True)]
+counts=collections.Counter(row['object_id'] for row in eligible)
+progress={'design_objects':len(design),'design_objects_with_ten_records':sum(counts[row['id']]>=10 for row in design),'evidence_records':len(eligible),'traceable_records_including_specialist':len(evidence),
           'design_by_domain':dict(collections.Counter(row['domain'] for row in design)),
           'content_by_domain':dict(collections.Counter(row['domain'] for row in content if row['status']=='reviewed')),
           'targets':{'design_per_domain':30,'evidence_total':1200,'evidence_per_object':10,'content_per_domain':30},
@@ -40,5 +41,5 @@ if args.acceptance:
     for domain in ['film','music','books','art']:
         assert progress['design_by_domain'].get(domain,0)>=30,f'{domain}: fewer than 30 design objects'
         assert progress['content_by_domain'].get(domain,0)>=30,f'{domain}: fewer than 30 reviewed content sources'
-    assert len(evidence)>=1200 and all(counts[row['id']]>=10 for row in design),'evidence target incomplete'
+    assert len(eligible)>=1200 and all(counts[row['id']]>=10 for row in design),'evidence target incomplete'
 print('PASS: current dataset schema and evidence links' if not args.acceptance else 'PASS: final quantity gates; human quality review still required')

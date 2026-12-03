@@ -97,7 +97,7 @@
     const cover=node('button','collection-cover');cover.type='button';cover.title='Open '+item.title;
     cover.setAttribute('aria-label',cover.title);const imageUrl=item.cover;
     if(imageUrl){const image=node('img');image.src=imageUrl;image.alt='';image.loading='lazy';cover.append(image);}else cover.textContent=item.kind==='MUSIC'?'♫':'↗';
-    const listen=()=>window.DaytoneListen?.open(item.raw);
+    const listen=()=>window.DaytoneListen?.fullVideo(item.raw);
     const discuss=()=>item.kind==='MUSIC'?discussSong(item.raw,item.raw.day):void app.openHomePostDiscussion(item.raw.id);
     cover.addEventListener('click',discuss);
     const copy=node('div','collection-item-copy');copy.append(kind,title,details);if(item.reason)copy.append(node('em','collection-item-reason',item.reason));copy.append(node('small','collection-item-action',item.kind==='MUSIC'?'Read & discuss ↗':'Open discussion ↗'));copy.addEventListener('click',discuss);copy.tabIndex=0;copy.setAttribute('role','button');copy.setAttribute('aria-label',(item.kind==='MUSIC'?'Discuss ':'Open ')+item.title);copy.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();discuss();}});
@@ -201,7 +201,7 @@
       const latest=node('div','collection-section');
       const title=node('h2','',libraryView==='likes'?'Music you like':libraryView==='mine'?'Your shares':'All public shares');latest.append(title);
       const controls=node('div','collection-library-controls'),filters=node('div','collection-categories'),search=node('input','collection-search');
-      const playAll=collectionButton('▶ Play available',()=>{
+      const playAll=collectionButton('▷ Preview available · 30s',()=>{
         const visible=items.filter(item=>item.kind==='MUSIC'&&(libraryView==='all'||libraryView==='mine'&&user&&item.raw.owner_id===user.id||libraryView==='likes'&&likedIds.has(item.raw.id))&&matchesKind(item)&&(!search.value.trim()||[item.title,item.details].join(' ').toLocaleLowerCase().includes(search.value.trim().toLocaleLowerCase()))).map(item=>item.raw);
         if(!window.DaytoneListen?.playQueue(visible))toast('No in-site recordings in this list yet.');
       },'play-all');
@@ -249,7 +249,7 @@
     vote.addEventListener('click',()=>void voteForSong(song.id,chosen));
     const discuss=node('button','day-preview-action day-preview-discuss');discuss.type='button';discuss.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H9l-5 3v-14Z"/><path d="M8 10.5h8"/></svg>';discuss.title='Discuss '+song.title;discuss.setAttribute('aria-label','Discuss '+song.title);discuss.addEventListener('click',()=>discussSong(song,day));
     const copy=node('button','paper-copy');copy.type='button';copy.title='Copy song title';copy.setAttribute('aria-label','Copy song title');const icon=node('span','paper-copy-icon');icon.setAttribute('aria-hidden','true');copy.append(icon);copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(song.title);toast('Copied: '+song.title);}catch{toast('Select the title to copy it.');}});
-    if(window.DaytoneListen?.canPlayHere(song)){const play=node('button','day-preview-action shared-song-play','▶ Play');play.type='button';play.setAttribute('aria-label','Play '+song.title);play.addEventListener('click',()=>window.DaytoneListen.open(song));actions.append(play);}
+    if(window.DaytoneListen?.canPlayHere(song)){const play=node('button','day-preview-action shared-song-play','▷ 30s');play.type='button';play.setAttribute('aria-label','Apple Music 30-second preview: '+song.title);play.addEventListener('click',()=>window.DaytoneListen.open(song));actions.append(play);}
     actions.append(vote,discuss);
     const videoLinks=node('span','day-preview-video-links');
     videoLinks.append(window.DaytoneListen.videoSearchLink('youtube',song),window.DaytoneListen.videoSearchLink('bilibili',song),window.DaytoneListen.musicServiceLinks(song));
@@ -406,12 +406,12 @@
       if(!todayRows.length)music.append(node('p','day-preview-empty',day<window.AilleursLaunchDay?'No public songs for this day.':'No songs yet. Share the first one.'));
       else todayRows.forEach((song,i)=>music.append(songRow(song,i+1,counts.get(song.id)||0,day,voteUsers)));
       gallery.hidden=true;
-      if(todayRows.filter(song=>window.DaytoneListen?.canPlayHere(song)).length>1){const musicActions=node('div','day-preview-actions'),playToday=node('button','play-available','▶ Play shared songs');playToday.type='button';playToday.addEventListener('click',()=>window.DaytoneListen?.playQueue(todayRows));musicActions.append(playToday);music.append(musicActions);}
+      if(todayRows.filter(song=>window.DaytoneListen?.canPlayHere(song)).length>1){const musicActions=node('div','day-preview-actions'),playToday=node('button','play-available','▷ Preview shared songs · 30s');playToday.type='button';playToday.addEventListener('click',()=>window.DaytoneListen?.playQueue(todayRows));musicActions.append(playToday);music.append(musicActions);}
       const {weekStart,weekEnd}=boundaries(day),periodRows=songs.filter(song=>period==='month'||song.day>=weekStart&&song.day<weekEnd),leaders=periodRank(periodRows,counts,voteUsers).slice(0,5);
       periodic.append(node('p','period-caption',period==='month'?'Most supported songs shared this month.':'Most supported songs shared this week.'));
       if(!leaders.length)periodic.append(node('p','day-preview-empty','The chart is waiting for its first song.'));
       else leaders.forEach((item,i)=>periodic.append(songRow(item.song,i+1,counts.get(item.song.id)||0,item.song.day,voteUsers)));
-      if(leaders.filter(item=>window.DaytoneListen?.canPlayHere(item.song)).length>1){const playChart=node('button','play-available','▶ Play available');playChart.type='button';playChart.addEventListener('click',()=>window.DaytoneListen?.playQueue(leaders.map(item=>item.song)));periodic.append(playChart);}
+      if(leaders.filter(item=>window.DaytoneListen?.canPlayHere(item.song)).length>1){const playChart=node('button','play-available','▷ Preview available · 30s');playChart.type='button';playChart.addEventListener('click',()=>window.DaytoneListen?.playQueue(leaders.map(item=>item.song)));periodic.append(playChart);}
       renderArchive(archive,songs,counts,voteUsers,day);
       for(const summary of archive.querySelectorAll('.month-day summary'))if(openArchiveDates.has(summary.querySelector('span')?.textContent))summary.parentElement.open=true;
       setTimeout(()=>{if(client)void getRoomPosts('film',day).catch(()=>{});},300);

@@ -2,6 +2,7 @@
   "design_objects": 4,
   "design_objects_with_ten_records": 0,
   "evidence_records": 10,
+  "traceable_records_including_specialist": 13,
   "design_by_domain": {
     "film": 1,
     "music": 1,
@@ -10,7 +11,7 @@
   },
   "content_by_domain": {
     "film": 2,
-    "music": 4,
+    "music": 5,
     "books": 4,
     "art": 2
   },

@@ -75,3 +75,6 @@ The reading ledger records substantial selected primary material, explicit acces
 
 ## 3 December — situated record design and editorial sequences
 Actual new evidence is in research/product/20261203/research-application.md and the corrected EDITORIAL_EVIDENCE.jsonl. Eleven Emigre editorial spreads plus one excluded advertisement and ten unique Citizen interiors were visually reviewed; covered or misidentified old evidence replaced, no protected scans published. Blue Note paper DOI10.14201/pmrt.32249: selected methods/history/design/conclusion pages read and figures11/12/17 inspected; not full-text reading or completed genre review. Type-only, segmented photo and punctuation-dominant covers coexist within one label, a direct counterexample to assigning one palette per genre. Album images remain rights-restricted. None of these observations constitutes a qualified new visual family or increments the1000 count.
+
+## 3 December targeted correction
+Ten actual reference images across five original designer/institution cases reviewed; region-specific alternatives, evidence/rights limits and unresolved button/player research are in [the current investigation](research/visual/20261203/reading.md). These supplement, and do not qualify, the five provisional families. No new qualified visual plan. See exact image evidence in research/visual/20261203/evidence.jsonl.

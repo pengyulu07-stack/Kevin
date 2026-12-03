@@ -78,9 +78,9 @@
     for (const chapter of story.chapters)
       addChapter(root, t(...chapter.title), t(...chapter.body), chapter.source, chapter.url);
   }
-  function videoChoices(root, videos, artist) {
+  function videoChoices(root, videos, artist, print) {
     const host = make('div', 'editorial-video-player');root.append(host);
-    window.AilleursVideoPlayer.mount(host,videos,{title:artist});
+    window.AilleursVideoPlayer.mount(host,videos,{title:artist,onRequestPlay:video=>window.DaytoneListen?.fullVideo({title:video.name||video.title,artist,print,video_url:'https://www.youtube.com/watch?v='+video.id})});
   }
   const doomVideos = [
     { name: 'Beef Rapp', id: 'XvKDFX00tsU' },
@@ -211,7 +211,7 @@
       chapter(t('谁制作了这些声音', 'Who made the music'), t('DOOM 制作了唱片的大部分音乐，但并非全部。《Potholderz》由 Count Bass D 制作；《One Beer》来自 Madlib，原本与《Madvillainy》的创作有关；《Kon Queso》由 PNS 制作，早先以《Yee Haw》之名出现。中间几段连续的声音拼贴，也让这张唱片听起来像在切换广播频道。', 'DOOM produced most, but not all, of the record. Count Bass D made Potholderz; Madlib’s One Beer came from the Madvillainy period; PNS produced Kon Queso, previously heard as Yee Haw. A run of sound collages in the middle makes the sequence feel like changing radio stations.'), 'https://pitchfork.com/reviews/albums/5255-mmfood/', 'Pitchfork · credits and review ↗');
       chapter(t('封面的创作经过', 'How the sleeve was made'), t('美术指导 Jeff Jank 把试播 CD 交给 Jason Jägel。画家回忆自己反复听它，先画铅笔草图，再完成绘画。DOOM 与 Jasmine 喜欢结果，因此又请他继续做封底和《Hoe Cakes》的单曲画面。这里谈的是 2004 年原版封面；页面显示的 Deluxe Edition 是后来的发行版本。', 'Art director Jeff Jank gave Jason Jägel a demo CD. Jägel recalled playing it repeatedly, drawing a pencil sketch and then making the painting. DOOM and Jasmine liked the result and asked him to work on the back sleeve and Hoe Cakes single art. This account concerns the original 2004 sleeve; the Deluxe Edition shown here is a later release.'), 'https://news.artnet.com/art-world/mf-doom-mm-food-20th-anniversary-2570659', 'Artnet · interview with Jägel ↗');
       chapter(t('后来出现了哪些版本', 'How later editions changed the record'), t('Rhymesayers 在二十周年再版中收录了《Kookies》的原始版本，并为数字版加进混音、替代编辑以及 Kevin Beacham 在 2004 年录下的 DOOM 访谈片段。不同发行版本的曲目数因此不一定相同；下方的曲目表只对应此处显示的 Deluxe Edition。', 'Rhymesayers’ twentieth-anniversary reissue brought back the original Kookies version. Its digital edition also added remixes, an alternate edit and excerpts from Kevin Beacham’s 2004 interviews with DOOM. Track counts therefore differ between releases; the list below belongs specifically to the Deluxe Edition displayed here.'), 'https://rhymesayers.com/blogs/news/celebrating-20-years-of-mf-dooms-mm-food', 'Rhymesayers · anniversary edition ↗');
-      videoChoices(watch, window.AilleursMusicVideos?.forAlbum(albumId) || doomVideos, print.artist);
+      videoChoices(watch, window.AilleursMusicVideos?.forAlbum(albumId) || doomVideos, print.artist, print);
       const images = make('div', 'editorial-photo-grid');
       photo(images, 'https://commons.wikimedia.org/wiki/Special:FilePath/MF_Doom_The_Loft_2005_DSC00808_(35953302).jpg?width=900', t('2005 年亚特兰大的演出', 'Performing in Atlanta, 2005'), 'shrtstck | CC BY 2.0', 'https://commons.wikimedia.org/wiki/File:MF_Doom_The_Loft_2005_DSC00808_(35953302).jpg');
       photo(images, 'https://commons.wikimedia.org/wiki/Special:FilePath/MF_Doom_-_23_July_2011_01.jpg?width=900', t('2011 年的演出', 'Performing in 2011'), 'possan | CC BY 2.0', 'https://commons.wikimedia.org/wiki/File:MF_Doom_-_23_July_2011_01.jpg');
@@ -228,7 +228,7 @@
         void window.AilleursWorkResearch?.mount(context,titleOnly(print),print.artist,'music');
       }
       const videos = window.AilleursMusicVideos?.forAlbum(albumId) || [];
-      if (videos.length) videoChoices(watch, videos, print.artist);
+      if (videos.length) videoChoices(watch, videos, print.artist, print);
       else watch.hidden = true;
       const images = make('div', 'editorial-photo-grid'); gallery.append(images);
       if (albumId === '1109714933') {
@@ -258,7 +258,7 @@
       const songs = (data.results || []).filter(item => item.wrapperType === 'track' && String(item.collectionId) === albumId).sort((a, b) => (a.discNumber || 0) - (b.discNumber || 0) || (a.trackNumber || 0) - (b.trackNumber || 0));
       if (!songs.length) { paragraph(tracks, t('目录暂未返回曲目。', 'The catalog has no track listing.')); return; }
       if(window.AilleursMusicPlayback){
-        window.AilleursMusicPlayback.mount(tracks,{title:titleOnly(print),artist:print.artist,share_type:'album',release_id:albumId,source_url:print.source,tracks:songs});
+        window.AilleursMusicPlayback.mount(tracks,{title:titleOnly(print),artist:print.artist,print,share_type:'album',release_id:albumId,source_url:print.source,tracks:songs});
         return;
       }
       const list = make('ol', 'editorial-track-list');

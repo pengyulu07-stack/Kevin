@@ -148,7 +148,7 @@
       const area=retainedVideo||make('section','song-inline-video');
       if(!retainedVideo){
         area.append(make('h3','',hasSharedVideo?'Listen here':'Video versions'));
-        if(choices.length){const stage=make('div','');area.append(stage);window.AilleursVideoPlayer.mount(stage,choices);}
+        if(choices.length){const stage=make('div','');area.append(stage);window.AilleursVideoPlayer.mount(stage,choices,{onRequestPlay:video=>window.DaytoneListen?.fullVideo({...song,video_url:'https://www.youtube.com/watch?v='+video.id})});}
         else {player.loading='lazy';area.append(player);}
       }
       const card=host.querySelector('.song-card'),commentSection=card?.querySelector('.comment-section');
@@ -174,6 +174,12 @@
       try{const response=await fetch(url,{signal:controller.signal});if(!response.ok)continue;const body=await response.json();rows=(body.results||[]).filter(row=>row.kind==='song'&&normalize(row.artistName)===normalize(artist)&&/^https:\/\/music\.apple\.com\//.test(row.trackViewUrl||''));if(rows.length)break;}catch{}finally{clearTimeout(timer);}
     }
     externalArtistCache.set(key,{at:Date.now(),rows});return rows;
+  }
+  function connectionArtwork(url,title,previewWork,read){
+    const sleeve=make('div','song-connection-sleeve'),art=make('button','song-connection-art');art.type='button';art.setAttribute('aria-label','Read about '+title);
+    if(url){const image=make('img');image.src=url;image.alt='';image.loading='lazy';art.append(image);}else art.textContent='♫';
+    art.addEventListener('click',read);
+    const preview=make('button','song-connection-preview','▶ 30s');preview.type='button';preview.setAttribute('aria-label','Apple Music 30-second preview: '+title);preview.title='Apple Music · 30-second preview';preview.addEventListener('click',()=>window.DaytoneListen?.open({...previewWork,playback_mode:'preview'}));sleeve.append(art,preview);return sleeve;
   }
   async function renderSongConnections(song){
     if(!client)return;
@@ -214,7 +220,7 @@
       const related=ranked.filter(item=>item.sharedTerms>=2||(item.sharedTerms>=1&&item.overlap>0)||(item.overlap>0&&item.language)).slice(0,6);
       const relatedIds=new Set(related.map(item=>item.row.id));
       const listenerPicks=ranked.filter(item=>item.social&&!relatedIds.has(item.row.id)).slice(0,5).map(item=>({...item,reason:'Liked by listeners of this song'}));
-      const addGroup=(title,items)=>{if(!items.length)return;const group=make('div','song-connection-group');group.append(make('h4','',title));for(const {row,reason} of items){const item=make('article','song-connection-item'),art=make('button','song-connection-art'),cover=songCoverUrl(row);art.type='button';art.title=window.DaytoneListen?.actionLabel(row)||'Play '+row.title;art.setAttribute('aria-label',art.title);if(cover){const image=make('img');image.src=cover;image.alt='';image.loading='lazy';art.append(image);}else art.textContent='♫';art.addEventListener('click',()=>window.DaytoneListen?.open(row));const detail=make('button','song-connection-detail');detail.type='button';detail.append(make('strong','',row.title),make('small','',[row.artist,row.nickname].filter(Boolean).join(' · ')));if(reason)detail.append(make('em','',reason));detail.addEventListener('click',()=>openMusicDiscussion(row));item.append(art,detail);group.append(item);}content.append(group);};
+      const addGroup=(title,items)=>{if(!items.length)return;const group=make('div','song-connection-group');group.append(make('h4','',title));for(const {row,reason} of items){const item=make('article','song-connection-item'),art=connectionArtwork(songCoverUrl(row),row.title,row,()=>openMusicDiscussion(row));const detail=make('button','song-connection-detail');detail.type='button';detail.append(make('strong','',row.title),make('small','',[row.artist,row.nickname].filter(Boolean).join(' · ')));if(reason)detail.append(make('em','',reason));detail.addEventListener('click',()=>openMusicDiscussion(row));item.append(art,detail);group.append(item);}content.append(group);};
       addGroup('More by '+song.artist,sameArtist.map(row=>({row,reason:'Same artist'})));
       addGroup('Related songs',related);
       addGroup('Listeners also supported',listenerPicks);
@@ -226,8 +232,8 @@
         if(!section.isConnected||selectedSongId!==song.id)return;
         const onSite=new Set([song,...distinctRows].map(row=>normalize(row.title)));
         const found=new Set(),tracks=catalog.filter(row=>{const title=normalize(row.trackName);if(!title||onSite.has(title)||found.has(title))return false;found.add(title);return true;}).slice(0,5);
-        if(tracks.length){const zh=document.documentElement.lang.startsWith('zh');const group=make('div','song-connection-group external-catalog');group.append(make('h4','',zh?'站外发现 · 同一位歌手':'Beyond this site · same artist'));group.append(make('p','external-catalog-note',zh?'来自 Apple Music 曲库；点击封面查看对应版本。':'From the Apple Music catalog. Open a track to check the version.'));
-          for(const track of tracks){const item=make('article','song-connection-item'),cover=make('a','song-connection-art'),detail=make('div','song-connection-detail');cover.href=track.trackViewUrl;cover.target='_blank';cover.rel='noopener noreferrer';cover.setAttribute('aria-label',(zh?'在 Apple Music 查看 ':'Open on Apple Music: ')+track.trackName);if(track.artworkUrl100){const image=make('img');image.src=track.artworkUrl100.replace(/100x100bb/,'200x200bb');image.alt='';image.loading='lazy';cover.append(image);}else cover.textContent='♫';detail.append(make('strong','',track.trackName),make('small','',[track.artistName,track.collectionName].filter(Boolean).join(' · ')));const links=make('div','external-catalog-links'),apple=make('a','',zh?'Apple Music ↗':'Apple Music ↗'),soundcloud=make('a','',zh?'在 SoundCloud 搜索 ↗':'Search SoundCloud ↗');apple.href=track.trackViewUrl;apple.target=soundcloud.target='_blank';apple.rel=soundcloud.rel='noopener noreferrer';soundcloud.href='https://soundcloud.com/search?q='+encodeURIComponent(track.trackName+' '+track.artistName);links.append(apple,soundcloud);detail.append(links);item.append(cover,detail);group.append(item);}content.append(group);}
+        if(tracks.length){const zh=document.documentElement.lang.startsWith('zh');const group=make('div','song-connection-group external-catalog');group.append(make('h4','',zh?'站外发现 · 同一位歌手':'Beyond this site · same artist'));group.append(make('p','external-catalog-note',zh?'来自 Apple Music 曲库；点击封面查看对应版本。':'From the Apple Music catalog. Read the album or choose a 30-second preview.'));
+          for(const track of tracks){const item=make('article','song-connection-item'),cover=connectionArtwork(track.artworkUrl100?.replace(/100x100bb/,'200x200bb'),track.trackName,{title:track.trackName,artist:track.artistName,previewUrl:track.previewUrl,source_url:track.trackViewUrl},()=>window.AilleursCatalog?.open(track)),detail=make('div','song-connection-detail');detail.append(make('strong','',track.trackName),make('small','',[track.artistName,track.collectionName].filter(Boolean).join(' · ')));const links=make('div','external-catalog-links'),apple=make('a','',zh?'Apple Music ↗':'Apple Music ↗'),soundcloud=make('a','',zh?'在 SoundCloud 搜索 ↗':'Search SoundCloud ↗');apple.href=track.trackViewUrl;apple.target=soundcloud.target='_blank';apple.rel=soundcloud.rel='noopener noreferrer';soundcloud.href='https://soundcloud.com/search?q='+encodeURIComponent(track.trackName+' '+track.artistName);links.append(apple,soundcloud);detail.append(links);item.append(cover,detail);group.append(item);}content.append(group);}
       }
       if(!content.childElementCount)content.append(make('p','song-connections-empty','No other songs found for this share.'));
     }catch{if(section.isConnected)content.replaceChildren(make('p','song-connections-empty','Other songs are unavailable right now.'));}

@@ -12,7 +12,7 @@
     const rows=manifest.tracks,start=((elapsed*2)%rows.length+rows.length)%rows.length;
     return Array.from({length:Math.min(100,rows.length)},(_,i)=>rows[(start+i)%rows.length]);
   };
-  function open(row){const album=albumFor(row);if(album)window.AilleursEditorial?.open({title:album.title,artist:album.artist,src:album.cover,source:album.source},'music');}
+  function open(row){const album=albumFor(row);if(album)window.AilleursEditorial?.open({title:album.title,artist:album.artist,src:album.cover,source:album.source},'music');else if(row.collectionId&&row.trackViewUrl)window.AilleursEditorial?.open({title:row.collectionName,artist:row.artistName,src:row.artworkUrl100?.replace(/100x100bb/,'600x600bb'),source:row.collectionViewUrl||row.trackViewUrl},'music');}
   async function mount(host,day){
     const data=await ready;if(!data||!host.isConnected)return;
     const zh=window.DaytoneLanguage?.get()==='zh',section=document.createElement('section');section.className='music-recordings';
@@ -34,7 +34,7 @@
         const detail=document.createElement('button');detail.type='button';detail.className='music-recording-info';detail.setAttribute('aria-label',(zh?'查看专辑 ':'Read about ')+song.album+' · '+song.title);detail.append(document.createElement('strong'),document.createElement('small'));detail.firstChild.textContent=song.title;detail.lastChild.textContent=song.artist;detail.addEventListener('click',()=>open(row));
         const store=document.createElement('a');store.href=row.trackViewUrl;store.target='_blank';store.rel='noopener noreferrer';store.className='recording-store';store.textContent='iTunes';store.setAttribute('aria-label','View '+row.trackName+' on iTunes');
         const read=document.createElement('button');read.type='button';read.className='recording-details';read.textContent=song.album;read.setAttribute('aria-label',(zh?'专辑详情：':'Album details: ')+song.album);read.addEventListener('click',()=>open(row));
-        const video=document.createElement('button');video.type='button';video.className='recording-youtube';video.textContent='YouTube';video.setAttribute('aria-label','YouTube: '+song.title);video.addEventListener('click',()=>window.DaytoneListen?.open(song));
+        const video=document.createElement('button');video.type='button';video.className='recording-youtube';video.textContent='YouTube';video.setAttribute('aria-label','YouTube: '+song.title);video.addEventListener('click',()=>window.DaytoneListen?.fullVideo(song));
         const actions=document.createElement('div');actions.className='recording-actions';actions.append(video,store);card.append(sleeve,detail,read,actions);grid.append(card);
       }
       more.hidden=rows.length<=limit;
