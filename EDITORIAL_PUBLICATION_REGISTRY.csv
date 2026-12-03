@@ -1,6 +1,6 @@
 id,publication,discovery_source,status,interiors_reviewed,ten_case_gate,selection_reason
-EMIGRE11,Emigre,https://www.emigre.com/Magazine/11,interiors_partial,3,not_passed,专业评论旁的来源与异议；作品研究笔记。
-CITIZEN,Citizen,https://www.pentagram.com/work/citizen,interiors_partial,3,not_passed,专题开篇、图像与短文交替、长内容中的章节节奏。
+EMIGRE11,Emigre,https://www.emigre.com/Magazine/11,ten_cases_reviewed_transfer_pending,11,passed_material_count_not_full_acceptance,专业评论旁的来源与异议；作品研究笔记。
+CITIZEN,Citizen,https://www.pentagram.com/work/citizen,ten_cases_reviewed_transfer_pending,10,passed_material_count_not_full_acceptance,专题开篇、图像与短文交替、长内容中的章节节奏。
 CIRCULAR22,Circular,https://www.pentagram.com/work/circular-22,interiors_partial,2,not_passed,作品相关资料的局部拼贴；短专题的标题与图像关系。
 WEPRESENT5,WePresent,https://www.pentagram.com/work/wepresent-no-5,designer_text_only,0,not_passed,同一作品的不同审美方案比较。
 ED-LEAD-005,Sight and Sound,requirements/2026-12-02-editorial-taxonomy.txt,user_lead_not_opened,0,not_passed,用户指定候选；实际版式差异、语境及适用性待筛选

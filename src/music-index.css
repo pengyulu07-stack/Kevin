@@ -63,6 +63,59 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 }
 @media(prefers-reduced-motion:reduce){.music-recording-preview{transition:none}.music-recording-preview:hover{transform:none}}
 .library-selection{max-width:1200px;margin:20px auto}.library-selection .music-recordings{border-top:0;margin-top:0}
+/* Book-cover paper stays a credited Library object, never a work's inferred mood. */
+#explore-screen .collection-heading{display:grid;grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:24px;padding:20px 0 28px}
+#explore-screen .collection-heading small{font:600 .875rem/1.4 system-ui,sans-serif;letter-spacing:.08em}
+#explore-screen .collection-heading h1{font-size:clamp(2.5rem,5vw,4.5rem)}
+#explore-screen .collection-heading p{font:1rem/1.6 system-ui,sans-serif;max-width:45ch}
+.library-endpaper{margin:0;align-self:center}
+.library-endpaper img{display:block;width:100%;height:108px;object-fit:cover;object-position:center;border:1px solid #b5ac9c}
+.library-endpaper figcaption{margin-top:6px;font: .75rem/1.4 system-ui,sans-serif}
+.library-endpaper a{color:var(--dt-muted,#bbb);text-underline-offset:3px}
+#explore-screen .library-tabs{display:flex;gap:8px;overflow-x:auto;max-width:100%;padding:8px 0;scrollbar-width:thin}
+#explore-screen .library-tabs button{flex:0 0 auto;min-height:44px;white-space:nowrap;padding:10px 13px;font:500 .875rem/1.4 system-ui,sans-serif}
+.library-selection .music-recordings-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.library-selection .music-recordings-head>div{display:flex;gap:8px;flex:1;min-width:0;justify-content:flex-end;flex-wrap:wrap}
+.library-selection .music-recordings-head input{flex:1;min-width:min(100%,180px);width:auto;max-width:380px;font-size:1rem;min-height:44px}
+.library-selection .recordings-play-all{min-height:44px;font-size:.875rem;white-space:nowrap}
+.library-selection .music-recordings-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 24px}
+.library-selection .music-recording-card{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.library-selection .music-recording-art img{object-fit:contain}
+.library-selection .music-recording-info{font-size:1rem;gap:5px;width:100%;padding-top:12px}
+.library-selection .music-recording-info strong{min-height:0;display:block;white-space:normal;overflow:visible}
+.library-selection .music-recording-info small{font-size:.875rem}
+.library-selection .recording-details{display:block;width:100%;text-align:left;padding:6px 0;min-height:44px;font: .875rem/1.4 system-ui,sans-serif;color:var(--dt-muted,#bbb);text-underline-offset:3px;overflow-wrap:anywhere}
+.library-selection .music-recording-preview{font:600 .875rem/1 system-ui,sans-serif}
+.recording-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--dt-rule,#555);margin-top:auto}
+.recording-actions button,.recording-actions .recording-store{min-height:44px;display:inline-flex;align-items:center;padding:6px 0;font: .875rem/1.4 system-ui,sans-serif;color:var(--dt-text,#eee);text-underline-offset:3px}
+.recording-actions button:hover{text-decoration:underline}
+.library-selection :is(button,a,input):focus-visible{outline:2px solid var(--dt-text,#eee);outline-offset:4px}
+/* The image itself is an explicit enlargement control, independent from listening. */
+.editorial-detail .editorial-detail-cover{display:block;min-width:0;margin:0;padding:0;border:0;background:transparent;cursor:zoom-in;text-align:left;color:inherit}
+.editorial-cover-hint{display:block;padding-top:12px;font: .875rem/1.5 system-ui,sans-serif;color:#d5cbc3;text-decoration:underline;text-underline-offset:4px}
+.editorial-detail .editorial-detail-cover:focus-visible{outline:2px solid #f4eee7;outline-offset:6px}
+.editorial-detail .editorial-detail-tabs button{min-height:44px;font-size:.875rem}
+.editorial-detail .editorial-detail-section p{font-size:1rem;line-height:1.75}
+.editorial-detail .editorial-close,.editorial-detail .editorial-lightbox-close{min-width:44px;min-height:44px}
+.editorial-detail[data-room="art"] .editorial-detail-cover img,.editorial-detail[data-room="books"] .editorial-detail-cover img{max-height:380px;object-fit:contain}
+.room-daily-print-caption{font-size:.875rem;line-height:1.4}
+.room-daily-print-caption strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.room-daily-print-caption small,.room-daily-print-caption em,.room-daily-print-caption .room-daily-new{font-size:.75rem;line-height:1.4}
+.room-daily-print.poster img{object-fit:contain}
+@media(max-width:850px){.library-selection .music-recordings-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}}
+@media(max-width:600px){
+  #explore-screen .collection-heading{grid-template-columns:minmax(0,1fr) 80px;gap:16px;padding:12px 0 18px}
+  #explore-screen .collection-heading small{font-size:.75rem}
+  #explore-screen .collection-heading p{margin-bottom:0}
+  .library-endpaper img{height:104px}.library-endpaper figcaption{font-size:.75rem}
+  .library-selection{margin:8px auto}
+  .library-selection .music-recordings-head{display:block;margin-bottom:20px}
+  .library-selection .music-recordings-head h3{font-size:1.5rem;margin-bottom:14px}
+  .library-selection .music-recordings-head>div{justify-content:flex-start}
+  .library-selection .music-recordings-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+  .library-selection .music-recording-preview{right:6px;bottom:6px}
+  .editorial-detail .editorial-detail-hero{align-items:start;gap:22px}
+}
 .music-share-kind{display:flex;align-items:center;gap:8px;border:0;margin:12px 0 20px;padding:0}
 .music-share-kind legend{font:500 13px system-ui;color:var(--dt-muted,#bbb);margin-bottom:8px}
 .music-share-kind label{display:flex!important;align-items:center;gap:9px;min-height:44px;padding:9px 18px;margin:0!important;border:1px solid var(--dt-rule,#655e58);border-radius:5px;cursor:pointer;font:500 15px system-ui}
@@ -85,3 +138,9 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 .album-track-preview,.album-entry-play{min-height:44px;padding:9px 12px;border:0;background:transparent;color:var(--dt-text,#eee);font:15px/1.5 system-ui;cursor:pointer;text-align:left}
 .album-track-preview:hover{text-decoration:underline}.shared-album-tracks summary{min-height:44px;cursor:pointer;padding:10px 0}.shared-album-tracks small{display:block;color:var(--dt-muted,#bbb);font:12px system-ui;margin-top:12px}
 @media(max-width:600px){.publish-video-results .publish-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.video-picker-head h3{font-size:18px}}
+
+/* Keep filters and their results in one reading sequence. */
+#explore-content{row-gap:16px;padding-top:16px}
+#explore-screen .library-tabs{margin-bottom:0}
+.library-selection .music-recordings{padding-top:8px}
+.recording-actions .recording-youtube{background:transparent;border:0;border-radius:0}

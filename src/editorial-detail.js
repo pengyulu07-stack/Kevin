@@ -124,13 +124,18 @@
   }
 
   function lightbox(src, caption) {
+    const previousFocus = document.activeElement;
     const veil = make('div', 'editorial-lightbox');
     const close = make('button', 'editorial-lightbox-close', '×');
     close.type = 'button';
     close.setAttribute('aria-label', t('关闭大图', 'Close image'));
     const image = make('img'); image.src = src; image.alt = caption;
     const label = make('p', '', caption);
-    const dismiss = () => veil.remove();
+    const dismiss = () => { veil.remove(); if (previousFocus?.isConnected) previousFocus.focus({preventScroll:true}); };
+    veil.addEventListener('keydown', event => {
+      if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); dismiss(); }
+      if (event.key === 'Tab') { event.preventDefault(); close.focus(); }
+    });
     close.addEventListener('click', dismiss);
     veil.addEventListener('click', event => { if (event.target === veil) dismiss(); });
     veil.append(close, image, label);
@@ -499,7 +504,12 @@
     header.append(make('small', '', ('AILLEURS / ' + room).toUpperCase()), sourceMenu(print, room), close);
     dialog.append(header);
     const hero = make('div', 'editorial-detail-hero');
-    const cover = make('div', 'editorial-detail-cover'); const coverImage = make('img'); coverImage.src = print.src; coverImage.alt = print.title; cover.append(coverImage);
+    dialog.dataset.room = room;
+    const cover = make('button', 'editorial-detail-cover'); cover.type='button';
+    cover.setAttribute('aria-label',t('放大作品图像：','Enlarge artwork: ')+titleOnly(print));
+    const coverImage = make('img'); coverImage.src = print.src; coverImage.alt = print.title;
+    cover.append(coverImage,make('span','editorial-cover-hint',t('放大图像','Enlarge image')));
+    cover.addEventListener('click',()=>lightbox(print.src,print.title));
     const intro = make('div', 'editorial-detail-intro'); intro.append(make('h2', '', titleOnly(print)));
     if (print.artist) intro.append(external(print.artist + ' ↗', print.artist === 'MF DOOM' ? 'https://gasdrawls.com/' : sourceQuery(print.artist + ' artist author')));
     hero.append(cover, intro); dialog.append(hero);
@@ -507,7 +517,12 @@
     const items = room === 'music' ? [['about', t('故事', 'Story')], ['watch', t('播放', 'Listen')], ['tracks', t('曲目', 'Tracks')], ['images', t('图片', 'Images')], ['discussion', t('讨论', 'Discuss')]] : room === 'books' ? [['about', t('介绍', 'About')], ['reading', t('阅读', 'Read')], ['discussion', t('讨论', 'Discuss')]] : [['about', t('介绍', 'About')], ['images', t('图片', 'Images')], ['discussion', t('讨论', 'Discuss')]];
     for (const [target, label] of items) {
       const button = make('button', '', label); button.type = 'button';
-      button.addEventListener('click', () => dialog.querySelector('#editorial-' + target)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+      button.addEventListener('click', () => {
+        const destination=dialog.querySelector('#editorial-' + target);if(!destination)return;
+        destination.tabIndex=-1;
+        destination.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block: 'start' });
+        destination.focus({preventScroll:true});
+      });
       tabs.append(button);
     }
     dialog.append(tabs);

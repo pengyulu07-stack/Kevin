@@ -21,5 +21,5 @@ assert.equal(ranked({image:{url:'https://example.test/work.jpg'},features:[{key:
 assert.equal(window.AilleursEditorialLayout.recommend({features:[]},library,{preferredMethod:'parallel-notes'})[0].method.id,'parallel-notes','explicit visual choice independent of music preference');
 assert.notEqual(library.methods.find(m=>m.id==='photo-essay').composition,library.methods.find(m=>m.id==='parallel-notes').composition,'not only palette variation');
 const work=await fs.readFile(new URL('src/work-view.js',root),'utf8');assert.ok(work.includes('AilleursEditorialLayout.normalize(s.options.layout)'),'snapshot layout must restore through the same contract');
-if(process.argv.includes('--acceptance'))throw Error('Not accepted: zero publications passed ten independently reviewed cases; human aesthetic/task comparisons and 50-publication scope remain open.');
+if(process.argv.includes('--acceptance'))throw Error('Not accepted: two publications reached ten reviewed layout cases; human transfer/aesthetic comparisons and the full 50-publication scope remain open.');
 console.log('PASS: source-to-method trace, actual evidence files, essential slots, distinct composition rules, responsive/exclusion contracts and versioned snapshot route. No browser or human-aesthetic acceptance implied.');
