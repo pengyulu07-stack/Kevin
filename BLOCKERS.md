@@ -76,3 +76,6 @@ Supabase read-only audit: live song-video-searchv7 index.ts/helpers.js match loc
 
 ### Continuity finding supersedes retained-iframe claim
 Actual production de5bc99 recovery search/play succeeded, but moving the dock while closing Details reset the native iframe from18.84s to0.0. Root cause is ordinary DOM reparenting. A stable native presentation shell replaces that ownership mechanism. Public progress-after-close/navigation retest remains required; local iframe retention alone is not accepted. No fake resume/seek or silent new search used to disguise a reset.
+
+### Resolved lifetime, remaining recording selection
+Native beaf0bb actual45.11→51.07→64.24s acrossDetailsclose/Today proves this lifetime path fixed; MFDOOMsavedbaseline also continued. Exact CloseToYou version matching failed independently: official film duet was automatically suggested for Harlequinsolo. Client gates now reject unrequested explicit soundtrack/additional-performer labels from auto-selection; real post-gate candidate UI test remains pending. Provider ranking still lacks full release/recording identity. No saved memberURLchanged, no hiddenplayer/audioextraction, no new key needed. Drag/resize/player-art variants and original research quantities remain open.

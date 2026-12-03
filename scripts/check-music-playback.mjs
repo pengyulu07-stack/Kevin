@@ -33,6 +33,11 @@ assert.equal(api.versionFit({title:'Recording (Live)'},{title:'Recording 現場'
 assert.equal(api.versionFit({title:'Recording (國語版)'},{title:'Recording Mandarin'}).canAutoSelect,true);
 assert.equal(api.versionFit({title:'Mysterons'},{title:'Mysterons - Portishead Roseland NYC (proper audio)'}).canAutoSelect,false,'observed production failure: venue-labelled performance must not silently replace the album recording');
 assert.equal(api.versionFit({title:'Mysterons'},{title:'Mysterons'}).canAutoSelect,true);
+assert.equal(api.versionFit({title:'Close To You',artist:'Lady Gaga',album:'Harlequin'},{title:'Lady Gaga, Joaquin Phoenix - (They Long To Be) Close To You (Music From The Motion Picture)'}).canAutoSelect,false,'real general-search failure: official-channel film duet is not the requested solo album recording');
+assert.equal(api.versionFit({title:'Close To You',artist:'Lady Gaga',album:'Harlequin'},{title:'Lady Gaga - Close To You (Lyrics)'}).canAutoSelect,true,'labels alone do not reject an unlabelled candidate or prove its recording identity');
+assert.equal(api.versionFit({title:'Track',artist:'Artist',album:'Original Motion Picture Soundtrack'},{title:'Artist - Track (Original Motion Picture Soundtrack)'}).canAutoSelect,true,'a requested soundtrack context remains eligible');
+assert.equal(api.versionFit({title:'Track',artist:'Artist',album:'Live Through This'},{title:'Artist - Track'}).canAutoSelect,true,'a word in an album name must not invent a live recording flag');
+
 const host=new Element('section'),queue=api.mount(host,work,{continuous:true});
 assert.equal(searches.length,0,'reading an album must not prefetch every track');
 await queue.play(0);assert.equal(searches.length,1);assert.equal(searches[0].kind,'song');

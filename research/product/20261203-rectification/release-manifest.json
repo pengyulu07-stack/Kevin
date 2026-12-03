@@ -1,0 +1,19 @@
+{
+  "initial_commit": "de5bc99ad5686a7df2cbf255ae3a0b060282b8b5",
+  "initial_verified_entries": 41,
+  "initial_pages_run": 47077899327,
+  "initial_deployment": "success",
+  "continuity_commit": "beaf0bb38f078b283cbc19a16fa635e473ea8899",
+  "continuity_verified_entries": 18,
+  "continuity_pages_run": 47079886842,
+  "continuity_native_acceptance": "specific_reader_close_and_Today_navigation_passed",
+  "excluded": [
+    "protected reference images",
+    "private screenshots",
+    "temporary local QA fixture",
+    "credentials"
+  ],
+  "general_youtube_complete": false,
+  "continuity_deployment": "success",
+  "recording_identity": "failed_film_duet_for_solo_album; client_guard_added_pending_native_UI"
+}

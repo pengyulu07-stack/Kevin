@@ -76,3 +76,6 @@ Fixed ordinary playback default, retained explicit YouTube/original playlist cho
 
 ### de5bc99 production / continuity correction
 First release built successfully and real server recovery/native playback verified. Native full-video continuity failed because append-based media reparenting reset the iframe. Replaced with stable media-parent presentation shell; code patch and native public regression tracked separately. Ordinary preview verification remains valid; no blanket playback completion claim.
+
+### beaf0bb native lifetime proof and version guard
+Stable presentation-layer release passed real native progress acrossDetailsclose andToday; originalMFDOOMBeefRappbaseline remains playable. Actual narrowviewport418px recorded honestly. General search exposed a separate wrong-version auto-selection (film duet vsHarlequinsolo); add visible-metadata soundtrack/additional-performer guard and exact regression cases. No media matching completion inferred from the lifetime success.

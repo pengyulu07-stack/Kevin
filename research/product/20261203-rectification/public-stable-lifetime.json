@@ -1,0 +1,68 @@
+{
+  "before": {
+    "paused": false,
+    "ready": 4,
+    "time": 45.110353
+  },
+  "search": {
+    "frame": "https://www.youtube-nocookie.com/embed/I2zS0mWRW58?enablejsapi=1&origin=https%3A%2F%2Fpengyulu07-stack.github.io&playsinline=1&rel=0&autoplay=1",
+    "origin": "search",
+    "parent": "music-global-layer",
+    "request": "11ffbb59-032c-4c9f-a35d-f12c83232560",
+    "state": "playing"
+  },
+  "afterClose": {
+    "paused": false,
+    "ready": 4,
+    "time": 51.072292
+  },
+  "afterNavigation": {
+    "paused": false,
+    "ready": 4,
+    "time": 64.239741
+  },
+  "mmfoodBeforeClose": {
+    "paused": false,
+    "ready": 4,
+    "time": 11.679079
+  },
+  "mmfoodAfterClose": {
+    "paused": false,
+    "ready": 4,
+    "time": 12.520177
+  },
+  "mobile": {
+    "close": {
+      "bottom": 263.21875,
+      "height": 45,
+      "left": 352,
+      "right": 396,
+      "top": 218.21875,
+      "width": 44,
+      "x": 352,
+      "y": 218.21875
+    },
+    "dock": {
+      "bottom": 772,
+      "height": 566.78125,
+      "left": 70,
+      "right": 410,
+      "top": 205.21875,
+      "width": 340,
+      "x": 70,
+      "y": 205.21875
+    },
+    "frame": {
+      "bottom": 644,
+      "height": 200,
+      "left": 84,
+      "right": 394,
+      "top": 444,
+      "width": 310,
+      "x": 84,
+      "y": 444
+    },
+    "scroll": 418,
+    "width": 418
+  }
+}

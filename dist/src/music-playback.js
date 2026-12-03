@@ -36,6 +36,14 @@
     const requested=text(track.title),candidate=text(video.title||video.name);
     const requestedLabels=Object.keys(versionCues).filter(key=>versionCues[key].test(requested));
     const labels=Object.keys(versionCues).filter(key=>versionCues[key].test(candidate));
+    const soundtrack=/soundtrack|music from (?:the )?motion picture|original motion picture|电影原声|電影原聲|原声带|原聲帶|\bost\b|サウンドトラック|사운드트랙/i;
+    if(soundtrack.test(requested+' '+text(track.album)))requestedLabels.push('soundtrack');
+    if(soundtrack.test(candidate))labels.push('soundtrack');
+    const performer=text(track.artist),prefix=candidate.split(/\s+[-–—]\s+/)[0];
+    const name=value=>value.normalize('NFKC').toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+    // Observable extra credits are not proof of the same album recording.
+    // Do not guess from channel reputation or silently choose a duet instead.
+    if(performer&&prefix!==candidate&&name(prefix).includes(name(performer))&&name(prefix)!==name(performer)&&/[,;&/]|\s(?:feat\.?|ft\.?|with|x)\s/i.test(prefix))labels.push('additional_performer');
     const missing=requestedLabels.filter(key=>!labels.includes(key)),extra=labels.filter(key=>!requestedLabels.includes(key));
     return {canAutoSelect:!missing.length&&!extra.length,requested:requestedLabels,observed:labels,missing,extra};
   }
@@ -89,7 +97,7 @@
         host.dispatchEvent(new CustomEvent('ailleurs:playback-choice',{detail:{track_id:track.id,video_id:video.id,origin:result.origin,persisted:false}}));
         options.onChoice?.({track,video,origin:result.origin});
       };
-      for(const video of result.items){const button=el('button','music-playback-candidate');button.type='button';button.dataset.videoId=video.id;button.setAttribute('aria-label',tr('选择 YouTube 视频：','Choose YouTube video: ')+video.title);button.append(el('strong','',video.title),el('small','',[video.kind,video.channel,video.versionFit?.observed?.join(', ')].filter(Boolean).join(' · ')));button.addEventListener('click',()=>select(video));candidates.append(button);}
+      for(const video of result.items){const button=el('button','music-playback-candidate');button.type='button';button.dataset.videoId=video.id;button.setAttribute('aria-label',tr('选择 YouTube 视频：','Choose YouTube video: ')+video.title);button.append(el('strong','',video.title),el('small','',[video.kind,video.channel,video.versionFit?.observed?.map(label=>label.replaceAll('_',' ')).join(', ')].filter(Boolean).join(' · ')));button.addEventListener('click',()=>select(video));candidates.append(button);}
       const suggested=result.origin==='saved'?result.items[0]:result.items.find(item=>item.versionFit?.canAutoSelect);
       candidates.hidden=result.items.length<2&&Boolean(suggested);
       if(suggested)select(suggested);else{showState('needs_choice');status.textContent=tr('找到的候选标有不同录音版本，请先选择。','The candidates have different recording-version labels. Choose a version before playing.');}
