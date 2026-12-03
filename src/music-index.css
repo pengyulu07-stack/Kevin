@@ -172,3 +172,8 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 @media(prefers-reduced-motion:reduce){.song-connection-preview{transition:none}}
 
 @media(max-width:600px){.song-connection-preview{visibility:visible}}
+/* Stable native presentation shell: media remains connected across reader modes. */
+#music-global-layer{position:fixed!important;inset:0!important;width:100vw!important;max-width:none!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;pointer-events:none;color:inherit;z-index:10000}
+#music-global-layer::backdrop{background:#151617;backdrop-filter:none}
+#music-global-layer>dialog[open]{position:fixed;inset:0;pointer-events:auto}
+#music-global-layer>#daytone-player-dock{pointer-events:auto;z-index:2147483000}

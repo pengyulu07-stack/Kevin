@@ -131,6 +131,7 @@ function updateAccount() {
 }
 function showDialog(id) {
   const dialog = $(id);
+  if(id==='music-discussion-dialog'&&window.DaytoneListen?.presentReader){window.DaytoneListen.presentReader(dialog);return;}
   if (!dialog.open) dialog.showModal();
 }
 function switchAuth(mode) {

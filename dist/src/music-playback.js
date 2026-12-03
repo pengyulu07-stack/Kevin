@@ -103,7 +103,7 @@
     stage.addEventListener('ailleurs:video-state',onState);stage.addEventListener('ailleurs:video-error',onError);stage.addEventListener('ailleurs:video-autoplay-blocked',onBlocked);
     function previewTrack(track,i){
       stopPlayback();index=i;update();
-      if(window.DaytoneListen?.open){window.DaytoneListen.open({...track,playback_mode:'preview'});return;}
+      if(window.DaytoneListen?.open){window.DaytoneListen.open({...track,id:work.id,print:work.print,playback_mode:'preview'});return;}
       if(!track.previewUrl){status.textContent=tr('此曲目暂无试听；请主动选择 YouTube。','No preview is available; choose YouTube explicitly for a full video.');showState('unavailable');return;}
       window.AilleursVideoPlayer?.claim?.(host);previewAudio=el('audio','music-playback-native-preview');previewAudio.controls=true;previewAudio.preload='none';previewAudio.src=track.previewUrl;previewAudio.setAttribute('aria-label','Apple Music preview: '+track.title);stage.append(previewAudio);showState('preview');
       status.textContent=tr('30 秒试听由 iTunes 提供。','30-second preview provided courtesy of iTunes.');

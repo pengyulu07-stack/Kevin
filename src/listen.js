@@ -4,11 +4,40 @@
   dialog.id='listen-dialog';dialog.className='listen-dialog';
   dialog.innerHTML='<div class="listen-shell"><div class="listen-top"><div><small>AILLEURS / LISTEN</small><h2>Listen</h2></div><button type="button" aria-label="Close player">×</button></div><div id="listen-body"></div></div>';
   document.body.append(dialog);
+  // The media subtree never moves. Native modal readers share one stable
+  // presentation layer with it; append()/insertBefore() reload iframe state
+  // in browsers without state-preserving DOM moves (including this WebView).
+  const layer=document.createElement('dialog');layer.id='music-global-layer';layer.setAttribute('role','presentation');document.body.append(layer);
+  const readers=[],readerOpeners=new WeakMap();let readerOrder=0;
+  function activeReader(){return [...readers].reverse().find(reader=>reader.open);}
+  function syncReaderLayer(){
+    const active=activeReader(),modal=layer.matches(':modal');
+    for(const reader of readers)reader.inert=reader.open&&reader!==active;
+    if(active&&!modal){if(layer.open)layer.close();layer.showModal();}
+    else if(!active){if(modal)layer.close();if(!dock.hidden&&!layer.open)layer.show();else if(dock.hidden&&layer.open)layer.close();}
+    if(active){layer.setAttribute('role','dialog');layer.setAttribute('aria-label',active.getAttribute('aria-label')||'Work details and player');}
+    else{layer.setAttribute('role','presentation');layer.removeAttribute('aria-label');}
+  }
+  function presentReader(reader){
+    if(!readers.includes(reader)){
+      // This first adoption happens before a reader can start native media.
+      layer.append(reader);readers.push(reader);
+      reader.addEventListener('close',()=>{syncReaderLayer();const opener=readerOpeners.get(reader);if(opener?.isConnected&&!activeReader())opener.focus({preventScroll:true});});
+    }else{readers.splice(readers.indexOf(reader),1);readers.push(reader);}
+    if(!reader.open)readerOpeners.set(reader,document.activeElement);
+    reader.style.zIndex=String(++readerOrder);reader.inert=false;
+    if(!reader.open)reader.show();syncReaderLayer();
+    reader.querySelector('button,a[href],input,textarea,select,[tabindex="0"]')?.focus({preventScroll:true});
+  }
+  layer.addEventListener('cancel',event=>{
+    event.preventDefault();const reader=activeReader();if(!reader)return;
+    const cancel=new Event('cancel',{cancelable:true});reader.dispatchEvent(cancel);if(!cancel.defaultPrevented)reader.close();
+  });
   const body=dialog.querySelector('#listen-body');
   dialog.querySelector('button').addEventListener('click',()=>dialog.close());
   const dock=document.createElement('section');dock.id='daytone-player-dock';dock.className='daytone-player-dock';dock.hidden=true;
   dock.innerHTML='<div class="player-dock-head"><div><small>NOW PLAYING / AILLEURS</small><strong id="player-dock-title"></strong><span id="player-dock-artist"></span></div><div class="player-dock-actions"><span id="player-dock-position" hidden></span><button type="button" id="player-dock-previous" hidden aria-label="Previous song">⏮</button><button type="button" id="player-dock-next" hidden aria-label="Next song">⏭</button><button type="button" id="player-dock-details">Details</button><a id="player-dock-source" target="_blank" rel="noopener noreferrer">Original ↗</a><button type="button" id="player-dock-close" aria-label="Stop and close player">×</button></div></div><div id="player-dock-content"></div>';
-  document.body.append(dock);
+  layer.append(dock);
   const dockContent=dock.querySelector('#player-dock-content');
   let queue=null,playbackGeneration=0,currentSong=null,dockPlayback=null;
   function clearDockMedia(){
@@ -17,7 +46,7 @@
     finally{dockContent.querySelectorAll('audio').forEach(audio=>audio.pause());dockContent.replaceChildren();}
   }
   dock.querySelector('#player-dock-details').addEventListener('click',()=>{if(currentSong?.print)window.AilleursEditorial?.open(currentSong.print,'music');else if(currentSong)window.DaytoneCommunity?.openMusicDiscussion(currentSong);});
-  dock.querySelector('#player-dock-close').addEventListener('click',event=>{event.stopPropagation();playbackGeneration++;queue=null;currentSong=null;try{clearDockMedia();}finally{dock.hidden=true;document.body.classList.remove('player-dock-open');}});
+  dock.querySelector('#player-dock-close').addEventListener('click',event=>{event.stopPropagation();playbackGeneration++;queue=null;currentSong=null;try{clearDockMedia();}finally{dock.hidden=true;document.body.classList.remove('player-dock-open');syncReaderLayer();}});
   dock.querySelector('#player-dock-previous').addEventListener('click',()=>advance(-1));
   dock.querySelector('#player-dock-next').addEventListener('click',()=>advance(1));
   const node=(tag,className,value)=>{const item=document.createElement(tag);item.className=className;if(value!=null)item.textContent=value;return item;};
@@ -186,7 +215,7 @@
       const timer=setTimeout(()=>{if(status.isConnected)status.textContent='Still loading? Use the original link above.';},6000);
       player.addEventListener('load',()=>{clearTimeout(timer);status.remove();onSoundCloudFinish(player,song);},{once:true});
     }else{dockContent.append(player);if(player.tagName==='AUDIO'){player.addEventListener('error',()=>{if(!player.isConnected)return;const note=node('p','listen-note',tr('试听无法载入；没有自动切换 YouTube。','Preview could not load; YouTube was not started.'));note.setAttribute('role','status');dockContent.append(note);},{once:true});player.addEventListener('ended',()=>{if(queue)advance(1);},{once:true});void player.play().catch(()=>{});}}
-    dock.hidden=false;document.body.classList.add('player-dock-open');if(dialog.open)dialog.close();
+    dock.hidden=false;syncReaderLayer();document.body.classList.add('player-dock-open');if(dialog.open)dialog.close();
   }
   function attachPlayer(player,label,sourceUrl){
     if(player.tagName!=='IFRAME'){body.append(player);return;}
@@ -249,10 +278,8 @@
     const player=playerFor(source);if(player){queue=null;++playbackGeneration;openDock({...song,source_url:source},player);}
   }
   dialog.addEventListener('close',()=>{body.querySelectorAll('audio').forEach(audio=>audio.pause());body.replaceChildren();});
-  const attachTo=host=>{host.append(dock);};
-  // Native modal dialogs require the dock inside their top layer. Its owner is
-  // still this global controller; return it to the body when that modal closes.
-  document.addEventListener('close',event=>{if(event.target!==dialog&&event.target.contains?.(dock))document.body.append(dock);},true);
+  // Kept for older reading callers. Reparenting live media is never allowed.
+  const attachTo=()=>{};
   new ResizeObserver(()=>document.documentElement.style.setProperty('--music-dock-height',dock.hidden?'0px':dock.getBoundingClientRect().height+'px')).observe(dock);
-  window.DaytoneListen={attachTo,open,fullVideo,openVideo,openSource,playQueue,videoSearchUrl,videoSearchLink,preferredPlatform,setPreferredPlatform,preferredSearchLink,musicServiceLinks,canPlayHere,actionLabel};
+  window.DaytoneListen={attachTo,presentReader,open,fullVideo,openVideo,openSource,playQueue,videoSearchUrl,videoSearchLink,preferredPlatform,setPreferredPlatform,preferredSearchLink,musicServiceLinks,canPlayHere,actionLabel};
 })();

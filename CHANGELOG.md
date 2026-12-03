@@ -73,3 +73,6 @@ Follow-up UI diagnosis: oversized fixed video dock placed close control above ph
 
 ## 2026-12-03 — preview semantics and targeted design investigation (pre-release)
 Fixed ordinary playback default, retained explicit YouTube/original playlist choices, delegated modal video/album playback to global ownership, exposed failed-saved-video alternate search, separated related artwork/preview actions and corrected full-width track-control conflict. Actual local native Apple audio/related navigation/track dimensions checked; failed YouTube cases not counted as success. Ten primary-case images examined with fit/exclusions, one Fact interior admitted, original research count corrected to exclude3specialist records. No global aesthetic redesign, credential/database/server changes, protected reference-image publication or qualified-theme inflation. Production release/result to be recorded after deployment verification.
+
+### de5bc99 production / continuity correction
+First release built successfully and real server recovery/native playback verified. Native full-video continuity failed because append-based media reparenting reset the iframe. Replaced with stable media-parent presentation shell; code patch and native public regression tracked separately. Ordinary preview verification remains valid; no blanket playback completion claim.

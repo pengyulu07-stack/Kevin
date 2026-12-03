@@ -527,7 +527,7 @@
     }
     dialog.append(tabs);
     const body = make('div', 'editorial-detail-body'); dialog.append(body);
-    dialog.showModal();window.DaytoneListen?.attachTo(dialog);
+    if(window.DaytoneListen?.presentReader)window.DaytoneListen.presentReader(dialog);else dialog.showModal();
     if (room === 'music') void albumContent(print, body, id);
     else if (room === 'art') void artContent(print, body, id);
     else if (room === 'books') void bookContent(print, body, id);

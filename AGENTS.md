@@ -51,3 +51,6 @@ User now authorizes downloading lawful project resources and publishing explicit
 
 ## 3 December — user priority correction
 Prioritize actual source reading, cleared asset intake and application to formal Today/Lobby/Library/work/share pages. Do not keep growing research interfaces, planning documents, experiments or database fields. Retain120/1200/120,50x10 publication cases and1000 qualified plans; report cumulative valid, fully accepted and remaining separately. Imported taxonomy names, source leads, parameter products and obstructed screenshots never count as deep research. Later complex recommendations stay research. Each batch should test a real product improvement; preserve explicit Apple preview versus user-selected YouTube.
+
+## 3 December region-specific design correction
+Investigate backgrounds, images, margins, covers, buttons, players and reading sequences with multiple contrasting original professional cases before selecting a global art direction. User examples are capabilities to investigate, not approved CSS recipes. Keep ten new specialist case-image observations distinct from original1200 product-design evidence. Known functional defects can be fixed in parallel. Native iframe progress must be checked across reading and navigation; retaining an iframe element does not prove continuous playback.
