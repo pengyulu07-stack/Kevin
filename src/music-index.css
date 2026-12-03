@@ -155,11 +155,11 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 #daytone-player-dock.video .music-playback-candidate small{display:block;font-weight:400}
 
 /* Explicit media choices: scoped functional repair, not a new art direction. */
-.song-connection-sleeve{width:72px;position:relative;align-self:start}
+.song-connection-sleeve{width:72px;height:72px;position:relative;align-self:start;isolation:isolate}
 .song-connection-item{grid-template-columns:72px minmax(0,1fr)}
 .song-connection-sleeve .song-connection-art{width:72px;height:72px}
-.song-connection-preview{display:block;position:relative;width:72px;min-height:44px;padding:5px;font:600 12px/1.2 system-ui;background:var(--dt-raised,#222);color:var(--dt-text,#eee);border:1px solid var(--dt-rule,#777);cursor:pointer}
-.song-connection-sleeve:focus-within .song-connection-preview{outline:2px solid var(--dt-accent,#efaa81);outline-offset:2px}
+.song-connection-sleeve>.song-connection-preview{display:flex;position:absolute;left:4px;bottom:4px;align-items:center;justify-content:center;gap:3px;width:60px;height:44px;min-height:44px;padding:4px;border-radius:24px;font:600 11px/1.2 system-ui;background:#f4f2ed;color:#17191a!important;border:1px solid #17191a33;box-shadow:0 1px 8px #0006;cursor:pointer;z-index:2;opacity:1;transition:opacity .15s ease-out}
+.song-connection-sleeve .song-connection-preview:focus-visible{outline:2px solid var(--dt-accent,#efaa81);outline-offset:1px}
 .music-playback .music-playback-tracks,.music-playback .music-playback-more>ol{list-style:none;padding:0;margin:12px 0}
 .music-playback .music-playback-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:8px;border-bottom:1px solid var(--dt-rule,#777);padding:2px 0}
 .music-playback .music-playback-number{font:12px/1.4 system-ui;opacity:.75}
@@ -168,10 +168,10 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 .music-playback .music-playback-track[aria-current=true]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .music-playback .music-playback-row .music-playback-video{font:600 12px/1.2 system-ui;padding:6px;white-space:nowrap}
 .music-playback .music-playback-row button:hover,.music-playback .music-playback-row button:focus-visible{background:var(--dt-raised,#303030);outline:2px solid currentColor;outline-offset:-2px}
-@media(hover:hover) and (pointer:fine){.song-connection-preview{visibility:hidden}.song-connection-sleeve:hover .song-connection-preview,.song-connection-sleeve:focus-within .song-connection-preview{visibility:visible}}
+@media(hover:hover) and (pointer:fine){.song-connection-sleeve>.song-connection-preview{opacity:0;pointer-events:none}.song-connection-sleeve:hover>.song-connection-preview,.song-connection-sleeve:focus-within>.song-connection-preview,.song-connection-sleeve[data-preview-state=playing]>.song-connection-preview{opacity:1;pointer-events:auto}}
 @media(prefers-reduced-motion:reduce){.song-connection-preview{transition:none}}
 
-@media(max-width:600px){.song-connection-preview{visibility:visible}}
+@media(max-width:600px){.song-connection-sleeve>.song-connection-preview{opacity:1;pointer-events:auto}}
 /* Stable native presentation shell: media remains connected across reader modes. */
 #music-global-layer{position:fixed!important;inset:0!important;width:100vw!important;max-width:none!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important;pointer-events:none;color:inherit;z-index:10000}
 #music-global-layer::backdrop{background:#151617;backdrop-filter:none}
@@ -180,3 +180,43 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 
 /* Use the established site control skin instead of native gray button defaults. */
 .music-playback-controls>.outline-button{min-height:44px;font-size:14px}
+#player-dock-content audio[hidden]{display:none!important}
+.listen-audio-status{margin:8px 0;font:13px/1.5 system-ui,sans-serif;color:var(--dt-muted,#ccc)}
+.listen-audio-retry{min-height:44px;margin-bottom:8px}
+/* Independent sibling controls share the image box; no nested buttons or bar. */
+.room-daily-print-sleeve,.edition-gallery-sleeve,.day-preview-cover{position:relative;isolation:isolate}
+.room-daily-print-open{display:block;padding:0;width:100%;border:0;background:none;color:inherit;cursor:pointer}
+.room-daily-print-open:focus-visible{outline:2px solid var(--dt-text,#eee);outline-offset:3px}
+.cover-play-action{position:absolute;left:8px;bottom:8px;z-index:2;display:flex;align-items:center;justify-content:center;gap:5px;min-width:44px;min-height:44px;padding:8px 11px;border:1px solid #17191a33;border-radius:24px;background:#f4f2ed;color:#17191a;box-shadow:0 1px 8px #0006;cursor:pointer;font:600 16px/1 system-ui,sans-serif;transition:opacity .15s ease-out}
+.cover-play-action small{font:600 10px/1 system-ui,sans-serif}
+.cover-play-action:focus-visible{outline:2px solid var(--dt-accent,#efaa81);outline-offset:2px}
+.day-preview-cover{width:72px;height:72px;grid-column:1;grid-row:1/3}
+.day-preview-cover .day-preview-art{width:100%;height:100%;grid-column:auto;grid-row:auto}
+.day-preview-cover>.cover-play-action{left:3px;bottom:3px;width:44px;height:44px;padding:0}
+.day-preview-cover>.cover-play-action small{display:none}
+.music-index .day-preview-main .day-preview-row{grid-template-columns:72px minmax(0,1fr)}
+.day-preview-periodic .day-preview-cover{width:33px;height:33px}
+.day-preview-periodic .day-preview-cover>.cover-play-action{display:none}
+.edition-gallery-sleeve{position:absolute;left:50%;top:41%;width:min(48%,190px);aspect-ratio:1;transform:translate(-50%,-50%)}
+.edition-gallery-card.lead .edition-gallery-sleeve{width:min(50%,235px)}
+.edition-gallery-sleeve .edition-gallery-cover,.edition-gallery-card.lead .edition-gallery-sleeve .edition-gallery-cover{width:100%;position:relative;inset:auto;transform:none}
+.edition-gallery-cover::after{display:none}
+@media(hover:hover) and (pointer:fine){.cover-play-action{opacity:0;pointer-events:none}.room-daily-print-sleeve:hover>.cover-play-action,.room-daily-print-sleeve:focus-within>.cover-play-action,.edition-gallery-sleeve:hover>.cover-play-action,.edition-gallery-sleeve:focus-within>.cover-play-action,.day-preview-cover:hover>.cover-play-action,.day-preview-cover:focus-within>.cover-play-action{opacity:1;pointer-events:auto}}
+@media(max-width:600px){.cover-play-action{opacity:1;pointer-events:auto}}
+@media(prefers-reduced-motion:reduce){.cover-play-action{transition:none}}
+.player-window-tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.player-window-tools label{display:flex;gap:6px;align-items:center;font:12px/1.3 system-ui,sans-serif}
+.player-window-tools :is(select,button){min-height:44px;padding:6px 9px;font:12px/1.3 system-ui,sans-serif;background:var(--dt-raised,#232527);color:var(--dt-text,#eee);border:1px solid var(--dt-rule,#777);border-radius:4px}
+.player-window-tools button:disabled{display:none}
+.player-window-tools button{touch-action:none}
+#daytone-player-dock[hidden]{display:none!important}
+#daytone-player-dock.player-floating{left:var(--player-left)!important;top:var(--player-top)!important;right:auto!important;bottom:auto!important;width:var(--player-width)!important;max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px);padding:12px 14px;box-sizing:border-box;display:flex;flex-direction:column;border:1px solid var(--dt-rule,#777);border-radius:6px}
+#daytone-player-dock.player-floating #player-dock-content{min-height:0;overflow:auto;overscroll-behavior:contain}
+#daytone-player-dock[data-view=compact] .music-playback:is([data-playback-state=playing],[data-playback-state=paused]) :is(.music-playback-tracks,.music-playback-more,.music-playback-candidates,.music-playback-continuous){display:none}
+#daytone-player-dock.player-floating .player-dock-head{display:block;padding-right:40px;position:relative}
+#daytone-player-dock.player-floating .player-dock-head>div:first-child{display:block}
+#daytone-player-dock.player-floating #player-dock-close{position:absolute;right:0;top:0;min-width:44px;min-height:44px}
+#daytone-player-dock.player-floating .player-dock-actions{flex-wrap:wrap;gap:8px}
+#daytone-player-dock.player-floating .music-video-stage{min-width:200px;min-height:200px}
+#daytone-player-dock.player-floating .music-video-stage iframe{min-height:200px}
+@media(max-width:600px){.player-window-tools{gap:4px}.player-window-tools :is(select,button){min-height:44px}#daytone-player-dock.player-floating{border-radius:4px}}

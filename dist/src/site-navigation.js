@@ -256,7 +256,8 @@
     videoLinks.append(copy);
     const more=node('details','song-platform-menu'),moreLabel=node('summary','','•••');moreLabel.setAttribute('aria-label','More options for '+song.title);more.append(moreLabel,videoLinks);actions.append(more);
     const discover=node('button','day-preview-discover','Related songs');discover.type='button';discover.title='More by this artist and related songs';discover.addEventListener('click',()=>discussSong(song,day));videoLinks.append(discover);
-    row.append(art,open,actions);return row;
+    const sleeve=node('div','day-preview-cover');sleeve.append(art,window.DaytoneListen.coverPlay(song.title,()=>window.DaytoneListen.fullVideo(song)));
+    row.append(sleeve,open,actions);return row;
   }
   function renderGallery(host,rows,counts,day){
     host.replaceChildren();const heading=node('div','edition-gallery-head');heading.append(node('div','', ''));
@@ -267,9 +268,9 @@
     rows.slice(0,3).forEach((song,index)=>{
       const card=node('article','edition-gallery-card'+(index===0?' lead':''));
       const scene=node('img','edition-gallery-scene');scene.src=['music-2.png','music-1.png','music-3.png'][index];scene.alt='';scene.loading='lazy';card.append(scene);
-      const cover=node('button','edition-gallery-cover');cover.type='button';cover.classList.add(window.DaytoneListen?.canPlayHere(song)?'can-play':'find-only');cover.setAttribute('aria-label',window.DaytoneListen?.actionLabel(song)||'Find '+song.title);cover.title=cover.getAttribute('aria-label');
+      const cover=node('button','edition-gallery-cover');cover.type='button';cover.setAttribute('aria-label','Read '+song.title);cover.title=cover.getAttribute('aria-label');
       const coverUrl=songCoverUrl(song);if(coverUrl){const image=node('img');image.src=coverUrl;image.alt='';image.loading='lazy';cover.append(image);}else cover.append(node('span','','♫'));
-      cover.addEventListener('click',()=>window.DaytoneListen?.open(song));card.append(cover);
+      cover.addEventListener('click',()=>discussSong(song,day));const sleeve=node('div','edition-gallery-sleeve');sleeve.append(cover,window.DaytoneListen.coverPlay(song.title,()=>window.DaytoneListen.fullVideo(song)));card.append(sleeve);
       const videoLinks=node('div','edition-gallery-video-links');
       videoLinks.append(window.DaytoneListen.videoSearchLink('youtube',song),window.DaytoneListen.videoSearchLink('bilibili',song),window.DaytoneListen.musicServiceLinks(song));card.append(videoLinks);
       const caption=node('div','edition-gallery-caption');caption.append(node('small','',String(index+1).padStart(2,'0')+' / '+(counts.get(song.id)||0)+((counts.get(song.id)||0)===1?' vote':' votes')),node('h4','',song.title),node('p','',[song.artist,song.nickname].filter(Boolean).join(' · ')));
@@ -310,13 +311,15 @@
       heading.append(node('small','',isZh?dateLabel+' · '+zhTitle:enTitle+' / '+dateLabel),node('span','',isZh?zhDetail:enDetail));
       const list=node('div','room-daily-prints-list');
       for(const [index,print] of editorialPrints(day,activeRoom).entries()){
-        const card=node('button','room-daily-print '+(print.kind||'album'));card.type='button';card.addEventListener('click',()=>window.AilleursEditorial?.open(print,activeRoom));
-        card.setAttribute('aria-label',(index+1)+' of 6: '+print.title+(print.artist?' by '+print.artist:'')+' · '+(isZh?'查看站内详情':'Open details here'));
+        const music=activeRoom==='music',card=node(music?'article':'button','room-daily-print '+(print.kind||'album'));
+        const read=music?node('button','room-daily-print-open'):card;read.type='button';read.addEventListener('click',()=>window.AilleursEditorial?.open(print,activeRoom));
+        read.setAttribute('aria-label',(index+1)+' of 6: '+print.title+(print.artist?' by '+print.artist:'')+' · '+(isZh?'查看站内详情':'Open details here'));
         const image=node('img');image.src=print.src;image.alt='';image.loading=index<3?'eager':'lazy';image.decoding='async';
         const caption=node('span','room-daily-print-caption');caption.append(node('strong','',print.title),node('small','',print.artist||(activeRoom==='film'?(isZh?'电影图像':'Film image'):(isZh?'馆藏资料':'Museum record'))));
         caption.append(node('em','',isZh?'查看详情':'View details'));
         if(activeRoom==='music'&&index>=4)caption.append(node('small','room-daily-new',isZh?'今日加入':'NEW TODAY'));
-        card.append(image,caption);list.append(card);
+        if(music){const sleeve=node('div','room-daily-print-sleeve');read.append(image);sleeve.append(read,window.DaytoneListen.coverPlay(print.title,()=>window.DaytoneListen.fullAlbum(print)));card.append(sleeve,caption);caption.addEventListener('click',()=>read.click());}
+        else card.append(image,caption);list.append(card);
       }
       section.id=activeRoom==='music'?'music-albums':'';
       if(activeRoom==='music'){section.tabIndex=-1;heading.firstChild.textContent=isZh?'今日专辑 · '+dateLabel:'Albums / '+dateLabel;heading.lastChild.remove();}

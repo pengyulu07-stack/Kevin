@@ -1,0 +1,62 @@
+{
+  "base": "http://127.0.0.1:8766/",
+  "kind": "real-provider/native-browser",
+  "events": [],
+  "requests": [
+    {
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/d5/ff/60d5ffad-4999-c9f0-bf25-e62fd1ebdcf7/mzaf_2851246103395113414.plus.aac.p.m4a",
+      "status": 206,
+      "type": "audio/x-m4p"
+    }
+  ],
+  "related": [
+    "▶ 30sClose To YouLady Gaga · Teufel🎶Recently shared",
+    "▶ 30sHandClapFitz and The Tantrums · Teufel🎶Recently shared",
+    "▶ 30sRainbowKacey Musgraves · Teufel🎶Recently shared",
+    "♫▶ 30srainbowTeufel🎶Recently shared",
+    "▶ 30sViennaBilly Joel · The StrangerApple Music ↗Search SoundCloud ↗",
+    "▶ 30sPiano ManBilly Joel · The Essential Billy JoelApple Music ↗Search SoundCloud ↗",
+    "▶ 30sShe's Always a WomanBilly Joel · The StrangerApple Music ↗Search SoundCloud ↗",
+    "▶ 30sUptown GirlBilly Joel · The Essential Billy JoelApple Music ↗Search SoundCloud ↗",
+    "▶ 30sWe Didn't Start the FireBilly Joel · The Essential Billy JoelApple Music ↗Search SoundCloud ↗"
+  ],
+  "layout": {
+    "button": {
+      "x": 246,
+      "y": 873.046875,
+      "width": 60,
+      "height": 44
+    },
+    "sleeve": {
+      "x": 242,
+      "y": 849.046875,
+      "width": 72,
+      "height": 72
+    },
+    "art": {
+      "x": 242,
+      "y": 849.046875,
+      "width": 72,
+      "height": 72
+    }
+  },
+  "media": [
+    {
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/d5/ff/60d5ffad-4999-c9f0-bf25-e62fd1ebdcf7/mzaf_2851246103395113414.plus.aac.p.m4a",
+      "time": 0,
+      "duration": null,
+      "paused": false,
+      "ready": 0,
+      "network": 2,
+      "error": null
+    }
+  ],
+  "dock": "NOW PLAYING / AILLEURS\nWe Didn't Start the Fire · 30-second preview\nBilly Joel\nOpen on Apple Music ↗\n×\n\nLoading preview…",
+  "progress": [
+    {
+      "time": 0,
+      "paused": false,
+      "ready": 4
+    }
+  ]
+}

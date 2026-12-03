@@ -1,0 +1,88 @@
+{
+  "base": "http://127.0.0.1:8766/",
+  "kind": "real-browser interaction; no provider playback assertion",
+  "checks": [
+    {
+      "check": "overlay-inside/no-layout-shift/keyboard",
+      "before": {
+        "x": 242,
+        "y": 839.265625,
+        "width": 956,
+        "height": 93
+      },
+      "after": {
+        "x": 242,
+        "y": 839.265625,
+        "width": 956,
+        "height": 93
+      },
+      "boxes": {
+        "cover": {
+          "x": 242,
+          "y": 849.265625,
+          "w": 72,
+          "h": 72
+        },
+        "button": {
+          "x": 246,
+          "y": 873.265625,
+          "w": 60,
+          "h": 44
+        }
+      },
+      "hidden": {
+        "opacity": "0",
+        "pointer": "none"
+      }
+    },
+    {
+      "check": "controlled network failure never starts YouTube",
+      "state": "unsupported"
+    },
+    {
+      "check": "compact/move/resize/expanded/dock",
+      "r1": {
+        "x": 1064,
+        "y": 16,
+        "width": 360,
+        "height": 231.796875
+      },
+      "r2": {
+        "x": 1052,
+        "y": 16,
+        "width": 360,
+        "height": 231.796875
+      },
+      "r3": {
+        "x": 1052,
+        "y": 16,
+        "width": 372,
+        "height": 231.796875
+      },
+      "expanded": {
+        "x": 584,
+        "y": 16,
+        "width": 840,
+        "height": 212.296875
+      }
+    },
+    {
+      "check": "cover outside overlay opens correct album without media"
+    },
+    {
+      "check": "Today album cover explicit YouTube uses 16-track album without opening details",
+      "tracks": 16
+    },
+    {
+      "check": "390px player inside viewport",
+      "rect": {
+        "x": 22,
+        "y": 16,
+        "width": 360,
+        "height": 572.875
+      }
+    }
+  ],
+  "console": [],
+  "pass": true
+}

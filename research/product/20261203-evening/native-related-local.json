@@ -1,0 +1,64 @@
+{
+  "kind": "actual native in-app browser; local app against real remote media",
+  "tested_on": "2026-12-03",
+  "base": "http://127.0.0.1:8766/",
+  "provider": "Apple iTunes preview CDN",
+  "not_a_mock": true,
+  "observations": [
+    {
+      "title": "Piano Man",
+      "album": "The Essential Billy Joel",
+      "duration": 30.019002,
+      "current_time": 6.789412,
+      "paused": false,
+      "ready_state": 3
+    },
+    {
+      "title": "Uptown Girl",
+      "album": "The Essential Billy Joel",
+      "duration": 30.019002,
+      "current_time": 2.666114,
+      "paused": false,
+      "ready_state": 2
+    },
+    {
+      "title": "She's Always a Woman",
+      "album": "The Stranger",
+      "duration": 30.019002,
+      "current_time": 3.513608,
+      "paused": false,
+      "ready_state": 2
+    },
+    {
+      "title": "We Didn't Start the Fire",
+      "album": "The Essential Billy Joel",
+      "duration": 30.019002,
+      "current_time": 6.276877,
+      "paused": false,
+      "ready_state": 2,
+      "explicit_same_resource_retry": true
+    }
+  ],
+  "failures": [
+    {
+      "title": "We Didn't Start the Fire",
+      "first_attempt": "time0/durationNaN/ready0 then visible timeout; no YouTube",
+      "later": "same resource retried explicitly, progressed6.276877s then buffering6.33322s; reliable uninterrupted playback not passed"
+    },
+    {
+      "transport": "curl same source",
+      "status": 206,
+      "read_bytes": 14721,
+      "requested_bytes": 65536,
+      "deadline_seconds": 25,
+      "outcome": "partial transfer timeout"
+    }
+  ],
+  "youtube_frames_during_preview": 0,
+  "scope_limitations": [
+    "Observed actual start/progress, not uninterrupted30s for each track",
+    "Full thirty-case/save/relogin/cross-user video acceptance unfinished",
+    "Earlier code terminal timeout allowed late metadata to reveal controls; latest guard cancels resource and rejects late state; final regression separate"
+  ],
+  "media_stopped_after_test": true
+}

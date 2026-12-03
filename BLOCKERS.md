@@ -85,3 +85,7 @@ Native beaf0bb actual45.11→51.07→64.24s acrossDetailsclose/Today proves this
 
 ### Latest native recovery acceptance
 3465eb9 actualhcodepassedzeroiframesbeforechoiceandnative6.16safterexplicitclick,withrealproviderresultsincludinganunlabelledcandidate. Thisresolvesunrequestedreplacementautoplayinthesaved-failurerecoveryflow. Correctalbumversionverification,composersave/refresh/relogin/cross-user,30casecoverageandfullplayercontrolsremainopen.
+
+## 3 December evening
+Apple Fire original resource showed partial CDN transfer and native buffering under current network. Three other screenshot tracks and same-resource Fire retry produced genuine progress, but uninterrupted30s is not passed. UI must show loading/permission/error/timeout and cancel terminal failures; do not call resource merely unavailable by region without evidence. Browser connection initially timed out; later restored native IAB and actual tests completed. Guest album general search is signin-required by existing service, not treated as a paid/key-configuration issue. No secrets changed.
+Player width/move/view implemented locally; arbitrary-height resizing, sophisticated artwork/photo player, short-landscape and broad device/native regression not fullyaccepted. All original30case/video persistence/identity and large research/theme targets remain unfinished. Reference image files partly truncated; excluded, not repaired with permissive decoding.

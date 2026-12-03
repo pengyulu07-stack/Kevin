@@ -91,3 +91,6 @@ Provider results vary, including candidates with no version labels. After a fail
 
 ###3465eb9 final recovery proof
 OfficialPages47082833293success. Realproviderrequestandexplicitcandidateclickpassednativeplayback6.16s;beforeclick0iframes. Originalshareunchanged,playerstoppedaftertests. Currentproofdoesnotclaimtheunverifiedalbumrecordingidentityorfullprojectcompletion.
+
+## 2026-12-03 evening — pending production verification
+Fixed Related cover overlay in image footprint, keyboard/touch semantics and non-intercepting hidden actions. Added independent Today cover YouTube shortcuts while cover reads; album shortcut resolves storedrelease tracks rather than treating wholealbumvideo as everytrack. Audio controller now exposes progress/blocked/error/timeout and same-resource retry, cancelling obsolete media. Same connected dock supports docked/compact/expanded, keyboard/pointermove and widthresize with viewportclamp. Original media ownership retained. Added6source-backed product observations/2partialmusicobjects;7unique printinteriors; corrected unrelated oldCircular evidence; acquired1item-levelCC0artistphoto. No global artdirection or qualifiedtheme declared.

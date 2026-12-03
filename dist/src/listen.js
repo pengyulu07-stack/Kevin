@@ -39,8 +39,30 @@
   dock.innerHTML='<div class="player-dock-head"><div><small>NOW PLAYING / AILLEURS</small><strong id="player-dock-title"></strong><span id="player-dock-artist"></span></div><div class="player-dock-actions"><span id="player-dock-position" hidden></span><button type="button" id="player-dock-previous" hidden aria-label="Previous song">⏮</button><button type="button" id="player-dock-next" hidden aria-label="Next song">⏭</button><button type="button" id="player-dock-details">Details</button><a id="player-dock-source" target="_blank" rel="noopener noreferrer">Original ↗</a><button type="button" id="player-dock-close" aria-label="Stop and close player">×</button></div></div><div id="player-dock-content"></div>';
   layer.append(dock);
   const dockContent=dock.querySelector('#player-dock-content');
-  let queue=null,playbackGeneration=0,currentSong=null,dockPlayback=null;
+  const windowTools=document.createElement('div');windowTools.className='player-window-tools';
+  windowTools.innerHTML='<label>View <select aria-label="Player view"><option value="docked">Docked</option><option value="compact">Compact</option><option value="expanded">Expanded</option></select></label><button type="button" class="outline-button" aria-label="Move player; use arrow keys or drag">Move</button><button type="button" class="outline-button" aria-label="Resize player width; use arrow keys or drag">Resize</button>';
+  dock.querySelector('.player-dock-head').after(windowTools);
+  const viewSelect=windowTools.querySelector('select'),[moveHandle,resizeHandle]=windowTools.querySelectorAll('button');
+  let floating=false,drag=null;
+  function keepInView(){if(!floating)return;const rect=dock.getBoundingClientRect();dock.style.setProperty('--player-left',Math.max(8,Math.min(rect.left,innerWidth-rect.width-8))+'px');dock.style.setProperty('--player-top',Math.max(8,Math.min(rect.top,innerHeight-Math.min(rect.height,innerHeight-16)-8))+'px');}
+  function setView(value){dock.dataset.view=value;floating=value!=='docked';dock.classList.toggle('player-floating',floating);
+    if(!floating){for(const key of ['--player-left','--player-top','--player-width'])dock.style.removeProperty(key);}
+    else{const width=Math.min(innerWidth-16,value==='expanded'?840:360);dock.style.setProperty('--player-width',width+'px');dock.style.setProperty('--player-left',Math.max(8,innerWidth-width-16)+'px');dock.style.setProperty('--player-top','16px');keepInView();}
+    viewSelect.value=value;moveHandle.disabled=!floating;resizeHandle.disabled=!floating;}
+  viewSelect.addEventListener('change',()=>setView(viewSelect.value));setView('docked');
+  function moveBy(dx,dy){const r=dock.getBoundingClientRect();dock.style.setProperty('--player-left',r.left+dx+'px');dock.style.setProperty('--player-top',r.top+dy+'px');keepInView();}
+  function resizeBy(dx){const r=dock.getBoundingClientRect(),minimum=Math.min(innerWidth-16,348);dock.style.setProperty('--player-width',Math.min(innerWidth-16,Math.max(minimum,r.width+dx))+'px');keepInView();}
+  for(const [handle,mode]of [[moveHandle,'move'],[resizeHandle,'resize']]){
+    handle.addEventListener('pointerdown',event=>{if(!floating||event.button!==0)return;drag={mode,x:event.clientX,y:event.clientY};handle.setPointerCapture(event.pointerId);event.preventDefault();});
+    handle.addEventListener('pointermove',event=>{if(!drag||drag.mode!==mode)return;const dx=event.clientX-drag.x,dy=event.clientY-drag.y;drag.x=event.clientX;drag.y=event.clientY;if(mode==='move')moveBy(dx,dy);else resizeBy(dx);});
+    for(const name of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(name,()=>{drag=null;});
+    handle.addEventListener('keydown',event=>{if(!floating||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;event.preventDefault();const d=event.shiftKey?32:12,dx=event.key==='ArrowLeft'?-d:event.key==='ArrowRight'?d:0,dy=event.key==='ArrowUp'?-d:event.key==='ArrowDown'?d:0;if(mode==='move')moveBy(dx,dy);else resizeBy(dx||dy);});
+  }
+  window.addEventListener('resize',()=>{if(floating){const r=dock.getBoundingClientRect();dock.style.setProperty('--player-width',Math.min(r.width,innerWidth-16)+'px');keepInView();}});
+  new ResizeObserver(keepInView).observe(dock);
+  let queue=null,playbackGeneration=0,currentSong=null,dockPlayback=null,audioCleanup=null;
   function clearDockMedia(){
+    audioCleanup?.();audioCleanup=null;
     const previous=dockPlayback;dockPlayback=null;
     try{previous?.destroy();}
     finally{dockContent.querySelectorAll('audio').forEach(audio=>audio.pause());dockContent.replaceChildren();}
@@ -199,6 +221,7 @@
     }).catch(()=>{});
   }
   function openDock(song,player){
+    window.AilleursMusicPlayback?.pauseAll?.();
     currentSong=song;dock.querySelector('#player-dock-details').hidden=!(song.print||song.id);
     clearDockMedia();
     dock.querySelector('#player-dock-title').textContent=(song.title||'')+(song.previewUrl?' · '+tr('30 秒试听','30-second preview'):'');
@@ -214,8 +237,43 @@
       const status=node('p','player-dock-status','Opening '+platform(song.source_url)+'…');dockContent.append(status,player);
       const timer=setTimeout(()=>{if(status.isConnected)status.textContent='Still loading? Use the original link above.';},6000);
       player.addEventListener('load',()=>{clearTimeout(timer);status.remove();onSoundCloudFinish(player,song);},{once:true});
-    }else{dockContent.append(player);if(player.tagName==='AUDIO'){player.addEventListener('error',()=>{if(!player.isConnected)return;const note=node('p','listen-note',tr('试听无法载入；没有自动切换 YouTube。','Preview could not load; YouTube was not started.'));note.setAttribute('role','status');dockContent.append(note);},{once:true});player.addEventListener('ended',()=>{if(queue)advance(1);},{once:true});void player.play().catch(()=>{});}}
+    }else{dockContent.append(player);if(player.tagName==='AUDIO')watchAudio(player,song);}
     dock.hidden=false;syncReaderLayer();document.body.classList.add('player-dock-open');if(dialog.open)dialog.close();
+  }
+  function watchAudio(audio,song){
+    // Do not leave an indefinite native 0:00 / 0:00 control on a failed request.
+    // Metadata, actual progress, permission rejection and resource failure are
+    // distinct states. A retry repeats this exact resource, never a new version.
+    const status=node('p','listen-audio-status',tr('正在载入 Apple 30 秒试听…','Loading Apple 30-second preview…'));
+    const action=node('button','outline-button listen-audio-retry');action.type='button';action.hidden=true;
+    status.setAttribute('role','status');dockContent.append(status,action);
+    audio.preload='metadata';audio.controls=false;audio.hidden=true;
+    let disposed=false,failed=false,timer,lastTime=0,progressed=false;
+    const listeners=[],active=()=>!disposed&&!failed&&audio.isConnected;
+    const on=(type,fn)=>{audio.addEventListener(type,fn);listeners.push([type,fn]);};
+    function state(value,message){if(!active())return;dock.dataset.audioState=value;if(message!=null)status.textContent=message;
+      window.dispatchEvent(new CustomEvent('ailleurs:preview-state',{detail:{title:song.title,artist:song.artist,state:value}}));}
+    function arm(){clearTimeout(timer);timer=setTimeout(()=>fail('timeout'),12000);}
+    function fail(reason){if(!active())return;clearTimeout(timer);audio.pause();audio.hidden=true;audio.controls=false;
+      const messages={timeout:tr('试听资源没有及时响应。可重试同一版本，或在 Apple Music 打开。','The preview did not respond in time. Retry this version or open Apple Music.'),network:tr('试听音频网络请求失败。','The preview audio request failed.'),decode:tr('浏览器无法解码这段试听音频。','This browser could not decode the preview audio.'),unsupported:tr('试听资源不可用，或浏览器不支持其格式。','The preview resource is unavailable or its format is unsupported.')};
+      state(reason,messages[reason]||tr('试听无法载入。','The preview could not load.'));failed=true;audio.removeAttribute('src');audio.load();action.textContent=tr('重试此试听','Retry this preview');action.hidden=false;action.onclick=()=>open({...song,playback_mode:'preview'});
+    }
+    function metadata(){if(!active()||!Number.isFinite(audio.duration)||audio.duration<=0)return;audio.hidden=false;audio.controls=true;}
+    function attempt(){if(!active())return;action.hidden=true;state('loading',tr('正在载入试听…','Loading preview…'));arm();void audio.play().catch(error=>{
+      if(!active()||error.name==='AbortError')return;
+      if(error.name==='NotAllowedError'){clearTimeout(timer);metadata();state('blocked',tr('浏览器需要你再次点击播放。','Your browser needs another click to start playback.'));action.textContent=tr('开始试听 · 30s','Start preview · 30s');action.hidden=false;action.onclick=attempt;}
+      else fail(audio.error?.code===3?'decode':audio.error?.code===4?'unsupported':'network');
+    });}
+    on('loadedmetadata',metadata);on('durationchange',metadata);
+    on('timeupdate',()=>{if(!active())return;metadata();if(audio.currentTime>lastTime+.05){progressed=true;clearTimeout(timer);action.hidden=true;state('playing',tr('30 秒试听 · iTunes 提供','30-second preview · courtesy of iTunes'));}lastTime=audio.currentTime;});
+    on('waiting',()=>{if(progressed){state('buffering',tr('试听正在缓冲…','Buffering preview…'));arm();}});
+    on('playing',()=>{metadata();if(progressed)clearTimeout(timer);});
+    on('play',()=>{if(active())arm();});
+    on('pause',()=>{if(active()&&!audio.ended){clearTimeout(timer);state('paused',tr('试听已暂停','Preview paused'));}});
+    on('ended',()=>{clearTimeout(timer);state('ended',tr('试听结束 · 在 Apple Music 收听完整歌曲','Preview ended · hear the full song on Apple Music'));if(queue)advance(1);});
+    on('error',()=>fail(audio.error?.code===3?'decode':audio.error?.code===4?'unsupported':'network'));
+    audioCleanup=()=>{disposed=true;clearTimeout(timer);for(const [type,fn]of listeners)audio.removeEventListener(type,fn);audio.pause();audio.removeAttribute('src');audio.load();};
+    attempt();
   }
   function attachPlayer(player,label,sourceUrl){
     if(player.tagName!=='IFRAME'){body.append(player);return;}
@@ -270,6 +328,21 @@
     openDock(song,unavailable);
   }
   function fullVideo(song,options={}){return open({...song,playback_mode:'video'},false,options);}
+  async function fullAlbum(print){
+    const request=++playbackGeneration;queue=null;
+    const checking=node('p','listen-note',tr('正在读取这张专辑的曲目…','Loading this album’s tracks…'));
+    openDock({...print,source_url:print.source},checking);
+    const albumId=String(print.source||'').match(/\/(\d+)(?:[?/#]|$)/)?.[1];
+    const album=albumId?await window.AilleursCatalog?.album(albumId):null;
+    if(request!==playbackGeneration)return;
+    if(!album?.tracks?.length){checking.textContent=tr('无法读取这个发行版本的曲目。请打开作品详情核对版本。','The track list for this edition is unavailable. Open its details to check the release.');return;}
+    return fullVideo({title:album.title,artist:album.artist,album:album.title,source_url:album.source,share_type:'album',tracks:album.tracks,print},{continuous:true});
+  }
+  function coverPlay(title,play){
+    const button=node('button','cover-play-action');button.type='button';button.setAttribute('aria-label','Play on YouTube: '+title);button.title='Play on YouTube';
+    const icon=node('span','','▶');icon.setAttribute('aria-hidden','true');button.append(icon,node('small','','YouTube'));
+    button.addEventListener('click',event=>{event.stopPropagation();play();});return button;
+  }
   function openSource(song){const player=playerFor(song?.source_url);if(!player)return false;queue=null;++playbackGeneration;openDock(song,player);return true;}
   function openVideo(song){
     const source=song?.video_url||song?.source_url;
@@ -281,5 +354,5 @@
   // Kept for older reading callers. Reparenting live media is never allowed.
   const attachTo=()=>{};
   new ResizeObserver(()=>document.documentElement.style.setProperty('--music-dock-height',dock.hidden?'0px':dock.getBoundingClientRect().height+'px')).observe(dock);
-  window.DaytoneListen={attachTo,presentReader,open,fullVideo,openVideo,openSource,playQueue,videoSearchUrl,videoSearchLink,preferredPlatform,setPreferredPlatform,preferredSearchLink,musicServiceLinks,canPlayHere,actionLabel};
+  window.DaytoneListen={attachTo,presentReader,open,fullVideo,fullAlbum,coverPlay,openVideo,openSource,playQueue,videoSearchUrl,videoSearchLink,preferredPlatform,setPreferredPlatform,preferredSearchLink,musicServiceLinks,canPlayHere,actionLabel};
 })();

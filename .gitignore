@@ -7,4 +7,5 @@ dist/
 # Copyrighted case studies and private browser evidence remain local.
 research/visual/**/local-only/
 research/editorial/local-only/
+research/editorial/**/local-only/
 research/product/**/*.jpg

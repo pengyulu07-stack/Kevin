@@ -1,0 +1,9 @@
+# Interior sequence review — 3 December evening
+
+Primary case explanations actually read: Pentagram Circular22, paragraphs from Typographic Circle history through production/collaboration and credits; Zak Group Fact issue6 entire short designer note. Original source image files were loaded and viewed; selected valid images were examined in a 900px-wide contact-sheet cell, not article-body reading. No claim to full magazine reading or consecutive printed-page sequence.
+
+Circular intake18 filenames does not equal18 cases: 01/02/04/05/06/15/16 are covers or package views;08/09 repeat one spread;11/12/13 repeat contents/detail;14 is jacket/opening display;03/07/17/18 are truncated files and excluded. New valid interior10 is independent. Existing overprint record was corrected to actual08; old evidence screenshot did not establish its original claim. Contents remains one case. No inflated count.
+
+Fact13 is six covers, excluded;22 in this intake is truncated and already independently recorded from the previous valid original, excluded from new count. New14/15/16/18/20/21 provide six distinct layouts: navigational image map, sparse text/drawing, opposed quote/context, object atlas, portrait/reading pair and distributed place-led text. Contrast these roles instead of turning every page into a collage. The original site summary links the issue to art/music contributors but does not explain every placement; transfer rationales are ours.
+
+None of these protected illustrations/photos is a reusable product asset. The diagrams and print color cannot bypass accessibility checks. Applied UI changes in this batch rely on actual product interaction sources instead; magazine composition remains research pending formal same-content comparison. Original500 corpus gains7 unique cases, not number of files.
