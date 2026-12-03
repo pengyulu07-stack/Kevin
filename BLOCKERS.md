@@ -58,3 +58,6 @@ Existing Following code already has liked-artist/genre/word and peer co-like heu
 
 ## 3 December scope / remaining validation
 Authenticated new general-video lookup/DB/cross-account checks remain outside this guest local UI batch; visible sign-in requirement is not a passed playback test. Original30-case matrix remains incomplete. No claim that background assets, all Library filters, uploads or contribution permissions received full regression. New body/detail changes require final public loaded-artifact and user-path checks. Two publications reached10-case material gate; full transfer/aesthetic user trials and all50-publication coverage remain open. Original design/content/visual quantities remain unmet. Met old search410 has an official migration explanation; a live v1.1 request passed200, but no new provider interface added. Academic PDF full25 pages downloaded, selected sections read; no whole-paper or third-party figure reuse claim.
+
+### Production failure supersedes earlier guest limit
+Public authenticated browser became available: Mysterons real candidates retrieved, but wrong performance candidate auto-selected. This is a failure, not acceptance. Client version-cue and close lifecycle fixes implemented; post-fix native verification pending. Server matching/ranking and the30-case/save/reload/cross-user matrix still need fuller validation.

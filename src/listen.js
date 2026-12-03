@@ -10,9 +10,14 @@
   dock.innerHTML='<div class="player-dock-head"><div><small>NOW PLAYING / AILLEURS</small><strong id="player-dock-title"></strong><span id="player-dock-artist"></span></div><div class="player-dock-actions"><span id="player-dock-position" hidden></span><button type="button" id="player-dock-previous" hidden aria-label="Previous song">⏮</button><button type="button" id="player-dock-next" hidden aria-label="Next song">⏭</button><button type="button" id="player-dock-details">Details</button><a id="player-dock-source" target="_blank" rel="noopener noreferrer">Original ↗</a><button type="button" id="player-dock-close" aria-label="Stop and close player">×</button></div></div><div id="player-dock-content"></div>';
   document.body.append(dock);
   const dockContent=dock.querySelector('#player-dock-content');
-  let queue=null,playbackGeneration=0,currentSong=null;
+  let queue=null,playbackGeneration=0,currentSong=null,dockPlayback=null;
+  function clearDockMedia(){
+    const previous=dockPlayback;dockPlayback=null;
+    try{previous?.destroy();}
+    finally{dockContent.querySelectorAll('audio').forEach(audio=>audio.pause());dockContent.replaceChildren();}
+  }
   dock.querySelector('#player-dock-details').addEventListener('click',()=>{if(currentSong?.print)window.AilleursEditorial?.open(currentSong.print,'music');else if(currentSong)window.DaytoneCommunity?.openMusicDiscussion(currentSong);});
-  dock.querySelector('#player-dock-close').addEventListener('click',()=>{playbackGeneration++;queue=null;dockContent.querySelectorAll('audio').forEach(audio=>audio.pause());dockContent.replaceChildren();dock.hidden=true;document.body.classList.remove('player-dock-open');});
+  dock.querySelector('#player-dock-close').addEventListener('click',event=>{event.stopPropagation();playbackGeneration++;queue=null;currentSong=null;try{clearDockMedia();}finally{dock.hidden=true;document.body.classList.remove('player-dock-open');}});
   dock.querySelector('#player-dock-previous').addEventListener('click',()=>advance(-1));
   dock.querySelector('#player-dock-next').addEventListener('click',()=>advance(1));
   const node=(tag,className,value)=>{const item=document.createElement(tag);item.className=className;if(value!=null)item.textContent=value;return item;};
@@ -166,7 +171,7 @@
   }
   function openDock(song,player){
     currentSong=song;dock.querySelector('#player-dock-details').hidden=!(song.print||song.id);
-    dockContent.querySelectorAll('audio').forEach(audio=>audio.pause());dockContent.replaceChildren();
+    clearDockMedia();
     dock.querySelector('#player-dock-title').textContent=(song.title||'')+(song.previewUrl?' · '+tr('30 秒试听','30-second preview'):'');
     dock.querySelector('#player-dock-artist').textContent=song.artist||'';
     const link=dock.querySelector('#player-dock-source');link.hidden=!song.source_url;if(song.source_url){link.href=song.source_url;link.textContent='Open on '+platform(song.source_url)+' ↗';}
@@ -209,7 +214,7 @@
       const area=node('div','music-auto-listen');
       openDock({...song,previewUrl:''},area);dock.classList.add('video');
       const work=song.video_url?{id:song.id,title:song.title,artist:song.artist,video_url:song.video_url,source_url:song.source_url}:song;
-      window.AilleursMusicPlayback.mount(area,work,{autoplay:true,continuous:Boolean(fromQueue),onEnded(){if(playbackRequest===playbackGeneration&&queue)advance(1);}});
+      dockPlayback=window.AilleursMusicPlayback.mount(area,work,{autoplay:true,continuous:Boolean(fromQueue),onEnded(){if(playbackRequest===playbackGeneration&&queue)advance(1);}});
       return;
     }
     if(song.previewUrl){

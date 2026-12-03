@@ -30,6 +30,8 @@ for(const label of ['Live','現場','en vivo','ao vivo','ライブ','라이브',
 assert.equal(api.versionFit({title:'Recording (Live)'},{title:'Recording studio'}).canAutoSelect,false);
 assert.equal(api.versionFit({title:'Recording (Live)'},{title:'Recording 現場'}).canAutoSelect,true);
 assert.equal(api.versionFit({title:'Recording (國語版)'},{title:'Recording Mandarin'}).canAutoSelect,true);
+assert.equal(api.versionFit({title:'Mysterons'},{title:'Mysterons - Portishead Roseland NYC (proper audio)'}).canAutoSelect,false,'observed production failure: venue-labelled performance must not silently replace the album recording');
+assert.equal(api.versionFit({title:'Mysterons'},{title:'Mysterons'}).canAutoSelect,true);
 const host=new Element('section'),queue=api.mount(host,work,{continuous:true});
 assert.equal(searches.length,0,'reading an album must not prefetch every track');
 await queue.play(0);assert.equal(searches.length,1);assert.equal(searches[0].kind,'song');

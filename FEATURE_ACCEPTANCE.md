@@ -52,3 +52,11 @@ New deliverables remain required: VISUAL_DESIGN_RESEARCH.md, VISUAL_THEME_REGIST
 | TAX-01 | Real fine-grained multi-axis cultural classification | local_tested (catalog subset) |2228 official IDs/names,2 lexical enrichments/76 aliases/7 sourced edges; other facets/cultural histories incomplete. No actual browser search acceptance |
 | REC-01 | Scale-appropriate future recommendation research/interfaces | research | actual methods/limits/dated sources, consent/domain isolation/explanation/clear/off/diversity; no premature tracking/model |
 | PHOTO-01 | Real content-related image roles and reading rhythm | research | source/author/item rights, varied composition and responsive/cropping/task evidence; no unrelated stock or fake documentary images |
+
+## 3 December — cumulative verified inventory, not completion by tooling
+- Original design objects4 partially studied /120;0 complete ten-dimension object reviews.120 full reviews remain;116 not yet admitted.
+- Original design evidence13 traceable records /1200;1187 further records needed. Schema/link gate passed; record admission is not complete design-to-production/user acceptance.
+- Content sources13 reviewed within stated scope /120:film2,music5,books4,art2;107 remain. One additional AIC source is rights_pending and excluded. Reviewed source entry does not mean provider intake is fully integrated.
+- Publications56 discovery leads,3 actually have interior observations;2 reach10-case material threshold.23 eligible unique interior cases (Emigre11,Citizen10,Circular2);one separate advertisement excluded.48 publications still below10;distribution-aware minimum478 further cases required (the11th Emigre case cannot cover another publication).0 publications fully accepted through all transfer/user-aesthetic checks.
+- Visual plans:5 provisional families;0 qualified full plans /1000.1000 remain; no multiplied parameters counted.
+- New physical asset intake:4 distinct exact-ID CC0 images downloaded and viewed;one applied to Library,three accumulated for relevant contexts. This is not a general photography/materials library completion.

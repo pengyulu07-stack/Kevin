@@ -31,7 +31,7 @@
   };
   const errorMessage=reason=>tr(...(messages[reason]||messages.provider_unavailable));
   // These are observable title labels, not inferred acoustic properties.
-  const versionCues={live:/\blive\b|现场|現場|演唱会|演唱會|\ben vivo\b|\bao vivo\b|ライブ|라이브/i,cover:/\bcover\b|翻唱|カバー|커버/i,remix:/\bremix\b|混音/i,karaoke:/\bkaraoke\b|伴奏|卡拉/i,instrumental:/\binstrumental\b|纯音乐|純音樂|インスト/i,remaster:/\bremaster(?:ed)?\b|重制|重製|再版/i,mandarin:/国语|國語|普通话|普通話|\bmandarin\b/i,cantonese:/粤语|粵語|广东话|廣東話|\bcantonese\b/i};
+  const versionCues={live:/\blive\b|现场|現場|演唱会|演唱會|\ben vivo\b|\bao vivo\b|ライブ|라이브/i,performance:/\broseland(?:\s+nyc)?\b|\bin\s+concert\b|\bmtv\s+unplugged\b|\btiny\s+desk\b|\b(?:kexp|kcrw|bbc)\s+(?:live|session)s?\b/i,cover:/\bcover\b|翻唱|カバー|커버/i,remix:/\bremix\b|混音/i,karaoke:/\bkaraoke\b|伴奏|卡拉/i,instrumental:/\binstrumental\b|纯音乐|純音樂|インスト/i,remaster:/\bremaster(?:ed)?\b|重制|重製|再版/i,mandarin:/国语|國語|普通话|普通話|\bmandarin\b/i,cantonese:/粤语|粵語|广东话|廣東話|\bcantonese\b/i};
   function versionFit(track,video){
     const requested=text(track.title),candidate=text(video.title||video.name);
     const requestedLabels=Object.keys(versionCues).filter(key=>versionCues[key].test(requested));
