@@ -65,3 +65,5 @@ Fixed Library30s and PreviewAll to explicit preview mode; added independent YouT
 
 ### Follow-up from actual production failures
 Release2d16bf26 deployed successfully (Pages47039624746);8 critical public files byte-matched. Actual authenticated Mysterons test exposed RoselandNYC auto-selection and incomplete dock closing. Added observable performance-label gate, explicit dock-controller lifetime/close cleanup, and a regression assertion for the observed candidate title. Relevant mocked checks/allJS syntax passed; follow-up release/native test pending.
+
+Follow-up UI diagnosis: oversized fixed video dock placed close control above phone viewport. Bound dock height and keep header outside content scroll, with44px close. Visible version-gated Topic candidate exposed native embed denial and correctly did not switch to live recording.

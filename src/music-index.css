@@ -144,3 +144,12 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 #explore-screen .library-tabs{margin-bottom:0}
 .library-selection .music-recordings{padding-top:8px}
 .recording-actions .recording-youtube{background:transparent;border:0;border-radius:0}
+/* Candidate lists must not push a fixed dock's close control above the viewport. */
+#daytone-player-dock.video{display:flex;flex-direction:column;max-height:min(82dvh,720px);box-sizing:border-box}
+#daytone-player-dock.video .player-dock-head{position:relative;display:block;flex:none;padding:0 50px 10px 0}
+#daytone-player-dock.video .player-dock-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
+#daytone-player-dock.video #player-dock-close{position:absolute;top:0;right:0;min-width:44px;min-height:44px;padding:8px}
+#daytone-player-dock.video #player-dock-content{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:2px}
+#daytone-player-dock.video .music-auto-listen>h3{display:none}
+#daytone-player-dock.video .music-playback-candidate{display:grid;gap:4px;font-size:.875rem;line-height:1.4;padding:10px}
+#daytone-player-dock.video .music-playback-candidate small{display:block;font-weight:400}
