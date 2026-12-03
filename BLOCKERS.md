@@ -61,3 +61,6 @@ Authenticated new general-video lookup/DB/cross-account checks remain outside th
 
 ### Production failure supersedes earlier guest limit
 Public authenticated browser became available: Mysterons real candidates retrieved, but wrong performance candidate auto-selected. This is a failure, not acceptance. Client version-cue and close lifecycle fixes implemented; post-fix native verification pending. Server matching/ranking and the30-case/save/reload/cross-user matrix still need fuller validation.
+
+### Resolved / still open after final public test
+The clipped close control is now resolved in a real390px production test (hidden dock/zeroiframes). Named-performance auto-selection now gated; supplemental real search/native playback passed for SgrCL7ytEpM. Exact third-party recording identity remains unverified; Topic embed denial is a real provider failure. No full YouTube or30-case acceptance. No new credential,permission or billing action required. Full aesthetic/participant comparisons and original research totals remain open.

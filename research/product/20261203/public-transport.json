@@ -1,0 +1,50 @@
+[
+  {
+    "path": "index.html",
+    "bytes": 28990,
+    "passed": true,
+    "sha": "a017fac0a56f5d4121ba359fd62fb6f8487959ce"
+  },
+  {
+    "path": "src/music-catalog.js",
+    "bytes": 7312,
+    "passed": true,
+    "sha": "17d446191b79a9db62680767d6bdcde13ebf8ca4"
+  },
+  {
+    "path": "src/editorial-detail.js",
+    "bytes": 47434,
+    "passed": true,
+    "sha": "3d19e9b52a9eb45162adc4b4f5bc3f8fa392de41"
+  },
+  {
+    "path": "src/music-index.css",
+    "bytes": 14643,
+    "passed": true,
+    "sha": "b52273b155d6ea93b0ef0521877b20048f68a5dd"
+  },
+  {
+    "path": "visual-assets/met-824354.webp",
+    "bytes": 155084,
+    "passed": true,
+    "sha": "64e14cf2e1c73d9e85d60a0a88e089ebfc9209a4"
+  },
+  {
+    "path": "visual-assets/met-436535.webp",
+    "bytes": 120254,
+    "passed": true,
+    "sha": "657af8ce787c2cc78e26f2decdd291d0fe0bbcef"
+  },
+  {
+    "path": "visual-assets/met-824468.webp",
+    "bytes": 111588,
+    "passed": true,
+    "sha": "772bb83114b65d73a1b40f8d1929e69710300bfc"
+  },
+  {
+    "path": "visual-assets/met-367779.webp",
+    "bytes": 111916,
+    "passed": true,
+    "sha": "ede2dd8fa6527ff8a606ee1c8d4742aea2eeb569"
+  }
+]

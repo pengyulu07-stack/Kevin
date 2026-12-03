@@ -1,0 +1,77 @@
+{
+  "local": {
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "library_overflow": false,
+    "work_dialog_width": 390,
+    "work_dialog_scroll_width": 390,
+    "apple_preview": {
+      "title": "Hunter",
+      "time": 4.905205,
+      "duration": 30.003991,
+      "readyState": 4,
+      "paused": false,
+      "youtube_iframes": 0
+    },
+    "enlarge_escape_focus_restored": true,
+    "comment_focused_textarea": true,
+    "today_calendar": true,
+    "today_albums": 6
+  },
+  "first_public": {
+    "commit": "2d16bf26e596dffa7bc7915427184872b9bfd4c0",
+    "loaded_versions": "20261203a",
+    "asset_loaded": true,
+    "general_youtube": {
+      "query": "Mysterons Portishead",
+      "candidates": 3,
+      "first_video": "wdF3uOX_J3g",
+      "first_title": "Mysterons - Portishead Roseland NYC (proper audio)",
+      "outcome": "wrong_version_native_play_started",
+      "close_outcome": "iframe_remained"
+    }
+  },
+  "post_fix": {
+    "version": "20261203b",
+    "automatic_choice": "slDNOtOQ8oA",
+    "candidate_title": "Mysterons",
+    "candidate_channel": "Portishead - Topic",
+    "performance_candidates_auto_selected": false,
+    "native_outcome": "embed_denied_visible",
+    "silent_fallback": false,
+    "close_before_css_fix": "control clipped above viewport; click ineffective; no JS errors",
+    "css_fix": "bounded82dvh scrolling dock; retest pending"
+  },
+  "post_css": {
+    "commit": "d7e7c894560ead5d6558e0e71cbd550f1141d0cc",
+    "css": "20261203c",
+    "viewport": [
+      390,
+      844
+    ],
+    "dock_height": 692.078125,
+    "close_top": 164.921875,
+    "close_bottom": 209.921875,
+    "close_height": 45,
+    "content_overflow": "auto",
+    "dock_hidden_after_close": true,
+    "remaining_dock_iframes": 0,
+    "general_search": {
+      "request_id": "e442aa0c-10b6-4250-a19f-96080cca6d47",
+      "origin": "search",
+      "selected_video": "SgrCL7ytEpM",
+      "selected_title": "Portishead - Mysterons",
+      "channel": "Layne\u00ae",
+      "native_state": "playing",
+      "limitations": "Third-party recording not independently compared; no new DB save/relogin/cross-account test; do not count full version acceptance."
+    }
+  }
+}

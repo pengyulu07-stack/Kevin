@@ -1,0 +1,258 @@
+[
+  {
+    "local": "index.html",
+    "path": "index.html",
+    "binary": false,
+    "bytes": 28990,
+    "characters": 28780,
+    "sha": "a017fac0a56f5d4121ba359fd62fb6f8487959ce"
+  },
+  {
+    "local": "src/music-catalog.js",
+    "path": "src/music-catalog.js",
+    "binary": false,
+    "bytes": 7312,
+    "characters": 7194,
+    "sha": "17d446191b79a9db62680767d6bdcde13ebf8ca4"
+  },
+  {
+    "local": "src/editorial-detail.js",
+    "path": "src/editorial-detail.js",
+    "binary": false,
+    "bytes": 47434,
+    "characters": 43525,
+    "sha": "3d19e9b52a9eb45162adc4b4f5bc3f8fa392de41"
+  },
+  {
+    "local": "src/music-index.css",
+    "path": "src/music-index.css",
+    "binary": false,
+    "bytes": 14643,
+    "characters": 14643,
+    "sha": "b52273b155d6ea93b0ef0521877b20048f68a5dd"
+  },
+  {
+    "local": "AGENTS.md",
+    "path": "AGENTS.md",
+    "binary": false,
+    "bytes": 9594,
+    "characters": 9565,
+    "sha": "518a82dcf4fa946c1624f29852a3b1b29a0304af"
+  },
+  {
+    "local": "DESIGN_EVIDENCE.jsonl",
+    "path": "DESIGN_EVIDENCE.jsonl",
+    "binary": false,
+    "bytes": 14147,
+    "characters": 10145,
+    "sha": "0b3717904059392cbb2cfd1fd944980c98595acc"
+  },
+  {
+    "local": "DESIGN_SOURCE_REGISTRY.csv",
+    "path": "DESIGN_SOURCE_REGISTRY.csv",
+    "binary": false,
+    "bytes": 1802,
+    "characters": 1802,
+    "sha": "fb06a0313f0b0bcbd653ee3b33e91d9b0ea4d3c5"
+  },
+  {
+    "local": "EDITORIAL_EVIDENCE.jsonl",
+    "path": "EDITORIAL_EVIDENCE.jsonl",
+    "binary": false,
+    "bytes": 35702,
+    "characters": 29540,
+    "sha": "c79c21049d656e53a3e1c23c2b57ceca19ca45aa"
+  },
+  {
+    "local": "EDITORIAL_PUBLICATION_REGISTRY.csv",
+    "path": "EDITORIAL_PUBLICATION_REGISTRY.csv",
+    "binary": false,
+    "bytes": 13260,
+    "characters": 9680,
+    "sha": "87b94f9867a31db30f1dfbf9a8f9737d982604db"
+  },
+  {
+    "local": "CONTENT_SOURCE_REGISTRY.csv",
+    "path": "CONTENT_SOURCE_REGISTRY.csv",
+    "binary": false,
+    "bytes": 6576,
+    "characters": 6574,
+    "sha": "b617b235060c82f82be4c7b31981a3bf297c7647"
+  },
+  {
+    "local": "SOURCE_RIGHTS_MATRIX.csv",
+    "path": "SOURCE_RIGHTS_MATRIX.csv",
+    "binary": false,
+    "bytes": 4670,
+    "characters": 4668,
+    "sha": "14cb1fe5a65c9312a9216aff43c8988873b89f05"
+  },
+  {
+    "local": "VISUAL_ASSET_REGISTRY.jsonl",
+    "path": "VISUAL_ASSET_REGISTRY.jsonl",
+    "binary": false,
+    "bytes": 6800,
+    "characters": 6761,
+    "sha": "fcd1daaa3bba1f0e4bf8f2cd1a923533f25aaf46"
+  },
+  {
+    "local": "VISUAL_DESIGN_RESEARCH.md",
+    "path": "VISUAL_DESIGN_RESEARCH.md",
+    "binary": false,
+    "bytes": 14114,
+    "characters": 14072,
+    "sha": "9a5cf42d03940d4872ee5bb288585c3f21ac1d06"
+  },
+  {
+    "local": "EDITORIAL_LAYOUT_RESEARCH.md",
+    "path": "EDITORIAL_LAYOUT_RESEARCH.md",
+    "binary": false,
+    "bytes": 5172,
+    "characters": 5161,
+    "sha": "0c7803ebeca5ce8f9cbeeea0c9bae940303afcaa"
+  },
+  {
+    "local": "DESIGN_DECISIONS.md",
+    "path": "DESIGN_DECISIONS.md",
+    "binary": false,
+    "bytes": 10909,
+    "characters": 10848,
+    "sha": "8f3688a586f659a10c0ecd77b61521690b9f5121"
+  },
+  {
+    "local": "TEST_RESULTS.md",
+    "path": "TEST_RESULTS.md",
+    "binary": false,
+    "bytes": 19597,
+    "characters": 19546,
+    "sha": "a0c9f7ee94c1543f59ce4f20c5582816738db7ea"
+  },
+  {
+    "local": "BLOCKERS.md",
+    "path": "BLOCKERS.md",
+    "binary": false,
+    "bytes": 8980,
+    "characters": 8966,
+    "sha": "1a35da127f801e2ab063a12771d89045719b6489"
+  },
+  {
+    "local": "CHANGELOG.md",
+    "path": "CHANGELOG.md",
+    "binary": false,
+    "bytes": 10546,
+    "characters": 10530,
+    "sha": "054b53587bd7a641838a09093de9a5896a003050"
+  },
+  {
+    "local": "DOCUMENT_SOURCE_REGISTRY.csv",
+    "path": "DOCUMENT_SOURCE_REGISTRY.csv",
+    "binary": false,
+    "bytes": 6134,
+    "characters": 6125,
+    "sha": "c3c0d2e5dfe1fd9d360205dc97df0fa8d89f2603"
+  },
+  {
+    "local": "DOCUMENT_RESEARCH_EVIDENCE.jsonl",
+    "path": "DOCUMENT_RESEARCH_EVIDENCE.jsonl",
+    "binary": false,
+    "bytes": 8135,
+    "characters": 8135,
+    "sha": "38d65800751c3d6a967e45d6e054dc2530359a3d"
+  },
+  {
+    "local": "research/product/20261203/research-application.md",
+    "path": "research/product/20261203/research-application.md",
+    "binary": false,
+    "bytes": 4700,
+    "characters": 4688,
+    "sha": "248090717aa2ba3bd4c84c745d5e257309225aae"
+  },
+  {
+    "local": "research/editorial/reading-2026-12-02.md",
+    "path": "research/editorial/reading-2026-12-02.md",
+    "binary": false,
+    "bytes": 8832,
+    "characters": 8801,
+    "sha": "9e424fa29b1346914df657cf9d852b91978aab23"
+  },
+  {
+    "local": "scripts/check-editorial-study.mjs",
+    "path": "scripts/check-editorial-study.mjs",
+    "binary": false,
+    "bytes": 3133,
+    "characters": 3133,
+    "sha": "5c63f3405266da90969cbf42747b99cd1d0f4919"
+  },
+  {
+    "local": "public/visual-assets/met-824354.webp",
+    "path": "visual-assets/met-824354.webp",
+    "binary": true,
+    "bytes": 155084,
+    "characters": 0,
+    "sha": "64e14cf2e1c73d9e85d60a0a88e089ebfc9209a4"
+  },
+  {
+    "local": "public/visual-assets/met-436535.webp",
+    "path": "visual-assets/met-436535.webp",
+    "binary": true,
+    "bytes": 120254,
+    "characters": 0,
+    "sha": "657af8ce787c2cc78e26f2decdd291d0fe0bbcef"
+  },
+  {
+    "local": "public/visual-assets/met-824468.webp",
+    "path": "visual-assets/met-824468.webp",
+    "binary": true,
+    "bytes": 111588,
+    "characters": 0,
+    "sha": "772bb83114b65d73a1b40f8d1929e69710300bfc"
+  },
+  {
+    "local": "public/visual-assets/met-367779.webp",
+    "path": "visual-assets/met-367779.webp",
+    "binary": true,
+    "bytes": 111916,
+    "characters": 0,
+    "sha": "ede2dd8fa6527ff8a606ee1c8d4742aea2eeb569"
+  },
+  {
+    "local": "research/assets/20261202/met-367779.json",
+    "path": "research/assets/20261202/met-367779.json",
+    "binary": false,
+    "bytes": 1798,
+    "characters": 1798,
+    "sha": "f2c4887e0a39c76451a7db179c9c25e15881e620"
+  },
+  {
+    "local": "research/assets/20261202/met-824468.json",
+    "path": "research/assets/20261202/met-824468.json",
+    "binary": false,
+    "bytes": 1721,
+    "characters": 1719,
+    "sha": "ddd882804bf1b545007e33f820c0b7c02d81dfe4"
+  },
+  {
+    "local": "research/assets/20261202/met-436535.json",
+    "path": "research/assets/20261202/met-436535.json",
+    "binary": false,
+    "bytes": 2793,
+    "characters": 2789,
+    "sha": "94ccd2983e3f6777bb5392564d05f2394fa652ba"
+  },
+  {
+    "local": "research/assets/20261202/met-824354.json",
+    "path": "research/assets/20261202/met-824354.json",
+    "binary": false,
+    "bytes": 1953,
+    "characters": 1951,
+    "sha": "25ca610ad25123dfa8213d6417ba3f8156229f9a"
+  },
+  {
+    "local": "research/assets/20261202/met-search-v1.1.json",
+    "path": "research/assets/20261202/met-search-v1.1.json",
+    "binary": false,
+    "bytes": 51,
+    "characters": 51,
+    "sha": "a5f1884e76ed9b4b62340077ed70bb07c4d13ac2"
+  }
+]
