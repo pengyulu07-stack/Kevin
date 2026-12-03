@@ -222,7 +222,7 @@ body[data-layout="scenes"] .music-index .room-switcher .room-shelf-card em{displ
 #daytone-player-dock.player-floating .player-dock-actions{flex-wrap:wrap;gap:8px}
 #daytone-player-dock.player-floating[data-view=compact] .player-dock-head{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px}
 #daytone-player-dock[data-view=compact] .player-dock-head strong{display:block;font-size:14px}
-#daytone-player-dock[data-view=compact] .player-dock-head small,#daytone-player-dock[data-view=compact] #player-dock-source{display:none}
+#daytone-player-dock[data-view=compact] .player-dock-head small,#daytone-player-dock.video[data-view=compact] #player-dock-source{display:none}
 #daytone-player-dock[data-view=compact] .player-dock-actions{margin:0!important}
 #daytone-player-dock.player-floating .music-video-stage{min-width:200px;min-height:200px}
 #daytone-player-dock.player-floating .music-video-stage iframe{min-height:200px}

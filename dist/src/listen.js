@@ -322,7 +322,7 @@
     {
       const candidates=await previewCandidates(song);if(playbackRequest!==playbackGeneration)return;
       const match=candidates.find(row=>normalize(row.trackName)===normalize(title)&&artist&&normalize(row.artistName)===normalize(artist));
-      if(match){const audio=node('audio','listen-player');audio.controls=true;audio.preload='none';audio.src=match.previewUrl;audio.addEventListener('timeupdate',()=>{if(audio.currentTime>=30&&audio.duration>30.25){audio.pause();audio.currentTime=0;if(queue)advance(1);}});openDock({...song,previewUrl:match.previewUrl},audio);return;}
+      if(match){const audio=node('audio','listen-player');audio.controls=true;audio.preload='none';audio.src=match.previewUrl;audio.addEventListener('timeupdate',()=>{if(audio.currentTime>=30&&audio.duration>30.25){audio.pause();audio.currentTime=0;if(queue)advance(1);}});openDock({...song,source_url:match.trackViewUrl||song.source_url,previewUrl:match.previewUrl},audio);return;}
     }
     if(playbackRequest!==playbackGeneration)return;
     const unavailable=node('div','listen-preview-unavailable');
