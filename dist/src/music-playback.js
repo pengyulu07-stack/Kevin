@@ -99,8 +99,8 @@
       };
       for(const video of result.items){const button=el('button','music-playback-candidate outline-button');button.type='button';button.dataset.videoId=video.id;button.setAttribute('aria-label',tr('选择 YouTube 视频：','Choose YouTube video: ')+video.title);button.append(el('strong','',video.title),el('small','',[video.kind,video.channel,video.versionFit?.observed?.map(label=>label.replaceAll('_',' ')).join(', ')].filter(Boolean).join(' · ')));button.addEventListener('click',()=>select(video));candidates.append(button);}
       const suggested=result.origin==='saved'?result.items[0]:result.items.find(item=>item.versionFit?.canAutoSelect);
-      candidates.hidden=result.items.length<2&&Boolean(suggested);
-      if(suggested)select(suggested);else{showState('needs_choice');status.textContent=tr('找到的候选标有不同录音版本，请先选择。','The candidates have different recording-version labels. Choose a version before playing.');}
+      candidates.hidden=result.items.length<2&&Boolean(suggested)&&!refresh;
+      if(suggested&&!refresh)select(suggested);else{showState('needs_choice');status.textContent=refresh?tr('请选择一个视频试听；原分享的视频选择不会因此改变。','Choose a video to try. The original share’s saved choice will stay unchanged.'):tr('找到的候选标有不同录音版本，请先选择。','The candidates have different recording-version labels. Choose a version before playing.');}
       return true;
     }
     function change(step){const at=index+step;if(at>=0&&at<tracks.length)return play(at);return Promise.resolve(false);}

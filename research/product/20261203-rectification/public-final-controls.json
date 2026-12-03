@@ -1,0 +1,47 @@
+{
+  "buttons": [
+    {
+      "background": "rgb(35, 37, 39)",
+      "class": "outline-button",
+      "color": "rgb(240, 237, 231)",
+      "height": 44
+    },
+    {
+      "background": "rgb(35, 37, 39)",
+      "class": "outline-button",
+      "color": "rgb(240, 237, 231)",
+      "height": 0
+    },
+    {
+      "background": "rgb(35, 37, 39)",
+      "class": "outline-button",
+      "color": "rgb(240, 237, 231)",
+      "height": 0
+    },
+    {
+      "background": "rgb(35, 37, 39)",
+      "class": "outline-button",
+      "color": "rgb(240, 237, 231)",
+      "height": 44
+    },
+    {
+      "background": "rgb(35, 37, 39)",
+      "class": "music-playback-candidate outline-button",
+      "color": "rgb(240, 237, 231)",
+      "height": 61.921875
+    },
+    {
+      "background": "rgb(43, 45, 48)",
+      "class": "music-playback-candidate outline-button",
+      "color": "rgb(255, 255, 255)",
+      "height": 81.515625
+    }
+  ],
+  "frames": 1,
+  "loaded": [
+    "src/music-index.css?v=20261203g",
+    "src/music-playback.js?v=20261203g"
+  ],
+  "state": "playing",
+  "width": 418
+}

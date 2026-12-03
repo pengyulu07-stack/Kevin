@@ -85,3 +85,6 @@ Pages47081367880 success; actualpublictransportmatches4criticalfiles. Realserver
 
 ### Control skin repair
 Final screenshot exposed unclassified native-gray playback/candidate buttons. Cause: generated controls lacked the already-established outline-button class, not a new aesthetic direction. Reuse the existing palette/control skin and44px minimum controls; candidate spacing/type remains component-scoped. No new palette, shape system or layout family introduced.
+
+### Explicit recovery choice
+Provider results vary, including candidates with no version labels. After a failed saved video, Find other versions now always asks for a candidate choice before playback. This keeps recovery/search from silently becoming an unverified replacement, while ordinary qualified system discovery remains separate. No database edit or forced version substitution.
