@@ -43,25 +43,80 @@
   layer.append(dock);
   const dockContent=dock.querySelector('#player-dock-content');
   const windowTools=document.createElement('div');windowTools.className='player-window-tools';
-  windowTools.innerHTML='<label>View <select aria-label="Player view"><option value="docked">Docked</option><option value="compact">Compact</option><option value="expanded">Expanded</option></select></label><button type="button" class="outline-button" aria-label="Move player; use arrow keys or drag">Move</button><button type="button" class="outline-button" aria-label="Resize player width; use arrow keys or drag">Resize</button>';
-  dock.querySelector('.player-dock-head').after(windowTools);
-  const viewSelect=windowTools.querySelector('select'),[moveHandle,resizeHandle]=windowTools.querySelectorAll('button');
+  windowTools.innerHTML='<details><summary aria-label="Player window options">Window ⋯</summary><div class="player-window-panel"><label>View <select aria-label="Player view"><option value="docked">Docked</option><option value="compact">Compact</option><option value="expanded">Expanded</option></select></label><fieldset><legend>Position and size · pixels</legend><div class="player-window-fields"><label>Left <input type="number" name="left" step="12"></label><label>Top <input type="number" name="top" step="12"></label><label>Width <input type="number" name="width" step="12"></label><label>Height <input type="number" name="height" step="12"></label></div><button type="button">Apply position and size</button></fieldset><p>Drag the title bar or window edges. Focus the title bar and use arrow keys to move; Shift moves farther.</p><p class="player-window-status" role="status"></p></div></details>';
+  dock.querySelector('#player-dock-close').before(windowTools);
+  const viewSelect=windowTools.querySelector('select'),windowOptions=windowTools.querySelector('details'),geometryFields=windowTools.querySelector('fieldset'),titleBar=dock.querySelector('.player-dock-head');
+  const interactive='button,a,input,select,textarea,summary,details,[contenteditable],.player-dock-actions';
+  titleBar.tabIndex=0;titleBar.setAttribute('aria-label','Player title bar; arrow keys move floating player');
   let floating=false,drag=null;
   function keepInView(){if(!floating)return;const rect=dock.getBoundingClientRect();dock.style.setProperty('--player-left',Math.max(8,Math.min(rect.left,innerWidth-rect.width-8))+'px');dock.style.setProperty('--player-top',Math.max(8,Math.min(rect.top,innerHeight-Math.min(rect.height,innerHeight-16)-8))+'px');}
   function setView(value){dock.dataset.view=value;floating=value!=='docked';dock.classList.toggle('player-floating',floating);
+    dock.style.removeProperty('--player-height');
     if(!floating){for(const key of ['--player-left','--player-top','--player-width'])dock.style.removeProperty(key);}
     else{const width=Math.min(innerWidth-16,value==='expanded'?840:360);dock.style.setProperty('--player-width',width+'px');dock.style.setProperty('--player-left',Math.max(8,innerWidth-width-16)+'px');dock.style.setProperty('--player-top',(value==='compact'?Math.max(16,innerHeight-dock.getBoundingClientRect().height-16):16)+'px');keepInView();}
-    viewSelect.value=value;moveHandle.disabled=!floating;resizeHandle.disabled=!floating;}
+    viewSelect.value=value;geometryFields.disabled=!floating;syncGeometryFields();placeWindowOptions();}
   viewSelect.addEventListener('change',()=>setView(viewSelect.value));setView('docked');
   function moveBy(dx,dy){const r=dock.getBoundingClientRect();dock.style.setProperty('--player-left',r.left+dx+'px');dock.style.setProperty('--player-top',r.top+dy+'px');keepInView();}
-  function resizeBy(dx){const r=dock.getBoundingClientRect(),minimum=Math.min(innerWidth-16,348);dock.style.setProperty('--player-width',Math.min(innerWidth-16,Math.max(minimum,r.width+dx))+'px');keepInView();}
-  for(const [handle,mode]of [[moveHandle,'move'],[resizeHandle,'resize']]){
-    handle.addEventListener('pointerdown',event=>{if(!floating||event.button!==0)return;drag={mode,x:event.clientX,y:event.clientY};handle.setPointerCapture(event.pointerId);event.preventDefault();});
-    handle.addEventListener('pointermove',event=>{if(!drag||drag.mode!==mode)return;const dx=event.clientX-drag.x,dy=event.clientY-drag.y;drag.x=event.clientX;drag.y=event.clientY;if(mode==='move')moveBy(dx,dy);else resizeBy(dx);});
-    for(const name of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(name,()=>{drag=null;});
-    handle.addEventListener('keydown',event=>{if(!floating||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;event.preventDefault();const d=event.shiftKey?32:12,dx=event.key==='ArrowLeft'?-d:event.key==='ArrowRight'?d:0,dy=event.key==='ArrowUp'?-d:event.key==='ArrowDown'?d:0;if(mode==='move')moveBy(dx,dy);else resizeBy(dx||dy);});
+  function syncGeometryFields(){const r=dock.getBoundingClientRect();for(const [name,value]of Object.entries({left:r.left,top:r.top,width:r.width,height:r.height}))windowTools.querySelector('[name='+name+']').value=Math.round(value);}
+  function minimumHeight(){
+    const frame=dockContent.querySelector('.music-video-stage');
+    // Keep the native video viewport visible instead of making it an audio-only player.
+    const minimum=frame?frame.getBoundingClientRect().top-dock.getBoundingClientRect().top+200+14:150;
+    return Math.min(innerHeight-16,Math.max(150,minimum));
   }
-  window.addEventListener('resize',()=>{if(floating){const r=dock.getBoundingClientRect();dock.style.setProperty('--player-width',Math.min(r.width,innerWidth-16)+'px');keepInView();}});
+  function geometry(left,top,width,height){
+    const w=Math.max(Math.min(348,innerWidth-16),Math.min(innerWidth-16,width)),h=Math.max(minimumHeight(),Math.min(innerHeight-16,height));
+    dock.style.setProperty('--player-width',w+'px');dock.style.setProperty('--player-height',h+'px');
+    dock.style.setProperty('--player-left',left+'px');dock.style.setProperty('--player-top',top+'px');keepInView();
+  }
+  function placeWindowOptions(){
+    if(!windowOptions.open)return;const summary=windowOptions.querySelector('summary').getBoundingClientRect(),panel=windowTools.querySelector('.player-window-panel');
+    const below=innerHeight-summary.bottom-16,above=summary.top-16;
+    panel.style.maxHeight=Math.max(80,Math.max(below,above))+'px';const r=panel.getBoundingClientRect();
+    panel.style.left=Math.max(8,Math.min(summary.right-r.width,innerWidth-r.width-8))+'px';
+    panel.style.top=(below>=r.height?summary.bottom+8:Math.max(8,summary.top-r.height-8))+'px';
+  }
+  // Native toggle is queued: never overwrite an input the user has begun editing.
+  windowOptions.querySelector('summary').addEventListener('click',()=>{if(!windowOptions.open)syncGeometryFields();});
+  windowOptions.addEventListener('toggle',()=>{if(windowOptions.open)placeWindowOptions();});
+  windowTools.querySelector('button').addEventListener('click',()=>{
+    if(!floating)return;const values=['left','top','width','height'].map(name=>windowTools.querySelector('[name='+name+']').valueAsNumber);
+    if(!values.every(Number.isFinite)){windowTools.querySelector('.player-window-status').textContent='Enter a number in each field.';return;}
+    geometry(...values);syncGeometryFields();windowTools.querySelector('.player-window-status').textContent='Position and size applied.';
+  });
+  windowTools.addEventListener('keydown',event=>{if(event.key==='Escape'&&windowOptions.open){event.preventDefault();event.stopPropagation();windowOptions.open=false;windowOptions.querySelector('summary').focus();}});
+  dock.addEventListener('pointerdown',event=>{if(windowOptions.open&&!windowTools.contains(event.target))windowOptions.open=false;});
+  function beginDrag(event,mode,edge=''){
+    if(!floating||event.button!==0||!event.isPrimary)return;
+    drag={mode,edge,x:event.clientX,y:event.clientY,rect:dock.getBoundingClientRect(),pointer:event.pointerId,handle:event.currentTarget};
+    event.currentTarget.setPointerCapture(event.pointerId);event.preventDefault();dock.classList.add('player-manipulating');
+  }
+  titleBar.addEventListener('pointerdown',event=>{if(!event.target.closest(interactive))beginDrag(event,'move');});
+  titleBar.addEventListener('keydown',event=>{
+    if(!floating||event.target!==titleBar||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;
+    event.preventDefault();const d=event.shiftKey?32:12;moveBy(event.key==='ArrowLeft'?-d:event.key==='ArrowRight'?d:0,event.key==='ArrowUp'?-d:event.key==='ArrowDown'?d:0);
+  });
+  titleBar.addEventListener('dblclick',event=>{if(floating&&!event.target.closest(interactive))setView(dock.dataset.view==='expanded'?'compact':'expanded');});
+  const handles=[titleBar];
+  for(const edge of ['n','e','s','w','ne','se','sw','nw']){
+    const handle=document.createElement('span');handle.className='player-resize-edge';handle.dataset.edge=edge;handle.setAttribute('aria-hidden','true');dock.append(handle);handles.push(handle);
+    handle.addEventListener('pointerdown',event=>beginDrag(event,'resize',edge));
+  }
+  for(const handle of handles){
+    handle.addEventListener('pointermove',event=>{
+      if(!drag||drag.handle!==handle||drag.pointer!==event.pointerId)return;
+      const dx=event.clientX-drag.x,dy=event.clientY-drag.y,r=drag.rect;
+      if(drag.mode==='move'){dock.style.setProperty('--player-left',r.left+dx+'px');dock.style.setProperty('--player-top',r.top+dy+'px');keepInView();return;}
+      const e=drag.edge,minW=Math.min(348,innerWidth-16),minH=minimumHeight();
+      const left=e.includes('w')?Math.min(r.right-minW,Math.max(8,r.left+dx)):r.left;
+      const top=e.includes('n')?Math.min(r.bottom-minH,Math.max(8,r.top+dy)):r.top;
+      const width=e.includes('w')?r.right-left:e.includes('e')?r.width+dx:r.width;
+      const height=e.includes('n')?r.bottom-top:e.includes('s')?r.height+dy:r.height;
+      geometry(left,top,width,height);
+    });
+    for(const name of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(name,event=>{if(drag?.pointer===event.pointerId){drag=null;dock.classList.remove('player-manipulating');}});
+  }
+  window.addEventListener('resize',()=>{if(floating){const r=dock.getBoundingClientRect();dock.style.setProperty('--player-width',Math.min(r.width,innerWidth-16)+'px');if(dock.style.getPropertyValue('--player-height'))dock.style.setProperty('--player-height',Math.min(r.height,innerHeight-16)+'px');keepInView();}placeWindowOptions();});
   new ResizeObserver(keepInView).observe(dock);
   let queue=null,playbackGeneration=0,currentSong=null,dockPlayback=null,audioCleanup=null;
   function clearDockMedia(){

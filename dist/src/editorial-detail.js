@@ -5,6 +5,7 @@
   dialog.setAttribute('aria-label', 'Work details');
   document.body.append(dialog);
   let generation = 0;
+  let museumRequest = null;
   let photoPreviewUrl = null;
 
   const zh = () => window.DaytoneLanguage?.get() === 'zh';
@@ -35,7 +36,13 @@
     return area;
   };
   const textValue = value => typeof value === 'string' ? value : typeof value?.value === 'string' ? value.value : '';
-  const cleanCatalogText = value => textValue(value).replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*([^*]+)\*/g, '$1');
+  const cleanCatalogText = value => {
+    // Museum descriptions can contain editorial markup. Parse it inertly and
+    // retain text only; never attach provider HTML or its attributes to the page.
+    const template=document.createElement('template');template.innerHTML=textValue(value);
+    template.content.querySelectorAll('script,style,noscript').forEach(node=>node.remove());
+    return template.content.textContent.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*([^*]+)\*/g, '$1');
+  };
   const isDoom = print => print.source.includes('/1558162066');
   const isCaligari = print => titleOnly(print).includes('Caligari');
   const albumLeads={
@@ -309,26 +316,33 @@
     const context = section(body, t('作品与创作背景', 'Work and context'), 'about');
     const story = storyFor(print, 'art');
     if (story) addStory(context, story);
-    const images = section(body, t('作品图像', 'The image'), 'images');
-    const gallery = make('div', 'editorial-photo-grid'); photo(gallery, print.src, titleOnly(print), print.artist); images.append(gallery);
-    const accession = print.source.split('/art/')[1];
-    const cached = window.AilleursArtNotes?.[accession];
-    if (cached) {
-      paragraph(context, [cached.creation_date, cached.technique, cached.culture].filter(Boolean).join(' · '), 'editorial-meta');
-      if (!story) paragraph(context, cached.description || t('馆藏记录未提供说明。', 'The museum record has no description.'));
+    let accession;
+    try {
+      const source = new URL(print.source);
+      if (['https://www.clevelandart.org', 'https://clevelandart.org'].includes(source.origin)) accession = source.pathname.match(/^\/art\/(\d{4}\.\d{1,7}(?:[a-z0-9.-]{0,20})?)\/?$/i)?.[1];
+    } catch { /* Only exact collection records enter this adapter. */ }
+    if (!accession) {
+      paragraph(context, t('此来源尚未接入自动馆藏检索。', 'Automatic collection lookup is not available for this source.'));
       return;
     }
-    if (!story) paragraph(context, t('正在读取馆藏记录…', 'Loading museum record…'));
-    try {
-      const response = await fetch('https://openaccess-api.clevelandart.org/api/artworks/?accession_number=' + encodeURIComponent(accession));
-      if (!response.ok) throw Error('museum');
-      const json = await response.json(); if (id !== generation) return;
-      const work = json.data?.[0];
-      if (!story) context.replaceChildren(make('h3', '', t('作品与创作背景', 'Work and context')));
-      if (!work) throw Error('missing');
-      paragraph(context, [work.creation_date, work.technique, work.culture?.[0]].filter(Boolean).join(' · '), 'editorial-meta');
-      if (!story) paragraph(context, cleanCatalogText(work.wall_description) || cleanCatalogText(work.artlens_description) || cleanCatalogText(work.description) || t('馆藏记录没有作品说明。', 'The museum record has no description.'));
-    } catch { if (id === generation && !story) { context.replaceChildren(make('h3', '', t('作品与创作背景', 'Work and context'))); paragraph(context, t('馆藏记录暂时无法读取。', 'The museum record is temporarily unavailable.')); } }
+    const cached = window.AilleursArtNotes?.[accession];
+    let saved;
+    if (cached && !story) {
+      saved = make('details', 'editorial-catalog-saved'); saved.hidden = true;
+      saved.append(make('summary', '', t('已保存的馆藏摘要（未实时核对）', 'Saved catalog excerpt (not checked live)')));
+      paragraph(saved, cleanCatalogText(cached.description) || t('馆藏记录未提供说明。', 'The museum record has no description.'));
+      context.append(saved);
+    }
+    const record = make('section', 'editorial-museum-record'); context.append(record);
+    museumRequest = new AbortController();
+    if (window.AilleursMuseumResearch) {
+      const result = await window.AilleursMuseumResearch.mount(record, accession, { signal: museumRequest.signal, language: window.DaytoneLanguage?.get?.(), timeoutMs: 6500 });
+      if (saved && id === generation) saved.hidden = result.status === 'ready';
+    } else {
+      if (saved) saved.hidden = false;
+      paragraph(record, t('馆藏检索组件未载入。请刷新或打开原始记录。', 'The museum lookup could not load. Refresh or open the original record.'));
+      record.append(external(t('馆藏原始记录 ↗', 'Original museum record ↗'), print.source));
+    }
   }
 
   async function bookContent(print, body, id) {
@@ -485,6 +499,7 @@
   }
 
   function open(print, room) {
+    museumRequest?.abort(); museumRequest = null;
     const id = ++generation;
     if (photoPreviewUrl) { URL.revokeObjectURL(photoPreviewUrl); photoPreviewUrl = null; }
     window.DaytoneListen?.attachTo(document.body);dialog.replaceChildren();
@@ -512,7 +527,16 @@
     cover.addEventListener('click',()=>lightbox(print.src,print.title));
     const intro = make('div', 'editorial-detail-intro'); intro.append(make('h2', '', titleOnly(print)));
     if (print.artist) intro.append(external(print.artist + ' ↗', print.artist === 'MF DOOM' ? 'https://gasdrawls.com/' : sourceQuery(print.artist + ' artist author')));
-    hero.append(cover, intro); dialog.append(hero);
+    if(room==='art'){
+      // One inspectable image, rather than a small hero plus a duplicate gallery.
+      const figure=make('figure','editorial-art-figure');figure.id='editorial-images';
+      const caption=make('figcaption','',t('作品全图 · 点击放大','Full artwork · select to enlarge'));
+      if(/^https:\/\/(?:www\.)?clevelandart\.org\/art\/(1995\.26|2004\.70|2020\.216)$/.test(print.source) && print.src.startsWith('https://openaccess-cdn.clevelandart.org/')){
+        caption.append(document.createElement('br'),external('Cleveland Museum of Art · CC0 ↗',print.source));
+      }
+      figure.append(cover,caption);hero.append(figure,intro);
+    }else hero.append(cover,intro);
+    dialog.append(hero);
     const tabs = make('nav', 'editorial-detail-tabs'); tabs.setAttribute('aria-label', t('本页内容', 'On this page'));
     const items = room === 'music' ? [['about', t('故事', 'Story')], ['watch', t('播放', 'Listen')], ['tracks', t('曲目', 'Tracks')], ['images', t('图片', 'Images')], ['discussion', t('讨论', 'Discuss')]] : room === 'books' ? [['about', t('介绍', 'About')], ['reading', t('阅读', 'Read')], ['discussion', t('讨论', 'Discuss')]] : [['about', t('介绍', 'About')], ['images', t('图片', 'Images')], ['discussion', t('讨论', 'Discuss')]];
     for (const [target, label] of items) {
@@ -535,7 +559,7 @@
     const comments = section(body, t('评论', 'Comments'), 'discussion');
     void discussion(comments, print, room, id);
   }
-  dialog.addEventListener('close', () => { window.DaytoneListen?.attachTo(document.body);generation++; if (photoPreviewUrl) { URL.revokeObjectURL(photoPreviewUrl); photoPreviewUrl = null; } dialog.querySelectorAll('iframe').forEach(frame => frame.remove()); dialog.querySelectorAll('audio').forEach(audio => { audio.pause(); audio.removeAttribute('src'); }); });
+  dialog.addEventListener('close', () => { museumRequest?.abort(); museumRequest = null; window.DaytoneListen?.attachTo(document.body);generation++; if (photoPreviewUrl) { URL.revokeObjectURL(photoPreviewUrl); photoPreviewUrl = null; } dialog.querySelectorAll('iframe').forEach(frame => frame.remove()); dialog.querySelectorAll('audio').forEach(audio => { audio.pause(); audio.removeAttribute('src'); }); });
   dialog.addEventListener('cancel', event => { const veil = dialog.querySelector('.editorial-lightbox'); if (veil) { event.preventDefault(); veil.remove(); } });
   dialog.addEventListener('keydown', event => { if (event.key === 'Escape' && dialog.querySelector('.editorial-lightbox')) { event.preventDefault(); dialog.querySelector('.editorial-lightbox').remove(); } });
   window.AilleursEditorial = { open };
