@@ -1,10 +1,28 @@
 {
   "edition_date": "2026-12-04",
-  "updated_at": "2026-12-03T21:36:21.547123Z",
+  "updated_at": "2026-12-04T11:05:46.561356Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "King Gizzard and the Lizard Wizard are famously versatile – but they stumble on this foray into rave",
+        "url": "https://www.theguardian.com/music/2026/dec/04/king-gizzard-and-the-lizard-wizard-entropy-review",
+        "published_at": "2026-12-04T08:30:39Z",
+        "image": "https://i.guim.co.uk/img/media/5e198e87fc6cce32c171dcf1644d6825830c5ab8/468_0_7154_5724/master/7154.jpg?width=460&quality=85&auto=format&fit=max&s=47f680fb230e050faca0f3a83460faee",
+        "summary": "(p(doom)) The Australian six-piece have reinvented from psych to thrash, microtonal rock to jazz. Now, on their 29th album – and second this year – Gizz may have reached their limit You can rarely accuse King Gizzard and the Lizard Wizard of being boring. The…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "‘We must have been so off our tits!’ How history’s hippest Christmas album ended up a flop – except for one eternal classic",
+        "url": "https://www.theguardian.com/music/2026/dec/04/hippest-christmas-album-flop-ze-records",
+        "published_at": "2026-12-04T08:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/f30ac4f64fe6759941e51cde966b0aa6e2696ee7/119_0_2594_2075/master/2594.jpg?width=460&quality=85&auto=format&fit=max&s=a7a10b785661c266f3879d9217eb47dd",
+        "summary": "In 1981, New York label Ze Records wrangled fringe acts including Suicide and Kid Creole for an original holiday compilation that made almost no one rich. The key players recall their ‘perverse joke’ New York in 1981 was in need of some festive cheer. The New…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -22,27 +40,27 @@
         "published_at": "2026-12-03T14:40:10Z",
         "image": "https://i.guim.co.uk/img/media/1ed9abc724b4b4bfd00532abbda6f7d6f48680ce/171_0_1969_1575/master/1969.jpg?width=460&quality=85&auto=format&fit=max&s=05e0546cdcf3b2f9ac10f1e66f5790c0",
         "summary": "The Vatican might have needed some persuading but Steve Reich’s Four Organs concluded the Organum Multiplum festival in these august surrounds – and made a perfect fit At 1,900 years and counting, the Pantheon temple is nonetheless one of Rome’s most…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
-        "published_at": "2026-12-03T14:00:18Z",
-        "image": "https://i.guim.co.uk/img/media/f292c12f4acb548b04b030c4ce8f4102586bcc28/500_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=21b9d588c3c39c3280b732b87f4234ff",
-        "summary": "To a closeted lesbian in grade 9, Alanis was bold, incisive and genuine. Decades later, I’m watching her endorse a technology that parrots human expression It feels like each week we learn about some new societal horror caused by the ever-growing prevalence…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "From Blobby to Robbie and Noddy: every UK Christmas No 1 single – ranked!",
-        "url": "https://www.theguardian.com/music/2026/dec/03/every-uk-christmas-no-1-single-ranked",
-        "published_at": "2026-12-03T13:58:59Z",
-        "image": "https://i.guim.co.uk/img/media/ac08df928da5820aa47ee643531f3363f81d5e69/0_0_4000_3200/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=500bf7e8840d2ae18c35b0c7a31c20c1",
-        "summary": "Crushed by Cowell, stomped on by the Spice Girls, choked by charity singles, nobbled by novelty: the British festive No 1 race has a wayward, wonderful history. Our critic braves the Ladbaby landfill to deliver the definitive ranking Dates listed are the year…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Star Wars fans like the idea of Ryan Gosling in Starfighter – but we can’t trust Lucasfilm not to mess it up",
+        "url": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
+        "published_at": "2026-12-04T10:18:08Z",
+        "image": "https://i.guim.co.uk/img/media/548d75182198f7f725f3398d176142267ab6e1f2/606_87_2482_1987/master/2482.jpg?width=460&quality=85&auto=format&fit=max&s=4fbc4003d6c402aff4d0e53cbacb1166",
+        "summary": "Project Hail Mary has clearly established an appetite for seeing its star in space, but it’s not clear the studio will be able to find the same kind of fresh approach for his franchise debut If you haven’t yet seen the trailer for Star Wars: Starfighter, you…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine",
+        "url": "https://www.theguardian.com/film/2026/dec/04/jude-law-nicolas-cage-jane-horrocks-remember-michael-caine",
+        "published_at": "2026-12-04T05:00:35Z",
+        "image": "https://i.guim.co.uk/img/media/02173beab4926755576b9cda193d7d55c1962a81/0_1875_4082_3266/master/4082.jpg?width=460&quality=85&auto=format&fit=max&s=ae870528a7f3d4e881ff60846ee80b46",
+        "summary": "Michael Caine was the consummate screen actor, his death this week mourned by cinema fans worldwide. But what was he like behind the scenes? Co-stars and directors share their memories of working with a master Barbara Hershey, co-star, Hannah and Her Sisters…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -60,27 +78,36 @@
         "published_at": "2026-12-03T15:00:18Z",
         "image": "https://i.guim.co.uk/img/media/c1a55873e0908e2df39c0248c3f517ca32283a25/862_220_2972_2377/master/2972.jpg?width=460&quality=85&auto=format&fit=max&s=e73d3bc3b70f7ffe4b86835f54863b75",
         "summary": "The actor on growing up with famous parents, upsetting Lord Snowdon, being a redhead – and what Clint Eastwood said to him on set Having played them, would it be more to your taste to be a spy, a pirate or an astronaut? Mazzini I’d probably prefer to be a…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-        "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-        "published_at": "2026-12-03T11:02:37Z",
-        "image": "https://i.guim.co.uk/img/media/b75d7e1d64bde86978329c11f72ceddd94233410/1_0_1075_860/master/1075.jpg?width=460&quality=85&auto=format&fit=max&s=431032bbdaeca59952f64378811f6079",
-        "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘You just see him and smile’: Guardian writers’ 18 favourite Michael Caine performances",
-        "url": "https://www.theguardian.com/film/2026/dec/03/you-just-see-him-and-smile-guardian-writers-18-favourite-michael-caine-performances",
-        "published_at": "2026-12-03T06:00:43Z",
-        "image": "https://i.guim.co.uk/img/media/46a80c21255c2765144b99db89bd152744c3c19c/808_6_3562_2850/master/3562.jpg?width=460&quality=85&auto=format&fit=max&s=e3cd63e59a8514fbb200f1061db28170",
-        "summary": "With a monumental career of breathtaking turns – from Alfie to Zulu, dead-eyed hitmen to camp conmen – his sheer presence could carry an entire film or a steal the show with a wry aside Caine’s performance in Educating Rita is my favourite: atypical in a…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
+        "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks",
+        "published_at": "2026-12-04T08:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/4bfc9e01950d9def044f483c0e6000b81e6979c4/745_136_5171_4137/master/5171.jpg?width=460&quality=85&auto=format&fit=max&s=a3bfc7e147cff5e9274e30ee8a157a9c",
+        "summary": "This week’s best wildlife photographs from around the world"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "‘We needed to do something with our hands, with our grief’: thousands work together to bring light back to Bondi",
+        "url": "https://www.theguardian.com/culture/2026/dec/04/we-needed-to-do-something-with-our-hands-with-our-grief-thousands-work-together-to-bring-light-back-to-bondi-ntwnfb",
+        "published_at": "2026-12-04T00:36:58Z",
+        "image": "https://i.guim.co.uk/img/media/97833a1b75f425ee4b54f20f15188d9494955d3c/763_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=76615c28ec2833dab5acbfd06e973d58",
+        "summary": "One year on from the Bondi massacre, rows of handmade clay pots will glow at Archer Park in a project that offered solace to a devastated community Get our weekend culture and lifestyle email On 14 December 2025, the day of the deadliest terrorist attack in…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "Sick of AI slop? We found seven beautiful gifts made by real humans",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/03/best-holiday-gifts-ideas-etsy",
+        "published_at": "2026-12-03T16:52:32Z",
+        "image": "https://i.guim.co.uk/img/media/fc4e8f411c42fc15f3dc7c29f0fdfc685e3aaa1e/1_0_2499_2000/master/2499.jpg?width=460&quality=85&auto=format&fit=max&s=8394451d23c474491c6dbaa67b204c24",
+        "summary": "Hand-drawn cards, elegant candlesticks and handsome dopp kits – here are gifts made by real artists that are eager to be loved The 145 best holiday gifts Visit our ultimate holiday gift guide for obsessively vetted gift ideas, or get inspired by our full…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -89,36 +116,18 @@
         "published_at": "2026-12-03T11:00:49Z",
         "image": "https://i.guim.co.uk/img/media/6ab64339a72a3ab2ee748f985aca060d5e648b2b/210_0_2067_1654/master/2067.jpg?width=460&quality=85&auto=format&fit=max&s=173aa9bf1378adc0673da802da78c2c8",
         "summary": "At this year’s assembly, artists from across the world will showcase work, many of which grapples with and makes the most of our brave new tech-first world “It’s nice to have it be AI without it having to be words,” mixed media artist Sarah Meyohas said while…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-        "published_at": "2026-12-03T00:01:35Z",
-        "image": "https://i.guim.co.uk/img/media/db28896c46b164521366125adf3b7baafbabdb1c/159_544_6092_4874/master/6092.jpg?width=460&quality=85&auto=format&fit=max&s=ac24fed463e9081580fdcb64aaf028b8",
-        "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Two women kiss as the revolution ignites: Myriam Boulos’s best photograph",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/02/kiss-revolution-beirut-myriam-bouloss-best-photograph",
-        "published_at": "2026-12-02T15:45:58Z",
-        "image": "https://i.guim.co.uk/img/media/d2c23a74d31b9ac783e1a8ee06fb9f1fa55f2bc0/0_123_2399_1918/master/2399.jpg?width=460&quality=85&auto=format&fit=max&s=cb20df8be8ec099e0507e0d70ae6f769",
-        "summary": "‘This was after dark in Beirut. It’s my sister and her partner Jasmine, who actually ran away after. There were a lot of people around – adrenaline was high and emotions were intense’ When I was 15, I met a girl at school who had this big camera. We used to…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Gaza rain, an astronaut’s return and King Charles at church: photos of the day – Wednesday",
-        "url": "https://www.theguardian.com/news/gallery/2026/dec/02/el-nino-storms-and-gaza-weather-photos-of-the-day-wednesday",
-        "published_at": "2026-12-02T15:34:48Z",
-        "image": "https://i.guim.co.uk/img/media/03eadab2f9a1757bb753f262ba5515901a650558/0_0_3250_2600/master/3250.png?width=460&quality=85&auto=format&fit=max&s=0afdf01ebf23f3f19e0c19b2842c9c0d",
-        "summary": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "The best memoirs and biographies of 2026",
+        "url": "https://www.theguardian.com/books/2026/dec/04/the-best-memoirs-and-biographies-of-2026",
+        "published_at": "2026-12-04T07:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/68f3c9e15fad574de5b3c49e03d935a25d32e4bb/0_304_2362_1890/master/2362.jpg?width=460&quality=85&auto=format&fit=max&s=d92a09f2a93dd8f669a3bd2c03a44a57",
+        "summary": "The politics and passions of James Baldwin and John Berger; Michael Gambon, Dustin Hoffman and Sylvester Stallone on acting; plus Naz Shah and Gisèle Pelicot on finding courage in the darkest of days It’s been a year for heavyweight biographies, with the…"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -145,15 +154,6 @@
         "published_at": "2026-12-03T07:00:44Z",
         "image": "https://i.guim.co.uk/img/media/3cae27031b3a0041bf1f9e45cf5f572dbc44092b/0_200_2362_1890/master/2362.jpg?width=460&quality=85&auto=format&fit=max&s=f4de2a0d2d736fcb9703f4c60e5288d1",
         "summary": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate change This has been a feast of a year for science books, and particularly for chemistry, which I often think of as…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Jane Austen’s creative writing tips for niece go up for auction",
-        "url": "https://www.theguardian.com/books/2026/dec/02/jane-austens-creative-writing-tips-for-niece-go-up-for-auction",
-        "published_at": "2026-12-02T17:48:05Z",
-        "image": "https://i.guim.co.uk/img/media/1e5a8823c4e7334a324f670452da861ed153c11a/0_103_4002_3201/master/4002.jpg?width=460&quality=85&auto=format&fit=max&s=38505b1e6ceddd6a26f292811a8945f9",
-        "summary": "Letter sent to Caroline Austen in 1815, plus a lock of Austen’s hair and other family treasures are up for sale on Thursday A personal letter by Jane Austen in which she encourages her 11-year-old niece’s first attempts at fiction is to be offered for sale…"
       }
     ],
     "politics": [
@@ -162,116 +162,125 @@
         "source": "BBC News · China",
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T21:35:35Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+        "published_at": "2026-12-04T07:16:32Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
         "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Licence fee decision will be made with cost of living in mind, PM says",
-        "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T21:29:18Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8101/live/0dffd380-ef39-11f1-8877-c55f6d31b950.jpg",
-        "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC."
+        "source": "The Guardian",
+        "title": "Can Burnham pull off his pledge to end rough sleeping in England by Christmas? Whisper it, but I think he might | Polly Toynbee",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/04/andy-burnham-homelessness-england-christmas-labour",
+        "published_at": "2026-12-04T08:00:40Z",
+        "image": "https://i.guim.co.uk/img/media/d888efd72e09e940b6f42910402b901e7730cf18/756_0_6355_5084/master/6355.jpg?width=460&quality=85&auto=format&fit=max&s=76aa09cf44b1c19927d9bc26731e2a6f",
+        "summary": "For a PM who took a big gamble, this would be a huge symbolic victory – and provide a lifeline to thousands of vulnerable people Andy Burnham is lavish with promises, free and easy with pledges. When he insisted on his first day in office that every rough…"
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T21:24:22Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d589/live/0de23340-ee92-11f1-abd1-5701c4c00f42.jpg",
-        "summary": "Sinn Féin sources say the engagements with Andy Burnham will \"focus on public sector pay\", while the DUP says it's an \"opportunity to seek a beneficial resolution\"."
+        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T07:12:22Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+        "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Government backs 'next generation' nuclear plans",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T20:30:18Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/65e9/live/1514bc10-ef18-11f1-8cfa-0705f7da6c54.jpg",
-        "summary": "Under plans, Hartlepool will see Europe’s first commercial advanced modular reactor development."
+        "source": "The Guardian",
+        "title": "The chancellor wants us all to fix our energy bills. But what’s the best deal for you?",
+        "url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+        "published_at": "2026-12-04T07:00:38Z",
+        "image": "https://i.guim.co.uk/img/media/e63acde2997eb2605b372316ea4b9a40ee0e623b/788_806_3398_2718/master/3398.jpg?width=460&quality=85&auto=format&fit=max&s=9fa146f9f0804a7fa2b7453422fee7d3",
+        "summary": "With the price cap for households in Great Britain jumping 26% in January, experts and even the government are urging people to switch It is the type of advice usually doled out by personal finance guru Martin Lewis, but now the chancellor is urging people to…"
       }
     ],
     "technology": [
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T21:35:35Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        "title": "Game companies told to do more to protect children from loot boxes",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T10:31:29Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
+        "summary": "The government says agreements with game companies are not working, but stops short of legislation."
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "China seeks to regulate relationships between humans and robots",
-        "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T18:53:03Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-        "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
-      },
-      {
-        "category": "technology",
-        "source": "BBC News",
-        "title": "What is the threat to online security and how worried should we be?",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T17:33:59Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
-        "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology."
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T10:09:32Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-        "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-        "published_at": "2026-12-03T16:23:58Z",
-        "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=460&quality=85&auto=format&fit=max&s=b926ee17f4b18be9ee777f3a1da606df",
-        "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as…"
+        "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+        "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+        "published_at": "2026-12-04T10:00:42Z",
+        "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=460&quality=85&auto=format&fit=max&s=1a7793848ba2f6e690d72e900e512f52",
+        "summary": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for…"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "published_at": "2026-12-04T09:02:39Z",
+        "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=460&quality=85&auto=format&fit=max&s=bc4b2923b5d702b9fb916762764b2c4f",
+        "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation Business live – latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market…"
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-        "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-        "published_at": "2026-12-03T20:33:32Z",
-        "image": "https://i.guim.co.uk/img/media/fcb57584f831f661b053972f69372368846f94b7/688_0_6880_5504/master/6880.jpg?width=460&quality=85&auto=format&fit=max&s=e2a5aedece30ea6debafc90cb76868af",
-        "summary": "The law will fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics say Donald Trump has signed into law a sweeping bill that rewrites federal permitting rules, aimed at speeding up the process for building federal…"
+        "title": "Record rainfall in California triggers widespread flooding and mudslides",
+        "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+        "published_at": "2026-12-04T09:32:55Z",
+        "image": "https://i.guim.co.uk/img/media/6d1201a6c8d64fa4e0fcfb85d99409966c485e54/531_0_4267_3413/master/4267.jpg?width=460&quality=85&auto=format&fit=max&s=736e8d63e14d675ad9555fd576dc3bd7",
+        "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system At the start of this week, parts of California experienced significant flooding as a result of a powerful low-pressure system in the region on Tuesday.…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "As weather gets rocky at vineyards, winemakers turn to geologists",
-        "url": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists",
-        "published_at": "2026-12-03T17:00:20Z",
-        "image": "https://i.guim.co.uk/img/media/f9b1e39ffb622ee5e803bca0d6bf04a791dbe435/0_843_2000_1599/master/2000.jpg?width=460&quality=85&auto=format&fit=max&s=12838fce914b3e77dfd67303d0cddc4c",
-        "summary": "Grapevines have very long roots, so understanding the rock underneath and its capacity to hold water is invaluable during our climate crisis Tell us: do you have a special new year food tradition? Download Feast , with more than 8,000 global recipes from…"
+        "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
+        "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks",
+        "published_at": "2026-12-04T08:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/4bfc9e01950d9def044f483c0e6000b81e6979c4/745_136_5171_4137/master/5171.jpg?width=460&quality=85&auto=format&fit=max&s=a3bfc7e147cff5e9274e30ee8a157a9c",
+        "summary": "This week’s best wildlife photographs from around the world"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-        "published_at": "2026-12-03T13:01:50Z",
-        "image": "https://i.guim.co.uk/img/media/fd3ddc973969d24a26c49de2d41bf12a7aa984b5/413_0_5840_4672/master/5840.jpg?width=460&quality=85&auto=format&fit=max&s=e60dccb44add7488369358dd3ebc098b",
-        "summary": "Months out from state poll, NSW government pledges to follow Victoria and Western Australia in ending state hardwood forest harvesting Get our breaking news email , free app or daily news podcast Native forest logging will cease in New South Wales by 2030…"
+        "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+        "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+        "published_at": "2026-12-04T07:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=460&quality=85&auto=format&fit=max&s=c2cf53db4b6eae5e9d5fff1888d7ed94",
+        "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Even an aggressive moratorium may not be enough to stop this huge datacenter",
-        "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-        "published_at": "2026-12-03T13:00:52Z",
-        "image": "https://i.guim.co.uk/img/media/9a59e6928f45c411f235c3cea7db130488cee0cf/729_0_4633_3706/master/4633.jpg?width=460&quality=85&auto=format&fit=max&s=abb98922617c9156ea363e0d41cbe2d7",
-        "summary": "The Tonawanda Seneca Nation in New York is fighting plans to build a hyperscale datacenter next to a cherished forest When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation…"
+        "title": "The stuff of nightmares! What wakes Guardian readers in a cold sweat at 4am? | First Dog on the Moon",
+        "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/climate-doom-needing-to-pee-what-wakes-guardian-readers-in-a-cold-sweat-at-4am",
+        "published_at": "2026-12-04T06:06:05Z",
+        "image": "https://i.guim.co.uk/img/media/d68f7160e26718bece99b9bf7d03ec3d8db08057/0_79_791_633/master/791.jpg?width=460&quality=85&auto=format&fit=max&s=74d9c22c14ccb49321c8376de5fa963d",
+        "summary": "The stuff of nightmares! Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Northern Mercury from BepiColombo",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+        "published_at": "2026-12-04T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip",
+        "summary": "Explanation: Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -280,15 +289,6 @@
         "published_at": "2026-12-03T05:05:00Z",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
         "summary": "Explanation: Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "The Curious Case of Abell 35",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-        "published_at": "2026-12-02T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg?w=5733&h=4325&fit=clip",
-        "summary": "Explanation: Is it a planetary nebula ? A bow shock ? Or a Strömgren sphere ? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas . Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers…"
       }
     ]
   }
