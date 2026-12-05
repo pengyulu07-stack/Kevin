@@ -11,12 +11,13 @@
     if(!data||typeof data!=='object')return {};
     const text=(v,max=160)=>String(v||'').slice(0,max);
     const tracks=(Array.isArray(data.tracks)?data.tracks:[]).slice(0,100).map(row=>({id:text(row.id,30),title:text(row.title),artist:text(row.artist),trackNumber:Math.max(1,Math.min(999,Number(row.trackNumber)||1)),discNumber:Math.max(1,Math.min(99,Number(row.discNumber)||1)),source_url:safe(row.source_url,'source'),previewUrl:safe(row.previewUrl,'preview')})).filter(row=>row.id&&row.title&&row.source_url);
-    return {provider:'apple',collectionId:text(data.collectionId,30),trackId:text(data.trackId,30),title:text(data.title),artist:text(data.artist),releaseDate:text(data.releaseDate,30),artworkUrl:safe(data.artworkUrl,'art'),source_url:safe(data.source_url,'source'),entryTrackId:text(data.entryTrackId,30),tracks};
+    const result={provider:'apple',collectionId:text(data.collectionId,30),trackId:text(data.trackId,30),title:text(data.title),artist:text(data.artist),releaseDate:text(data.releaseDate,30),artworkUrl:safe(data.artworkUrl,'art'),source_url:safe(data.source_url,'source'),entryTrackId:text(data.entryTrackId,30),tracks};
+    const presentation=window.AilleursShareDesign?.sanitize(data.presentation,result);if(presentation)result.presentation=presentation;return result;
   }
   function dataFor(form){
     let data;try{data=sanitize(JSON.parse(form.dataset.catalogData||'{}'));}catch{return {};}
     if(norm(data.title)!==norm(form.elements.title.value)||norm(data.artist)!==norm(form.elements.artist.value))return {};
-    return data;
+    const chosen=window.AilleursShareDesign?.current(form,data);if(chosen!==undefined){delete data.presentation;if(chosen)data.presentation=chosen;}return data;
   }
   function artFor(song){
     const bundled=sanitize(song?.catalog_data).artworkUrl;if(bundled)return bundled;

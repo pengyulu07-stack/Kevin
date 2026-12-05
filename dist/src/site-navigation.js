@@ -423,11 +423,12 @@
   window.addEventListener('daytone:calendar-day',()=>void render());
   window.addEventListener('daytone:language',()=>{if(app.getScreen()==='welcome')void render();});
   window.addEventListener('daytone:screen-changed',event=>{navState(event.detail.screen);if(event.detail.screen==='welcome')void render();else if(['following','explore'].includes(event.detail.screen))void renderCollection(event.detail.screen);else roomCache.clear();});
-  window.addEventListener('daytone:songs-loaded',()=>{monthCache=null;if(app.getScreen()==='welcome')void render();else if(app.getScreen()==='explore')void renderCollection('explore');});
-  window.addEventListener('daytone:posts-changed',()=>{roomCache.clear();if(app.getScreen()==='welcome')void render();else if(app.getScreen()==='explore')void renderCollection('explore');});
-  window.addEventListener('daytone:forum-edited',()=>{roomCache.clear();if(app.getScreen()==='welcome')void render();else if(app.getScreen()==='explore')void renderCollection('explore');});
+  window.addEventListener('daytone:day',()=>{if(app.getScreen()==='explore'&&libraryView==='selection')void renderCollection('explore');});
+  window.addEventListener('daytone:songs-loaded',()=>{monthCache=null;if(app.getScreen()==='welcome')void render();else if(app.getScreen()==='explore'&&libraryView!=='selection')void renderCollection('explore');});
+  window.addEventListener('daytone:posts-changed',()=>{roomCache.clear();if(app.getScreen()==='welcome')void render();else if(app.getScreen()==='explore'&&libraryView!=='selection')void renderCollection('explore');});
+  window.addEventListener('daytone:forum-edited',()=>{roomCache.clear();if(app.getScreen()==='welcome')void render();else if(app.getScreen()==='explore'&&libraryView!=='selection')void renderCollection('explore');});
   let lastFocusRefresh=0;
-  const refreshOnReturn=()=>{if(document.hidden||Date.now()-lastFocusRefresh<15000)return;lastFocusRefresh=Date.now();monthCache=null;roomCache.clear();const screen=app.getScreen();if(screen==='welcome')void render();else if(screen==='explore')void renderCollection('explore');};
+  const refreshOnReturn=()=>{if(document.hidden||Date.now()-lastFocusRefresh<15000)return;lastFocusRefresh=Date.now();monthCache=null;roomCache.clear();const screen=app.getScreen();if(screen==='welcome')void render();else if(screen==='explore'&&libraryView!=='selection')void renderCollection('explore');};
   window.addEventListener('focus',refreshOnReturn);
   document.addEventListener('visibilitychange',refreshOnReturn);
   let liveDate=today();

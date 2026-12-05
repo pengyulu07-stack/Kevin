@@ -4,6 +4,12 @@
   const plain=value=>new DOMParser().parseFromString(String(value||''),'text/html').body.textContent.trim();
   const safeImage=value=>{try{const url=new URL(value);return url.protocol==='https:'&&(['upload.wikimedia.org','thumb.wikimedia.org'].includes(url.hostname))?url.href:'';}catch{return '';}};
   const safePage=value=>{try{const url=new URL(value);return url.protocol==='https:'&&url.hostname==='commons.wikimedia.org'?url.href:'';}catch{return '';}};
+  function allowedLicense(name,url){
+    if(/(?:all rights|non.?commercial|no.?deriv|\bNC\b|\bND\b|unknown)/i.test(name||''))return false;
+    try{const u=new URL(url);if(u.protocol!=='https:'||u.hostname!=='creativecommons.org')return false;
+      return /^(?:CC BY(?:-SA)? \d(?:\.\d)?|CC0(?: 1\.0)?|Public domain)$/i.test(name||'') && /^\/(?:licenses\/by(?:-sa)?\/[1-4]\.0|publicdomain\/(?:zero|mark)\/1\.0)\/?$/.test(u.pathname);
+    }catch{return false;}
+  }
   function matchesArtist(artist,categories,title=''){
     const name=normalize(artist),tags=categories.map(normalize);
     if(name==='beyond'&&/beyond the black/i.test(title+' '+categories.join(' ')))return false;
@@ -20,17 +26,17 @@
       const file=page.imageinfo?.[0],meta=file?.extmetadata||{};
       const title=String(page.title||'').replace(/^File:/i,'').replace(/\.[^.]+$/,'').replaceAll('_',' ');
       const src=safeImage(file?.thumburl||''),pageUrl=safePage(file?.descriptionurl||'');
-      const license=plain(meta.LicenseShortName?.value),credit=plain(meta.Artist?.value||meta.Credit?.value).split(/\n+/)[0].trim().slice(0,90);
+      const license=plain(meta.LicenseShortName?.value),licenseUrl=plain(meta.LicenseUrl?.value),credit=plain(meta.Artist?.value||meta.Credit?.value).split(/\n+/)[0].trim().slice(0,90);
       const categories=String(meta.Categories?.value||'').split('|');
       const identified=matchesArtist(artist,categories,title);
       const wrongIdentity=name==='beyond'&&/beyond the black/i.test(title+' '+String(meta.Categories?.value||''));
       const nonSubject=/(?:\bhouse\b|\bavenue\b|\bstreet\b|\broad\b|\bplaque\b|\bmemorial\b|\bstatue\b|\bgrave\b|\bmural\b|\bposter\b|\blogo\b|\bpainting\b|\bdrawing\b|\bsketch\b|\bwatercolou?r\b|\bpeinture\b)/i.test(title);
       const nonPhotoCategory=/(?:paintings|drawings|sketches|illustrations|watercolours|portraits in art) of /i.test(meta.Categories?.value||'');
-      if(wrongIdentity||!src||!pageUrl||!license||!file?.mime?.startsWith('image/')||!normalize(title).includes(name)||!identified||nonSubject||nonPhotoCategory||seen.has(pageUrl)||/accuracy disputes|logos|signatures|in art|album covers/i.test(meta.Categories?.value||''))return [];
+      if(wrongIdentity||!src||!pageUrl||!allowedLicense(license,licenseUrl)||!credit||!file?.mime?.startsWith('image/')||!normalize(title).includes(name)||!identified||nonSubject||nonPhotoCategory||seen.has(pageUrl)||/accuracy disputes|logos|signatures|in art|album covers/i.test(meta.Categories?.value||''))return [];
       const rawDescription=plain(meta.ImageDescription?.value);
       const description=/collectie|archief|reportage|file description/i.test(rawDescription)?'':rawDescription.split(/\n+/)[0].trim().slice(0,180);
       const eventKey=normalize(title.replace(/\s*(?:[(_-]\s*)?(?:0?[1-9]|1[0-9])\)?$/,'')||title);
-      seen.add(pageUrl);return [{src,pageUrl,title:description&&normalize(description).includes(name)?description:title,credit:credit||'Wikimedia Commons',license,eventKey}];
+      seen.add(pageUrl);return [{src,pageUrl,title:description&&normalize(description).includes(name)?description:title,credit:credit||'Wikimedia Commons',license,licenseUrl,eventKey,relationship:'Artist photograph; recording-session relation not established',rightsReview:'declared_open_license_source_check_required'}];
     }).slice(0,12);
   }
   async function search(artist){
@@ -40,6 +46,7 @@
     for(let i=0;i<12;i++)for(const group of groups){const item=group[i];if(item&&!seen.has(item.pageUrl)){seen.add(item.pageUrl);result.push(item);}}
     return result.slice(0,12);
   }
+  window.AilleursPhotoSearch={search,matchesArtist,allowedLicense};
   function setup(){
     const form=document.getElementById('upload-form'),artist=form?.elements.artist;
     if(!artist)return;
@@ -56,7 +63,7 @@
       grid.replaceChildren();chosen=[];
       const captions=new Set(),events=new Set();
       for(const item of items){const key=normalize(item.title),event=item.eventKey||key;if(!captions.has(key)&&!events.has(event)){chosen.push(item);captions.add(key);events.add(event);}if(chosen.length===4)break;}
-      status.textContent=items.length?items.length+' sourced photos found'+(normalize(artist.value)==='madvillain'?' of MF DOOM and Madlib, the members of Madvillain':'')+' · '+chosen.length+' selected. Review or change them below.':'No clearly named, credited Commons photographs found. You can publish without extras.';
+      status.textContent=items.length?items.length+' sourced photos found'+(normalize(artist.value)==='madvillain'?' of MF DOOM and Madlib, the members of Madvillain':'')+' · '+chosen.length+' selected'+(chosen.length<4?' · '+(4-chosen.length)+' more accurate photos needed for the default four':'')+'. Review each source and license below.':'No clearly named, credited Commons photographs found. You can publish without extras.';
       for(const item of items){
         const label=document.createElement('label');label.className='song-photo-option';
         const check=document.createElement('input');check.type='checkbox';check.checked=chosen.includes(item);check.setAttribute('aria-label','Include '+item.title);

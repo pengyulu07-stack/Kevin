@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "articles": [
+    {
+      "id": "REC-ARTICLE-724466700",
+      "identity": {
+        "trackId": 724466700,
+        "collectionId": 724466069,
+        "trackName": "Teardrop",
+        "artistName": "Massive Attack",
+        "collectionName": "Mezzanine",
+        "releaseDate": "1998-04-20T07:00:00Z",
+        "trackNumber": 3,
+        "discNumber": 1,
+        "trackTimeMillis": 330773,
+        "trackViewUrl": "https://music.apple.com/us/album/teardrop/724466069?i=724466700&uo=4"
+      },
+      "headline": {
+        "zh": "让另一种声音进入《Mezzanine》",
+        "en": "Teardrop"
+      },
+      "body": {
+        "zh": "《Teardrop》让《Mezzanine》的合作关系变得具体：站到前景的是 Cocteau Twins 的歌者 Elizabeth Fraser。Nate Patrin 的评论把她的声音与制作中的压迫感并置。这是一种有署名出处的阅读，不必被统一成一条情绪标签。不同声音之间的关系，也比单一的风格名称更值得追踪。\n\n把它接回专辑第三轨的位置，可以提出更细的聆听问题：歌声是在消解紧张，还是让紧张更清楚？也可以比较她在同张专辑其他曲目中的作用。这里保留的是《Mezzanine》目录中的专辑录音，不把音乐录像、现场演出或翻唱当成同一个声音对象。",
+        "en": "Elizabeth Fraser’s guest vocal brings a distinct voice into Mezzanine. Nate Patrin’s review considers that voice alongside the record’s tension. Rather than reducing this relationship to a mood tag, compare the voices across the album sequence. This entry identifies the album catalog recording, separately from covers or live performances."
+      },
+      "identity_caveats": [
+        "Apple URL text extraction opens album landing, not a new sample or waveform identity verification.",
+        "No recording audition, mastering comparison or award research completed; no awards asserted."
+      ],
+      "related_documents": [
+        {
+          "source_id": "P17",
+          "type": "signed_album_criticism",
+          "relation": "Directly discusses this track and guest singer",
+          "access": "external article",
+          "read_scope": "selected guest-vocal section actually read",
+          "full_text_processing": "not permitted/implemented"
+        }
+      ],
+      "sources": [
+        {
+          "id": "AMA",
+          "url": "https://music.apple.com/us/album/teardrop/724466069?i=724466700",
+          "title": "Mezzanine / Teardrop catalog landing",
+          "author": "Apple Music / Virgin record metadata",
+          "date": "1998-04-20",
+          "kind": "release_metadata",
+          "read": "Actual album header/editorial introductory text/release line9–19; exact provider track IDs come from local200-row manifest, not a new audio fingerprint",
+          "rights": "Metadata reference; no audio download, lyrics reproduction or cover import"
+        },
+        {
+          "id": "P17",
+          "url": "https://pitchfork.com/reviews/albums/22703-mezzanine/",
+          "title": "Mezzanine",
+          "author": "Nate Patrin",
+          "date": "2017-01-08",
+          "kind": "signed_criticism",
+          "read": "Reopened selected main review, particularly guest-vocal sections lines75–95; no music listened this batch",
+          "rights": "All rights reserved; no text cache/import; bounded original own-word criticism reference"
+        }
+      ],
+      "reviewed_at": "2026-12-05",
+      "review_scope": "Source-based editorial note; no new audio comparison or full-book reading.",
+      "version": 1
+    },
+    {
+      "id": "REC-ARTICLE-724466834",
+      "identity": {
+        "trackId": 724466834,
+        "collectionId": 724466069,
+        "trackName": "Inertia Creeps",
+        "artistName": "Massive Attack",
+        "collectionName": "Mezzanine",
+        "releaseDate": "1998-04-20T07:00:00Z",
+        "trackNumber": 4,
+        "discNumber": 1,
+        "trackTimeMillis": 357133,
+        "trackViewUrl": "https://music.apple.com/us/album/inertia-creeps/724466069?i=724466834&uo=4"
+      },
+      "headline": {
+        "zh": "推进与停滞同时发生",
+        "en": "Inertia Creeps"
+      },
+      "body": {
+        "zh": "《Inertia Creeps》的题目，可以从 Robert Del Naja 对创作的回忆进入。他在1998年接受 Anil Prasad 采访时，把歌曲联系到一段明知应该离开、却仍停留其中的关系：想向前，又被自己拉回去。音乐素材的另一条来路则是伊斯坦布尔；他回忆把当地夜间演出带来的磁带带进录音室，再与 Andrew Vowles 一起发展节拍。\n\n因此，旅行、录音材料和个人经验在这里不是三段无关的传记。可以把反复的节拍当作一个待检验的问题：重复推动了歌曲，还是制造了无法离开的感觉？采访给出的是创作者当时的说法，不能代替听众的判断，也不足以把一段具体声音概括为整个地区的音乐。",
+        "en": "In a 1998 interview, Robert Del Naja connected Inertia Creeps with a relationship caught between leaving and remaining. He also recalled bringing tapes from Istanbul into the studio and developing a beat with Andrew Vowles. Treat this as situated first-person testimony, and hear what repetition does without turning one borrowed sound into a description of a whole culture."
+      },
+      "identity_caveats": [
+        "First-person recollection is attributed, not independently verified sample provenance.",
+        "No specific Istanbul source recording, traditional genre, sample clearance or lyric text is asserted."
+      ],
+      "related_documents": [
+        {
+          "source_id": "I98",
+          "type": "contemporaneous_creator_interview",
+          "relation": "A specific Q&A concerns this track",
+          "access": "free original external interview",
+          "read_scope": "specific Q&A re-read; composition-method context selected",
+          "full_text_processing": "no full-text copy/ingestion"
+        }
+      ],
+      "sources": [
+        {
+          "id": "I98",
+          "url": "https://www.innerviews.org/inner/massive-1",
+          "title": "Massive Attack — Friendly Fire",
+          "author": "Anil Prasad; Robert Del Naja and Andrew Vowles interviewees",
+          "date": "1998",
+          "kind": "first_person_interview",
+          "read": "Reopened actual text: composition methods and Inertia Creeps Q&A, extracted lines 96–113; earlier complete text reading separately recorded",
+          "rights": "All rights reserved; own short attributed paraphrase and external link only; no interview copy"
+        },
+        {
+          "id": "AMA",
+          "url": "https://music.apple.com/us/album/teardrop/724466069?i=724466700",
+          "title": "Mezzanine / Teardrop catalog landing",
+          "author": "Apple Music / Virgin record metadata",
+          "date": "1998-04-20",
+          "kind": "release_metadata",
+          "read": "Actual album header/editorial introductory text/release line9–19; exact provider track IDs come from local200-row manifest, not a new audio fingerprint",
+          "rights": "Metadata reference; no audio download, lyrics reproduction or cover import"
+        }
+      ],
+      "reviewed_at": "2026-12-05",
+      "review_scope": "Source-based editorial note; no new audio comparison or full-book reading.",
+      "version": 1
+    },
+    {
+      "id": "REC-ARTICLE-1558162311",
+      "identity": {
+        "trackId": 1558162311,
+        "collectionId": 1558162066,
+        "trackName": "Potholderz (feat. Count Bass D)",
+        "artistName": "MF DOOM",
+        "collectionName": "MM..FOOD (Deluxe Edition)",
+        "releaseDate": "2004-11-16T12:00:00Z",
+        "trackNumber": 3,
+        "discNumber": 1,
+        "trackTimeMillis": 200653,
+        "trackViewUrl": "https://music.apple.com/us/album/potholderz-feat-count-bass-d/1558162066?i=1558162311&uo=4"
+      },
+      "headline": {
+        "zh": "把合作写进唱片的身份",
+        "en": "Potholderz (feat. Count Bass D)"
+      },
+      "body": {
+        "zh": "《Potholderz》把《MM..FOOD》的视野打开到 Count Bass D。WESU 的采访导言明确指出，他既参与演唱，也制作了这首曲目；两人的合作在《Dwight Spitz》里已经出现。回到这条关系，歌曲就不只是 DOOM 一个人的语言展示，还可以成为进入另一位音乐人创作的入口。\n\n在同次采访中，Count Bass D 把自己的制作形容为寻找愿意反复听的片段，而不是先猜市场会喜欢什么。这是理解其工作取向的线索，不是本曲每个采样来源的证明。听这首歌时，可以留意两位表演者怎样在同一循环里接续。当前条目指向《MM..FOOD (Deluxe Edition)》目录；2024年另行发行的周年版加入了额外材料，不能用它的曲目数替换这张版本。",
+        "en": "Count Bass D is both a guest performer and the track’s producer, according to WESU’s interview introduction. The collaboration also opens a path back to Dwight Spitz. His comments on choosing loops illuminate a working attitude, not a verified sample list. This entry retains the catalog Deluxe Edition identity separately from the 2024 anniversary release."
+      },
+      "identity_caveats": [
+        "Local album holds16 rows; current Apple landing reports17 songs; no silent track-list overwrite.",
+        "The2024announcement concerns26-track20th Anniversary release, not local collection1558162066.",
+        "Guest/production credit independently confirmed only by university-radio article intro this batch; original sleeve credits and sample list still unverified."
+      ],
+      "related_documents": [
+        {
+          "source_id": "W13",
+          "type": "creator_interview",
+          "relation": "Guest producer discusses his approach; intro identifies track collaboration",
+          "access": "external original interview",
+          "read_scope": "selected interview and actual introduction",
+          "full_text_processing": "no open license established"
+        },
+        {
+          "source_id": "R24",
+          "type": "release_document",
+          "relation": "Separates2024anniversary edition",
+          "access": "official label announcement",
+          "read_scope": "announcement body read",
+          "full_text_processing": "no reuse license"
+        }
+      ],
+      "sources": [
+        {
+          "id": "W13",
+          "url": "https://www.wesufm.org/2013/09/10/intervew-with-count-bass-d-for-deluxe-edition-of-dwight-spitz/",
+          "title": "Intervew with Count Bass D for Deluxe Edition of Dwight Spitz",
+          "author": "WESU byline wesugm; interviewer not personally named on page; Count Bass D interviewee",
+          "date": "2013-09-10",
+          "kind": "community_university_radio_interview",
+          "read": "Article intro and selected Q&A lines7–28,33–46,71–80 actually read; no audio/documentary watched; interview entirety not claimed",
+          "rights": "No open reuse license established; external link and bounded own-word notes only"
+        },
+        {
+          "id": "R24",
+          "url": "https://rhymesayers.com/blogs/news/celebrating-20-years-of-mf-dooms-mm-food",
+          "title": "Celebrating 20 Years of MM..FOOD!",
+          "author": "Rhymesayers Entertainment",
+          "date": "2024-10-08",
+          "kind": "label_release_announcement",
+          "read": "Actual announcement lines157–173 read; seven interview clips mentioned, not listened",
+          "rights": "Label promotional text/images protected; no downloaded images or interview clips"
+        },
+        {
+          "id": "AP",
+          "url": "https://music.apple.com/us/album/potholderz-feat-count-bass-d/1558162066?i=1558162311",
+          "title": "MM..FOOD (Deluxe Edition) / Potholderz catalog landing",
+          "author": "Apple Music / Rhymesayers metadata",
+          "date": "2004-11-16",
+          "kind": "release_metadata_and_editorial",
+          "read": "Actual editorial text and release/version lines16–40; links distinguish17-track Deluxe and26-track20th anniversary",
+          "rights": "Metadata reference and bounded own notes; no lyric/audio/cover copy"
+        }
+      ],
+      "reviewed_at": "2026-12-05",
+      "review_scope": "Source-based editorial note; no new audio comparison or full-book reading.",
+      "version": 1
+    },
+    {
+      "id": "REC-ARTICLE-20833584",
+      "identity": {
+        "trackId": 20833584,
+        "collectionId": 20833577,
+        "trackName": "Jóga",
+        "artistName": "Björk",
+        "collectionName": "Homogenic",
+        "releaseDate": "1997-09-15T07:00:00Z",
+        "trackNumber": 2,
+        "discNumber": 1,
+        "trackTimeMillis": 304427,
+        "trackViewUrl": "https://music.apple.com/us/album/j%C3%B3ga/20833577?i=20833584&uo=4"
+      },
+      "headline": {
+        "zh": "把自然写成节拍，而不是风景标签",
+        "en": "Jóga"
+      },
+      "body": {
+        "zh": "《Jóga》把《Homogenic》的两种力量放在一起：弦乐与被精细组织的电子节拍。Björk 在《Sonic Symbolism》中回忆，她与 Markus Dravs 长期建立节拍素材库，再把不同片段分配给歌曲的段落；她还特别区分，Mark Bell 为本曲加入的是副歌低音，而不是那套主节拍。这个说明提醒我们，不应把所有电子声音都归给同一个合作者。\n\n她在另一场采访中拒绝把冰岛身份变成精灵式想象。因而，“火山”更适合当作创作者形容声音的比喻，而不是声源检测结果。听众可以比较弦乐与节拍如何相互支撑，也可继续读关于专辑的研究。这里采用《Homogenic》第二轨，官方商店里的单曲重发与多种混音另算。",
+        "en": "Jóga joins strings with deliberately assembled electronic rhythm. In a reproduced Sonic Symbolism transcript, Björk distinguishes her beat-bank work with Markus Dravs from Mark Bell’s chorus bass contribution. Her “volcanic” description is an artistic metaphor, not evidence that a sound was recorded from a volcano. Keep this Homogenic album item separate from the single’s numerous mixes."
+      },
+      "identity_caveats": [
+        "Local API releaseDate1997-09-15 differs from current same Apple album page1997-09-20; no universal exact release date asserted.",
+        "Sonic Symbolism read as third-party transcript, not checked against original audio. Original Mailchimp episode URL redirects to homepage.",
+        "No ISRC/mastering/audio comparison; 2008single, remixes and2024immersive upload metadata not conflated."
+      ],
+      "related_documents": [
+        {
+          "source_id": "PDF",
+          "type": "specialist_music_book_sample",
+          "title": "Björk’s Homogenic",
+          "author": "Emily Mackay",
+          "publisher": "Bloomsbury Academic",
+          "year": 2017,
+          "identifiers": {
+            "isbn_epdf": "9781501322730",
+            "isbn_paperback": "9781501322747",
+            "isbn_epub": "9781501322754",
+            "lccn": "2017013557"
+          },
+          "landing_url": "https://www.bloomsbury.com/uk/bj%C3%B6rks-homogenic-9781501322754/",
+          "sample_url": "https://api.pageplace.de/preview/DT0400.9781501322730_A30892212/preview-9781501322730_A30892212.pdf",
+          "access": "16-page lawful commercial preview; full book purchase/library, not free complete book",
+          "read_scope": "PDF title/copyright pp4–5; introduction pp9–11 = printed1–3",
+          "relation": "Book’s introduction explicitly frames album production, individual agency/collaboration, nature/technology; full chapters not read",
+          "reader_use": "external preview and publisher/library link",
+          "research_use": "own selected-page notes only; no full-text/semantic corpus or third-party image reuse",
+          "article_claims_supported": "further reading rationale only; source is not used as proof for unread chapters"
+        }
+      ],
+      "sources": [
+        {
+          "id": "S22",
+          "url": "https://www.bjork.fr/Sonic-Symbolism-Homogenic",
+          "title": "Sonic Symbolism S1:E3 Homogenic — transcript reproduction",
+          "author": "Speakers Björk, Oddný Eir and Ásmundur Jónsson; transcript hosted by independent fan archive",
+          "date": "2022-09-01",
+          "kind": "reproduced_first_person_transcript",
+          "read": "Actual transcript selected lines195–208 and250–275 read; audio not listened and transcript not checked against recording",
+          "rights": "No transcript reuse license established; link + own bounded paraphrase; hosting is not original podcast publisher"
+        },
+        {
+          "id": "T15",
+          "url": "https://time.com/3731906/bjork-moma-retrospective/",
+          "title": "Björk Is Your Tour Guide: Her Stories About the MOMA Exhibit",
+          "author": "Isaac Guzman interviewing Björk",
+          "date": "2015-03-05",
+          "kind": "first_person_interview",
+          "read": "Actual Homogenic cover section lines157–166 read; subscription/promotional material elsewhere ignored",
+          "rights": "All rights reserved; no image copied; bounded source-linked paraphrase"
+        },
+        {
+          "id": "BJ",
+          "url": "https://shop.bjork.com/products/bjork-joga",
+          "title": "Björk — Jóga",
+          "author": "Björk Official Store / One Little Independent account link",
+          "date": null,
+          "kind": "official_release_product",
+          "read": "Actual description and full11-item track list lines93–109; no purchase or playback",
+          "rights": "Protected packaging/product photos; no open license; external link only"
+        },
+        {
+          "id": "AJ",
+          "url": "https://music.apple.com/us/album/j%C3%B3ga/20833577?i=20833584",
+          "title": "Homogenic / Jóga catalog landing",
+          "author": "Apple Music / Elektra metadata",
+          "date": "1997-09-20 on current page; differs from saved API date",
+          "kind": "release_metadata",
+          "read": "Actual introduction and release lines17–23; current date differs from November19 saved manifest",
+          "rights": "Metadata reference; no audio, lyrics or image copying"
+        },
+        {
+          "id": "PDF",
+          "url": "https://api.pageplace.de/preview/DT0400.9781501322730_A30892212/preview-9781501322730_A30892212.pdf",
+          "title": "Homogenic — authorized preview",
+          "author": "Emily Mackay; Bloomsbury Academic",
+          "date": "2017",
+          "kind": "publisher_preview_pdf",
+          "read": "Actual16-page preview text: PDF title/copyright pages4–5 and introduction pages9–11 (printed1–3); not entire preview or book; no visual screenshot verified",
+          "rights": "All rights reserved; reader external sample only; no full-text corpus/republication or full-book claim"
+        }
+      ],
+      "reviewed_at": "2026-12-05",
+      "review_scope": "Source-based editorial note; no new audio comparison or full-book reading.",
+      "version": 1
+    }
+  ]
+}

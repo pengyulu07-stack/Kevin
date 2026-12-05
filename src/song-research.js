@@ -46,7 +46,7 @@
         const figure=document.createElement('figure'),img=document.createElement('img');img.src=src.href;img.alt=item.title||song.artist;img.loading='lazy';
         const caption=document.createElement('figcaption');caption.textContent=item.title||song.artist;
         const credit=document.createElement('a');credit.href=page.href;credit.target='_blank';credit.rel='noopener noreferrer';credit.textContent=(item.credit||'Wikimedia Commons')+' · '+(item.license||'source');
-        img.addEventListener('error',()=>figure.remove(),{once:true});figure.append(img,caption,credit);grid.append(figure);
+        img.addEventListener('error',()=>figure.remove(),{once:true});figure.append(img,caption,credit);if(window.AilleursPhotoSearch?.allowedLicense(item.license,item.licenseUrl)){const terms=document.createElement('a');terms.href=item.licenseUrl;terms.target='_blank';terms.rel='noopener noreferrer';terms.textContent=word('许可条款 ↗','License terms ↗');figure.append(terms);}grid.append(figure);
       }catch{/* A broken remote image should not hide the song. */}
     }
     block.append(grid);section.after(block);
@@ -68,6 +68,7 @@
   async function mount(host,song){
     if(!host||!song?.title||!song?.artist)return;
     const section=panel();const comments=host.querySelector('.comment-section');if(comments)comments.before(section);else host.append(section);
+    const admitted=await window.AilleursRecordingResearch?.mount(section,song);if(admitted){section.hidden=false;gallery(section,song);return;}
     let source=song.share_type==='album'?await window.AilleursWorkResearch?.lookup(song.title,song.artist,'music'):await lookup(song.title,song.artist);if(source&&song.share_type==='album')source={...source,scope:'album'};
     if(!source&&song.album&&window.AilleursWorkResearch){const found=await window.AilleursWorkResearch.lookup(song.album,song.artist,'music');source=found?{...found,scope:'album'}:null;}
     if(section.isConnected){show(section,source);gallery(section,song);}

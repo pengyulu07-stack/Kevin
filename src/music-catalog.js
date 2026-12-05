@@ -5,14 +5,14 @@
   let manifest;
   const ready=fetch(new URL('music-catalog.json?v=20261119h2',document.baseURI)).then(r=>{if(!r.ok)throw Error('catalog');return r.json();}).then(data=>{manifest=data;return data;}).catch(()=>null);
   const albumFor=row=>manifest?.albums.find(album=>String(album.id)===String(row.collectionId));
-  function asSong(row){const album=albumFor(row);return {id:'catalog-'+row.trackId,title:row.trackName,artist:row.artistName,album:row.collectionName,source_url:row.trackViewUrl,previewUrl:row.previewUrl,catalogCover:album?.cover||row.artworkUrl100,nickname:'AILLEURS',catalog:true,print:album&&{title:album.title,artist:album.artist,src:album.cover,source:album.source}};}
+  function asSong(row){const album=albumFor(row);return {id:'catalog-'+row.trackId,title:row.trackName,artist:row.artistName,album:row.collectionName,source_url:row.trackViewUrl,previewUrl:row.previewUrl,catalogCover:album?.cover||row.artworkUrl100,nickname:'AILLEURS',catalog:true,catalog_data:{provider:'apple',trackId:String(row.trackId),collectionId:String(row.collectionId),title:row.trackName,artist:row.artistName},print:album&&{title:album.title,artist:album.artist,src:album.cover,source:album.source}};}
   const active=day=>{
     if(!manifest||day<'2026-11-18')return [];
     const elapsed=Math.floor((Date.parse(day+'T12:00:00Z')-Date.parse('2026-11-18T12:00:00Z'))/86400000);
     const rows=manifest.tracks,start=((elapsed*2)%rows.length+rows.length)%rows.length;
     return Array.from({length:Math.min(100,rows.length)},(_,i)=>rows[(start+i)%rows.length]);
   };
-  function open(row){const album=albumFor(row);if(album)window.AilleursEditorial?.open({title:album.title,artist:album.artist,src:album.cover,source:album.source},'music');else if(row.collectionId&&row.trackViewUrl)window.AilleursEditorial?.open({title:row.collectionName,artist:row.artistName,src:row.artworkUrl100?.replace(/100x100bb/,'600x600bb'),source:row.collectionViewUrl||row.trackViewUrl},'music');}
+  function open(row){const album=albumFor(row);if(album)window.AilleursEditorial?.open({title:album.title,artist:album.artist,src:album.cover,source:album.source,recording:row},'music');else if(row.collectionId&&row.trackViewUrl)window.AilleursEditorial?.open({title:row.collectionName,artist:row.artistName,src:row.artworkUrl100?.replace(/100x100bb/,'600x600bb'),source:row.collectionViewUrl||row.trackViewUrl,recording:row},'music');}
   async function mount(host,day){
     const data=await ready;if(!data||!host.isConnected)return;
     const zh=window.DaytoneLanguage?.get()==='zh',section=document.createElement('section');section.className='music-recordings';

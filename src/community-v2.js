@@ -134,6 +134,7 @@
     const albumIndex=(window.AilleursMusicCovers||[]).findIndex(print=>print.title.normalize('NFKC').toLocaleLowerCase()===String(song.album||'').normalize('NFKC').toLocaleLowerCase());
     const theme=window.AilleursAlbumThemes?.[albumIndex];
     for(const [key,value] of Object.entries({'--record-paper':theme?.paper||'#191b1d','--record-panel':theme?.panel||'#232527','--record-accent':theme?.accent||'#d69270'}))view.style.setProperty(key,value);
+    window.AilleursShareDesign?.apply(view,song);
     const chosen=song.video_url||song.source_url;
     const player=chosen?musicEmbed(chosen):null;
     const hasSharedVideo=Boolean(player?.classList.contains('video-player'));
@@ -143,6 +144,7 @@
     const retainedVideo=host.dataset.songId===String(song.id)&&host.dataset.videoKey===videoKey?host.querySelector('.song-inline-video'):null;
     host.dataset.songId=String(song.id);host.dataset.videoKey=videoKey;if(retainedVideo)retainedVideo.remove();
     host.replaceChildren(createCard(song,rank,true));
+    if(view.classList.contains('share-design-applied'))window.AilleursShareDesign?.organize(host);
     window.AilleursMusicSharing?.mountAlbum(host,song);
     if(hasSharedVideo||choices.length){
       const area=retainedVideo||make('section','song-inline-video');

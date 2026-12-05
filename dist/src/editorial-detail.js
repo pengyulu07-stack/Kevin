@@ -542,7 +542,7 @@
     for (const [target, label] of items) {
       const button = make('button', '', label); button.type = 'button';
       button.addEventListener('click', () => {
-        const destination=dialog.querySelector('#editorial-' + target);if(!destination)return;
+        const destination=target==='about'?(dialog.querySelector('.recording-research')||dialog.querySelector('#editorial-about')):dialog.querySelector('#editorial-'+target);if(!destination)return;
         destination.tabIndex=-1;
         destination.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block: 'start' });
         destination.focus({preventScroll:true});
@@ -552,10 +552,12 @@
     dialog.append(tabs);
     const body = make('div', 'editorial-detail-body'); dialog.append(body);
     if(window.DaytoneListen?.presentReader)window.DaytoneListen.presentReader(dialog);else dialog.showModal();
-    if (room === 'music') void albumContent(print, body, id);
+    dialog.scrollTop=0;
+    if (room === 'music') { if(print.recording) void window.AilleursRecordingResearch?.mount(body,print.recording); void albumContent(print, body, id); }
     else if (room === 'art') void artContent(print, body, id);
     else if (room === 'books') void bookContent(print, body, id);
     else filmContent(print, body);
+    window.AilleursBibliography?.mount(body,{title:titleOnly(print),creator:print.artist||'',domain:room});
     const comments = section(body, t('评论', 'Comments'), 'discussion');
     void discussion(comments, print, room, id);
   }
