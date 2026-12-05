@@ -18,6 +18,13 @@
   let monthCursor = day.slice(0, 7);
   let posts = [], postReactions = new Map(), postComments = new Map(), postCommentLikes = new Map();
   let selectedPostId = null, selectedSongId = null, selectedSong = null, loadId = 0;
+  let renderedReadingRevision=null,pendingReadingRevision=null;
+  const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(k=>[k,canonical(value[k])])):value;
+  function readingRevision(song){
+    const fields=['id','owner_id','title','artist','album','nickname','note','audio_path','cover_path','source_url','video_url','catalog_data','media_gallery','genre','genres','language','day','created_at','share_type'];
+    const replies=[...(comments.get(song.id)||[])].sort((a,b)=>String(a.id).localeCompare(String(b.id)));
+    return JSON.stringify(canonical({song:Object.fromEntries(fields.map(k=>[k,song[k]??null])),viewer:[user?.id||null,profile?.nickname||null],votes:[...(votes.get(song.id)||[])].map(v=>v.user_id).sort(),reactions:[...(reactions.get(song.id)||[])].map(r=>[r.user_id,r.emoji]).sort(),comments:replies,commentLikes:replies.map(r=>[r.id,[...(commentLikes.get(r.id)||[])].sort()])}));
+  }
   const screens = { welcome: 'welcome', following:'following-screen', explore:'explore-screen', lobby: 'taxi-lobby', 'music-hub': 'music-hub', playlists: 'playlists-screen', music: 'music-gallery', 'music-all': 'today', group: 'group-screen', forum: 'forum-rank', 'forum-all': 'generic-feed', 'daily-all':'generic-feed', 'film-all':'generic-feed', 'art-all':'generic-feed', 'books-all':'generic-feed' };
   const photoScenes = ['music-1.png', 'music-2.png', 'music-3.png'];
   const dateLabel = value => new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long', timeZone: 'UTC' }).format(new Date(value + 'T12:00:00Z'));
@@ -162,6 +169,7 @@
     const sync=()=>{if(originalHeart){like.textContent=originalHeart.textContent;like.disabled=originalHeart.disabled;like.setAttribute('aria-pressed',originalHeart.getAttribute('aria-pressed')||'false');}};
     if(originalHeart){like.addEventListener('click',()=>originalHeart.click());const observer=new MutationObserver(sync);observer.observe(originalHeart,{attributes:true,childList:true,subtree:true});const cleanup=new MutationObserver(()=>{if(!originalHeart.isConnected){observer.disconnect();cleanup.disconnect();}});cleanup.observe(host,{childList:true,subtree:true});view.addEventListener('close',()=>{observer.disconnect();cleanup.disconnect();},{once:true});sync();actions.append(like);}
     const comment=make('button','','Comment · '+(comments.get(song.id)?.length||0));comment.type='button';comment.addEventListener('click',()=>{const input=host.querySelector('.comment-section textarea');input?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});input?.focus({preventScroll:true});});actions.append(comment);host.prepend(actions);
+    renderedReadingRevision=readingRevision(song);
     showDialog('music-discussion-dialog');view.scrollTop=previousScroll;window.DaytoneListen?.attachTo(view);void window.DaytoneSongResearch?.mount(host,song);void renderSongConnections(song);
   }
   const externalArtistCache=new Map();
@@ -389,7 +397,7 @@
   $v('music-post').addEventListener('click', openUpload);
   $v('show-top-songs').addEventListener('click', () => show('music'));
   $v('show-all-songs').addEventListener('click', () => show('music-all'));
-  window.addEventListener('daytone:songs-loaded', () => { if (screen === 'music') renderMusicGallery(); if (selectedSongId && $v('music-discussion-dialog').open) { const song = songs.find(x => x.id === selectedSongId) || selectedSong; if (song) void openMusicDiscussion(song); } });
+  window.addEventListener('daytone:songs-loaded', () => { if (screen === 'music') renderMusicGallery(); if (selectedSongId && $v('music-discussion-dialog').open) { const song = songs.find(x => x.id === selectedSongId) || selectedSong; if(song){const revision=readingRevision(song);if(revision!==renderedReadingRevision&&revision!==pendingReadingRevision){pendingReadingRevision=revision;void openMusicDiscussion(song).finally(()=>{if(pendingReadingRevision===revision)pendingReadingRevision=null;});}} } });
   window.addEventListener('daytone:open-music-discussion', event => openMusicDiscussion(event.detail.id));
   window.addEventListener('daytone:profile', () => { $v('welcome-name').textContent = profile?.nickname || user?.user_metadata?.nickname || 'friend'; window.DaytoneMusicRooms?.refreshAccount(); });
   window.addEventListener('daytone:forum-edited',()=>{if(postSpace(screen))void loadPosts();});

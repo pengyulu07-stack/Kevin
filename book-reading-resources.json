@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "resources": [
+    {
+      "id": "standardebooks-jane-austen-pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "provider": "Standard Ebooks",
+      "landing_url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+      "toc_url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text",
+      "single_page_url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text/single-page",
+      "imprint_url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text/imprint",
+      "checked_at": "2026-12-06",
+      "edition_en": "Provider-specific English ebook edition. Online reading and downloadable formats use the same provider record.",
+      "edition_zh": "提供方的英文电子书版本；在线阅读与下载格式均对应此版本。",
+      "formats": [
+        {
+          "label": "Compatible EPUB",
+          "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.epub",
+          "device_zh": "大多数设备和应用；Kindle、Kobo另选下列格式",
+          "device_en": "Most devices and apps; choose the separate formats for Kindle or Kobo"
+        },
+        {
+          "label": "AZW3",
+          "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.azw3",
+          "device_zh": "Kindle设备及应用",
+          "device_en": "Kindle devices and apps"
+        },
+        {
+          "label": "KEPUB",
+          "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.kepub.epub",
+          "device_zh": "Kobo设备及应用",
+          "device_en": "Kobo devices and apps"
+        },
+        {
+          "label": "Advanced EPUB",
+          "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice_advanced.epub",
+          "device_zh": "需要支持进阶EPUB功能的阅读器",
+          "device_en": "Requires advanced EPUB support"
+        }
+      ]
+    },
+    {
+      "id": "standardebooks-oscar-wilde-the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "provider": "Standard Ebooks",
+      "landing_url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+      "toc_url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/text",
+      "single_page_url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/text/single-page",
+      "imprint_url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/text/imprint",
+      "checked_at": "2026-12-06",
+      "edition_en": "This provider edition has a preface and 20 chapters; the work’s first-publication date does not identify it as the original 1890 serial.",
+      "edition_zh": "此提供方版本包含序言及20章；作品最初发表年份不代表它就是1890年原始连载版。",
+      "formats": [
+        {
+          "label": "Compatible EPUB",
+          "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray.epub",
+          "device_zh": "大多数设备和应用；Kindle、Kobo另选下列格式",
+          "device_en": "Most devices and apps; choose the separate formats for Kindle or Kobo"
+        },
+        {
+          "label": "AZW3",
+          "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray.azw3",
+          "device_zh": "Kindle设备及应用",
+          "device_en": "Kindle devices and apps"
+        },
+        {
+          "label": "KEPUB",
+          "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray.kepub.epub",
+          "device_zh": "Kobo设备及应用",
+          "device_en": "Kobo devices and apps"
+        },
+        {
+          "label": "Advanced EPUB",
+          "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray_advanced.epub",
+          "device_zh": "需要支持进阶EPUB功能的阅读器",
+          "device_en": "Requires advanced EPUB support"
+        }
+      ]
+    }
+  ]
+}

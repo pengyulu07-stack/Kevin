@@ -349,17 +349,19 @@
     const context = section(body, t('这本书', 'The book'), 'about');
     const story = storyFor(print, 'books');
     if (story) addStory(context, story);
-    const reading = titleOnly(print) === 'The Picture of Dorian Gray' ? section(body, t('翻开几页', 'Read a little'), 'reading') : null;
+    const reading = section(body,t('阅读与版本','Reading and edition'),'reading');reading.hidden=true;
+    if(window.AilleursBookReading)void window.AilleursBookReading.mount(reading,print).then(result=>{if(id===generation){const tab=dialog.querySelector('[data-reading-tab]');if(tab)tab.hidden=!['ready','error'].includes(result?.status);}});
     if (!story) paragraph(context, t('正在读取书目…', 'Loading book record…'));
-    if(reading)paragraph(reading, print.artist + ' · ' + titleOnly(print), 'editorial-meta');
+    
     if (titleOnly(print) === 'The Picture of Dorian Gray') {
       const excerpt = make('details', 'editorial-book-excerpt'); excerpt.append(make('summary', '', t('展开一小段原文', 'Read a short passage')));
       excerpt.append(make('blockquote', '', 'There is no such thing as a moral or an immoral book. Books are well written, or badly written.'));
-      reading.append(excerpt);
+      const passage=section(body,t('原文一瞥','A short passage'),'passage');passage.append(excerpt);
     }
     try {
-      const key = new URL(print.source).pathname;
-      const response = await fetch('https://openlibrary.org' + key + '.json'); if (!response.ok) throw Error('book');
+      const sourceURL=new URL(print.source),workID=sourceURL.hostname==='openlibrary.org'?sourceURL.pathname.match(/^\/works\/(OL\d+W)/)?.[1]:null;
+      if(!workID){if(!story)context.replaceChildren(make('h3','',t('这本书','The book')),make('p','',t('此来源尚未接入书目介绍，可从原始来源继续查阅。','This source has no connected catalog introduction; continue at the original source.')));return;}
+      const response = await fetch('https://openlibrary.org/works/'+workID+'.json'); if (!response.ok) throw Error('book');
       const work = await response.json(); if (id !== generation) return;
       if (!story) {
         context.replaceChildren(make('h3', '', t('这本书', 'The book')));
@@ -540,7 +542,7 @@
     const tabs = make('nav', 'editorial-detail-tabs'); tabs.setAttribute('aria-label', t('本页内容', 'On this page'));
     const items = room === 'music' ? [['about', t('故事', 'Story')], ['watch', t('播放', 'Listen')], ['tracks', t('曲目', 'Tracks')], ['images', t('图片', 'Images')], ['discussion', t('讨论', 'Discuss')]] : room === 'books' ? [['about', t('介绍', 'About')], ['reading', t('阅读', 'Read')], ['discussion', t('讨论', 'Discuss')]] : [['about', t('介绍', 'About')], ['images', t('图片', 'Images')], ['discussion', t('讨论', 'Discuss')]];
     for (const [target, label] of items) {
-      const button = make('button', '', label); button.type = 'button';
+      const button = make('button', '', label); button.type = 'button';if(room==='books'&&target==='reading'){button.dataset.readingTab='';button.hidden=true;}
       button.addEventListener('click', () => {
         const destination=target==='about'?(dialog.querySelector('.recording-research')||dialog.querySelector('#editorial-about')):dialog.querySelector('#editorial-'+target);if(!destination)return;
         destination.tabIndex=-1;
