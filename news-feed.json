@@ -1,10 +1,37 @@
 {
-  "edition_date": "2026-12-05",
-  "updated_at": "2026-12-05T03:41:16.500113Z",
+  "edition_date": "2026-12-06",
+  "updated_at": "2026-12-06T03:18:57.652313Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "The Tupac Tapes strips away the hagiography of the lauded rapper",
+        "url": "https://www.theguardian.com/music/2026/dec/05/the-tupac-tapes-netflix-review",
+        "published_at": "2026-12-05T13:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/ea046479106be893d1f4c125f339d1ff613cb749/130_56_1902_1521/master/1902.jpg?width=460&quality=85&auto=format&fit=max&s=24424e106788e5c1f14c0ea2709015a3",
+        "summary": "The four-part Netflix special shows the hip-hop legend embracing all of his multitudes. Sometimes it’s inspiring, sometimes it’s obscene Tupac Shakur was many things: a poet, a thespian, a son of a Black Panther and, as much as the rap industry has tried to…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+        "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+        "published_at": "2026-12-05T02:04:44Z",
+        "image": "https://i.guim.co.uk/img/media/e86e89e8f73e67bbbd3124c28cc02eb53dc4c55f/216_0_2414_1930/master/2414.jpg?width=460&quality=85&auto=format&fit=max&s=f1ff424d3ab08f53313bab7836669cd9",
+        "summary": "Singer, who in 1947 pleaded guilty to drug charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strange…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Kate Bush and Nick Drake’s genius bassist deserves this hour in the TV spotlight – his stories are wonderful",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/04/danny-thompson-70-years-serving-the-song-review",
+        "published_at": "2026-12-04T23:45:10Z",
+        "image": "https://i.guim.co.uk/img/media/b1ea687741198e7fd00e12a24bbd0287929d905c/570_0_2700_2160/master/2700.jpg?width=460&quality=85&auto=format&fit=max&s=748b07e1008065915a01a3252f65f427",
+        "summary": "Danny Thompson helped to make era-defining records in the 60s, 70s and 80s, but he didn’t get the public profile he deserves. Following his death, this adoring film corrects that – and shares his endlessly brilliant, starry anecdotes If your vinyl collection…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -13,112 +40,112 @@
         "published_at": "2026-12-04T18:00:03Z",
         "image": "https://i.guim.co.uk/img/media/018b314707d414e3847a1970b7072d0b9f5de122/0_186_1200_960/master/1200.jpg?width=460&quality=85&auto=format&fit=max&s=e7c91b401e483b05ff14a5280bc6f1c9",
         "summary": "Richard returns to the top with 48th studio album Only Number Ones, featuring covers of artists including the Beatles and Harry Styles Sixty-eight years since he first hit the UK charts, Cliff Richard has become the oldest male artist to have a No 1 album.…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Masked and masterful, Liverpool rapper EsDeeKid deserves every inch of his hype",
-        "url": "https://www.theguardian.com/music/2026/dec/04/esdeekid-review-wembley-arena-london",
-        "published_at": "2026-12-04T13:15:53Z",
-        "image": "https://i.guim.co.uk/img/media/bac98e69156a483764ecd552eb4e66e0d5cad1c9/2777_1087_2845_2277/master/2845.jpg?width=460&quality=85&auto=format&fit=max&s=3e6c449380b6002e47cce26b688dd679",
-        "summary": "OVO Arena Wembley, London He may have rocketed to fame thanks to a remix with Timothée Chalamet, but EsDeeKid stands on his own two feet in this intense, roiling show Arena-wide mosh pits, an army of cameras and unbridled carnage: if EsDeeKid wasn’t masked…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "The week’s best new tracks and the act you need to know: Solana’s boundary-stretching Nigerian pop",
-        "url": "https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop",
-        "published_at": "2026-12-04T12:00:54Z",
-        "image": "https://i.guim.co.uk/img/media/3869408f979d4b9063b6fa7a0ddb5dd54f9d8aa9/0_303_3761_3009/master/3761.jpg?width=460&quality=85&auto=format&fit=max&s=b10f2c1a50bf2d69a7ac022775254e4e",
-        "summary": "Initially rebuffed as uncommercial, her distinctive blend of chants and hooky synth riffs has seen her declared the mother of YoruPop, winning fans including SZA and Doechii From Lagos, Nigeria Recommended if you like Amaarae, Ibibio Sound Machine, Cruel…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "King Gizzard and the Lizard Wizard are famously versatile – but they stumble on this foray into rave",
-        "url": "https://www.theguardian.com/music/2026/dec/04/king-gizzard-and-the-lizard-wizard-entropy-review",
-        "published_at": "2026-12-04T08:30:39Z",
-        "image": "https://i.guim.co.uk/img/media/5e198e87fc6cce32c171dcf1644d6825830c5ab8/468_0_7154_5724/master/7154.jpg?width=460&quality=85&auto=format&fit=max&s=47f680fb230e050faca0f3a83460faee",
-        "summary": "(p(doom)) The Australian six-piece have reinvented from psych to thrash, microtonal rock to jazz. Now, on their 29th album – and second this year – Gizz may have reached their limit You can rarely accuse King Gizzard and the Lizard Wizard of being boring. The…"
       }
     ],
     "film": [
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
-        "url": "https://www.theguardian.com/film/2026/dec/04/michael-caine-swaggering-style-clothing-fashion",
-        "published_at": "2026-12-04T15:34:59Z",
-        "image": "https://i.guim.co.uk/img/media/5292d04239bdcb2b52e895f8dc5547a24b39b57b/0_337_2907_2325/master/2907.jpg?width=460&quality=85&auto=format&fit=max&s=3ed727e7066bbad9decf329c842e8c7c",
-        "summary": "Clothing played a leading role in actor’s ladder to success and much of the appeal of his look was the way he wore it The best person to have captured why Michael Caine’s style was so desirable was Caine himself. “A man should dress in a way that you don’t…"
+        "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
+        "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
+        "published_at": "2026-12-05T12:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/e31ad57f26cfd9d91cce779465b7ce74399142dd/0_297_2603_2083/master/2603.jpg?width=460&quality=85&auto=format&fit=max&s=84933016843962df74e0d8d531374e14",
+        "summary": "It was bittersweet for movie-goers who came to sing along at The Muppet Christmas Carol after the Oscar-winning actor’s death this week He was celebrated for starring in more than 150 films, including some of the most respected releases of the last century…"
       },
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "Star Wars fans like the idea of Ryan Gosling in Starfighter – but we can’t trust Lucasfilm not to mess it up",
-        "url": "https://www.theguardian.com/film/2026/dec/04/star-wars-ryan-gosling-starfighter-lucasfilm-project-hail-mary",
-        "published_at": "2026-12-04T10:18:08Z",
-        "image": "https://i.guim.co.uk/img/media/548d75182198f7f725f3398d176142267ab6e1f2/606_87_2482_1987/master/2482.jpg?width=460&quality=85&auto=format&fit=max&s=4fbc4003d6c402aff4d0e53cbacb1166",
-        "summary": "Project Hail Mary has clearly established an appetite for seeing its star in space, but it’s not clear the studio will be able to find the same kind of fresh approach for his franchise debut If you haven’t yet seen the trailer for Star Wars: Starfighter, you…"
+        "title": "‘I want to lay something out for you’: was the mob involved in the JFK assassination?",
+        "url": "https://www.theguardian.com/film/2026/dec/05/jfk-assassination-november-1963-movie",
+        "published_at": "2026-12-05T11:00:23Z",
+        "image": "https://i.guim.co.uk/img/media/bb856ff0cce62b7bc37d5db655fa8a7c22d1d310/419_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=45952b553bd9c13047cd6aefe56e7644",
+        "summary": "Nicholas Celozzi’s uncle told him he knew the truth behind one of the most shocking murders the US has ever seen. Now he’s written a movie about it Celozzi-Ettleson Chevrolet was a pillar of Chicagoland kitsch, the mom-and-pop auto dealership with the…"
       },
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine",
-        "url": "https://www.theguardian.com/film/2026/dec/04/jude-law-nicolas-cage-jane-horrocks-remember-michael-caine",
-        "published_at": "2026-12-04T05:00:35Z",
-        "image": "https://i.guim.co.uk/img/media/02173beab4926755576b9cda193d7d55c1962a81/0_1875_4082_3266/master/4082.jpg?width=460&quality=85&auto=format&fit=max&s=ae870528a7f3d4e881ff60846ee80b46",
-        "summary": "Michael Caine was the consummate screen actor, his death this week mourned by cinema fans worldwide. But what was he like behind the scenes? Co-stars and directors share their memories of working with a master Barbara Hershey, co-star, Hannah and Her Sisters…"
+        "title": "Yay or nay? Guardian film critics on this week’s UK cinema releases",
+        "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/05/yay-or-nay-guardian-film-critics-on-this-weeks-uk-cinema-releases",
+        "published_at": "2026-12-05T06:00:20Z",
+        "image": "https://i.guim.co.uk/img/media/1390982f9c3b630e4c5cda92847066bb99ff4d42/0_108_1080_864/master/1080.png?width=460&quality=85&auto=format&fit=max&s=e08c1da0350febe9d646fd5e95693304",
+        "summary": "Gen Z ennui and euphoria, animated film-noir, Eric Cantona untangled and the genius of David Lean – this weekend’s latest drops Summed up in a sentence Portrait of gen Z discontent and disillusion, from director Clio Barnard, follows five friends who grew up…"
       },
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "‘He wanted to do a workout video called Drinking and Smoking Cigars’: readers’ tributes to Michael Caine",
-        "url": "https://www.theguardian.com/film/2026/dec/03/he-wanted-to-do-a-workout-video-called-drinking-and-smoking-cigars-readers-tributes-to-michael-caine",
-        "published_at": "2026-12-03T15:34:56Z",
-        "image": "https://i.guim.co.uk/img/media/3f7e0e8d65a3cf2c0bc58b021a9532c26943e96b/747_188_2325_1860/master/2325.jpg?width=460&quality=85&auto=format&fit=max&s=12790327a6051f83f7cd08dad8d0819a",
-        "summary": "From buying records to introducing himself unnecessarily, the star of Alfie, Zulu and The Italian Job made friends wherever he went Michael Caine was an essential part of so many unforgettable movies. My father, now passed, and I spent hours watching him over…"
+        "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+        "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+        "published_at": "2026-12-05T06:00:20Z",
+        "image": "https://i.guim.co.uk/img/media/baaac8a0b90110df90dff1fc37e58530dc432eb1/0_1421_8131_6505/master/8131.jpg?width=460&quality=85&auto=format&fit=max&s=7f6e7fc7c4fe58009a9d7e0e3a5033a2",
+        "summary": "He might be one of TV’s ultimate action men, but age is finally catching up with the Luther star. He talks about his new folk music, money worries and how it feels to start getting cast as ‘grandads and judges’ Eve Elba is sitting regally at the snack table…"
       }
     ],
     "art": [
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Full Throttle: the National Gallery’s blockbuster car show is subversive, transgressive and queer",
-        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/05/full-throttle-canberra-national-gallery-blockbuster-car-show-is-subversive-transgressive-and-queer",
-        "published_at": "2026-12-04T19:00:05Z",
-        "image": "https://i.guim.co.uk/img/media/4933828cb4e8527c3c75a0418f422e854462ed8b/292_393_4177_3342/master/4177.jpg?width=460&quality=85&auto=format&fit=max&s=1bb3b87fcd32333f8e9cb29cf22a3acd",
-        "summary": "Featuring Tracey Moffatt and Pipilotti Rist, Canberra’s major summer exhibition is surreal and sometimes disturbing – and most powerful when it gets personal “People think I love cars,” Australian artist Margaret Dodd once said. “I don’t, I’m just very…"
+        "title": "Beautiful, ugly, happy, sad: Takashi Murakami’s biggest exhibition ever opens in Sydney",
+        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/06/takashi-murakami-exhibition-agnsw-sydney-biggest-show-gallery",
+        "published_at": "2026-12-05T19:00:34Z",
+        "image": "https://i.guim.co.uk/img/media/6c32fabb11fe4364e7dcb439920eb45ccc3addc3/250_53_2434_1948/master/2434.jpg?width=460&quality=85&auto=format&fit=max&s=634454aa32e642c8a7380e95c4a354f3",
+        "summary": "The kaleidoscopic Japanese artist, as known for his work with designers and Billie Eilish as for his art, has taken over the Art Gallery of New South Wales with a ‘painstakingly’ detailed show Ask anyone how they came to know Takashi Murakami’s art and…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "The week around the world in 20 pictures",
-        "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/week-around-the-world-in-20-pictures",
-        "published_at": "2026-12-04T17:52:34Z",
-        "image": "https://i.guim.co.uk/img/media/cd42cb67dd8ae3d865033965f2ddaa3d44d33c83/706_0_6571_5257/master/6571.jpg?width=460&quality=85&auto=format&fit=max&s=1422a0361a25209a6efef5a56643e569",
-        "summary": "Flooding in Gaza, Russian strikes in Kyiv, the general election in Spain and Carlos Alcaraz in the Davis Cup – the past seven days as captured by the world’s leading photojournalists Warning: this gallery contains images some readers may find distressing"
+        "title": "‘I thought it would be cool to give form to the idea of breaking news’: Rufai Ismaila’s best phone picture",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/rufai-ismaila-best-phone-picture-nigeria-newspaper",
+        "published_at": "2026-12-05T11:00:25Z",
+        "image": "https://i.guim.co.uk/img/media/a8d699732cfdd4ea019a70bcf4856ed8d8df1460/0_99_3024_2419/master/3024.jpg?width=460&quality=85&auto=format&fit=max&s=a4aca22f94c9c3e936ad4684615a1ab9",
+        "summary": "The Nigerian photographer asked a friend who models for him to put his ring-adorned hands through the newspaper ‘My bros, I no get money, I get only 5k for account, make we enter market sort something. Body de scratch me, I need create,” is what Rufai Ismaila…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
-        "published_at": "2026-12-04T17:11:00Z",
-        "image": "https://i.guim.co.uk/img/media/ca7e201d0d5eb5891af9ba0e9cb8e74e20f02c67/1055_0_6803_5441/master/6803.jpg?width=460&quality=85&auto=format&fit=max&s=3e88f78286aea13d779b7771fc2d3fa8",
-        "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery…"
+        "title": "‘My world flipped upside down’: Shannon Abloh on husband Virgil’s legacy and life without him",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
+        "published_at": "2026-12-05T10:00:24Z",
+        "image": "https://i.guim.co.uk/img/media/33db4b7d45f932d8cd0e7a7dec1c2acebf3d0f26/0_1638_8736_6989/master/8736.jpg?width=460&quality=85&auto=format&fit=max&s=6f505f5bb796f6478a4cac54097d0ddd",
+        "summary": "As a 1,000-piece exhibition opens in New York City, Virgil Abloh’s widow opens up about overcoming grief with art and why underrepresented creatives deserve a seat at the table In November 2021, the world was stunned to learn of the death of designer and…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Shocking Baselitz, gin-bingeing Gilbert and George and a dog-faced dust storm – the week in art",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/04/georg-baselitz-gilbert-and-george-ally-fallon-the-week-in-art",
-        "published_at": "2026-12-04T13:46:16Z",
-        "image": "https://i.guim.co.uk/img/media/4061866cfdd8d1cf8c1216be33998fa8aaeae5d0/782_617_5956_4766/master/5956.jpg?width=460&quality=85&auto=format&fit=max&s=6ac3766eb4071e197470b3e96bb25d56",
-        "summary": "Masterpieces from Georg Baselitz, a tipsy session with the two living sculptures and a dangerous hound in the sky – all in your weekly dispatch Ally Fallon: The Shape of a Room The youngest ever winner of the John Moores prize exhibits paintings that play…"
+        "title": "The Guide #272: Inside Nan Goldin’s visceral, emotionally-charged new exhibition",
+        "url": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition",
+        "published_at": "2026-12-05T07:00:20Z",
+        "image": "https://i.guim.co.uk/img/media/3f971a337ee902bb03452c3e957e91927a3e80cb/757_0_6719_5379/master/6719.jpg?width=460&quality=85&auto=format&fit=max&s=9b33676ca913e2c30279ddf88051e8d5",
+        "summary": "In this week’s newsletter: The acclaimed artist and activist arrives at the Hayward Gallery – and no one elicits feelings quite like her I’m not someone who is known for holding in their feelings, and yet rarely have I ever cried in an art gallery or museum.…"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "The best books of 2026",
+        "url": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+        "published_at": "2026-12-05T09:00:22Z",
+        "image": "https://i.guim.co.uk/img/media/304ad5a2fceccc5522c08c5d745b5bdd15621997/0_1485_3525_2820/master/3525.jpg?width=460&quality=85&auto=format&fit=max&s=121b29f213305477e8f8cefee2f8d005",
+        "summary": "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the best books of 2026 Tell us your favourite book of the year here The Guardian’s…"
+      },
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "Tell us: what are your books of the year?",
+        "url": "https://www.theguardian.com/books/2026/dec/05/tell-us-what-are-your-books-of-the-year",
+        "published_at": "2026-12-05T09:00:22Z",
+        "image": "https://i.guim.co.uk/img/media/525542e8f38a237cbf25ba1c0a89662ef58a81e9/352_0_4678_3744/master/4678.jpg?width=460&quality=85&auto=format&fit=max&s=48cccb7d66e7809cd631a643625ddf79",
+        "summary": "Guardian critics have revealed their favourite books published in 2026. Now, we want to hear about your highlights of the year This week, the Guardian unveiled its books of the year. You can browse through the critics’ picks for each category here: Fiction…"
+      },
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "The best fiction of 2026",
+        "url": "https://www.theguardian.com/books/2026/dec/05/the-best-fiction-of-2026",
+        "published_at": "2026-12-05T09:00:21Z",
+        "image": "https://i.guim.co.uk/img/media/b7247f1f9ea333de729a0c6e8d91014bd517c67d/0_249_2362_1890/master/2362.jpg?width=460&quality=85&auto=format&fit=max&s=0e73bc06e2522564b96d3fe346f35612",
+        "summary": "The Guardian’s fiction editor picks the highlights of the year, from Emma Cline’s bravura Switzy and Luke Kennard’s laugh-out-loud Black Bag to M John Harrison’s brilliantly strange Booker-winner The End of Everything In a year dominated by anxieties over the…"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -127,113 +154,113 @@
         "published_at": "2026-12-04T18:24:29Z",
         "image": "https://i.guim.co.uk/img/media/0d4721dc2f34584a735dc1e7fa5a8e02a281c3c0/983_0_6243_4994/master/6243.jpg?width=460&quality=85&auto=format&fit=max&s=88ebc811fa1a0b4c90cf207c68e6778f",
         "summary": "The writer was named alongside the actor Gérard Depardieu in a police investigation into an alleged gang rape on a film set French author Michel Houellebecq’s forthcoming novel has been suspended, his publisher has confirmed, after he was named alongside the…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "The best crime and thrillers of 2026",
-        "url": "https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026",
-        "published_at": "2026-12-04T16:00:01Z",
-        "image": "https://i.guim.co.uk/img/media/2ed2b2ec5b8b05d974f9938aaae367f96a03d862/0_0_2362_1890/master/2362.jpg?width=460&quality=85&auto=format&fit=max&s=6a01e31ca90be23c69be88fe7b183ce3",
-        "summary": "Murder solved through crossword clues; new adventures for Miss Marple, James Bond and George Smiley; a thrilling debut set in 1970s Glasgow and more Freida McFadden’s reign has continued unabated this year; she was the UK’s bestselling novelist in 2025…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Five of the best sports books of 2026",
-        "url": "https://www.theguardian.com/books/2026/dec/04/five-of-the-best-sports-books-of-2026",
-        "published_at": "2026-12-04T12:00:52Z",
-        "image": "https://i.guim.co.uk/img/media/19ee553c39f4209e81d91e48a9bc0993ab144c7c/0_304_2362_1890/master/2362.jpg?width=460&quality=85&auto=format&fit=max&s=e8a0a0cb9c2f387fdcd26779b7737710",
-        "summary": "Remarkable stories of hardship and overcoming in the worlds of football, cricket and athletics This Is Not About Running Mary Cain (Mariner) So many books on sport are about what it gives us. So few are about what it takes: in time, physical and emotional…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "The best memoirs and biographies of 2026",
-        "url": "https://www.theguardian.com/books/2026/dec/04/the-best-memoirs-and-biographies-of-2026",
-        "published_at": "2026-12-04T07:00:39Z",
-        "image": "https://i.guim.co.uk/img/media/68f3c9e15fad574de5b3c49e03d935a25d32e4bb/0_304_2362_1890/master/2362.jpg?width=460&quality=85&auto=format&fit=max&s=d92a09f2a93dd8f669a3bd2c03a44a57",
-        "summary": "The politics and passions of James Baldwin and John Berger; Michael Gambon, Dustin Hoffman and Sylvester Stallone on acting; plus Naz Shah and Gisèle Pelicot on finding courage in the darkest of days It’s been a year for heavyweight biographies, with the…"
       }
     ],
     "politics": [
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "Chinese Princeton student ordered to be released from ICE detention facility",
-        "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
-        "published_at": "2026-12-04T19:25:01Z",
-        "image": "https://i.guim.co.uk/img/media/ad14d93459ddc83320b32b34e7e9d5ae0968f250/308_0_3334_2667/master/3334.jpg?width=460&quality=85&auto=format&fit=max&s=03520ca83b1c7673be0930ef0e6b5454",
-        "summary": "A district judge ruled that Eva Yi Xie, who was detained at DC airport two weeks ago, to be freed A Chinese neuroscience researcher at Princeton University has been released from an immigrant detention facility in Virginia following her arrest two weeks ago…",
+        "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+        "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+        "published_at": "2026-12-05T13:01:34Z",
+        "image": "https://i.guim.co.uk/img/media/851b45f3d8c484659d25bd1884590217b4e95dd1/787_77_2318_1856/master/2318.jpg?width=460&quality=85&auto=format&fit=max&s=e7730c58b16190987be9b200d96795c8",
+        "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has…",
         "region": "china"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
-        "published_at": "2026-12-05T00:11:21Z",
-        "image": "https://i.guim.co.uk/img/media/e3439b6dde6858e4f00f522708c30b35d747dcd9/787_87_2586_2069/master/2586.jpg?width=460&quality=85&auto=format&fit=max&s=548244d96671c71f4f4e067ab929712f",
-        "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to “relentless press intrusion” and “constant…"
-      },
-      {
-        "category": "politics",
-        "source": "BBC News",
-        "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T23:45:37Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0451/live/5f6ec370-f015-11f1-b798-c3540079c0bd.jpg",
-        "summary": "The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed."
+        "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "published_at": "2026-12-05T15:20:27Z",
+        "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=460&quality=85&auto=format&fit=max&s=d7a49562ab26846b0c75de18e4fad935",
+        "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-        "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
-        "published_at": "2026-12-04T23:38:44Z",
-        "image": "https://i.guim.co.uk/img/media/4d4fc4ae77b339aaa60de17732dc6cdfb2abb078/220_0_6881_5504/master/6881.jpg?width=460&quality=85&auto=format&fit=max&s=21ced332eb039efc14135a42500faee1",
-        "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their scheme, marking the end of a “historic…"
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+        "published_at": "2026-12-05T13:49:14Z",
+        "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=460&quality=85&auto=format&fit=max&s=13d0a6eae05d7c69efd7033927e5f314",
+        "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has…"
+      },
+      {
+        "category": "politics",
+        "source": "The Guardian",
+        "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+        "published_at": "2026-12-05T13:31:47Z",
+        "image": "https://i.guim.co.uk/img/media/2a536cd93e646a63169f1ef1f41ba20df06d5099/720_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=60b42f9c548fa287ec8dad108143a145",
+        "summary": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The head of Britain’s overseas intelligence…"
       }
     ],
     "technology": [
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T02:08:26Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+        "title": "Hits, misses and hidden gems - the games that made 2026",
+        "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T00:37:46Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+        "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Tech Now",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T01:00:00Z",
-        "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0prgqkm.jpg",
-        "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts."
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T20:56:26Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+        "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-        "published_at": "2026-12-04T22:13:48Z",
-        "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=460&quality=85&auto=format&fit=max&s=c82d10cf4212fee267144d81d583554a",
-        "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more…"
+        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "published_at": "2026-12-05T19:15:21Z",
+        "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=460&quality=85&auto=format&fit=max&s=c3a99fc38cc46489464bf9ede12c7e7e",
+        "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from…"
       },
       {
         "category": "technology",
-        "source": "BBC News",
-        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T21:14:42Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+        "source": "The Guardian",
+        "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "published_at": "2026-12-05T15:20:27Z",
+        "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=460&quality=85&auto=format&fit=max&s=d7a49562ab26846b0c75de18e4fad935",
+        "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of…"
       }
     ],
     "earth": [
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+        "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+        "published_at": "2026-12-05T17:00:31Z",
+        "image": "https://i.guim.co.uk/img/media/26df08831dbf2cde8f2402d7ba058ef6033a2fdc/426_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=503f6c78ecb23517b707f6edbbdc7232",
+        "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using…"
+      },
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+        "published_at": "2026-12-05T12:52:49Z",
+        "image": "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=460&quality=85&auto=format&fit=max&s=fb8518e6c21f920411006d8427a775cc",
+        "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the…"
+      },
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+        "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+        "published_at": "2026-12-05T10:00:23Z",
+        "image": "https://i.guim.co.uk/img/media/19f753deeddd46c3c2c0bfe1e0809a61b994cfdf/748_0_4000_3200/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=b20da5dd1b47e69fd9acec0b744916a5",
+        "summary": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty Firefighters in England are attending nearly 20% more floods than a decade ago, and fire chiefs warn they are not equipped to cope with worsening…"
+      },
       {
         "category": "earth",
         "source": "The Guardian",
@@ -242,36 +269,18 @@
         "published_at": "2026-12-04T19:37:56Z",
         "image": "https://i.guim.co.uk/img/media/e72b412ab0e0948a85b428302ae4f74aaaf813bb/143_0_2025_1620/master/2025.jpg?width=460&quality=85&auto=format&fit=max&s=eb4d078c3f208f7e75a382b1b40018aa",
         "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy Burnham…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-        "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-        "published_at": "2026-12-04T17:33:32Z",
-        "image": "https://i.guim.co.uk/img/media/a6938e400b827ebe87286fa767867583205b763c/243_92_4117_3293/master/4117.jpg?width=460&quality=85&auto=format&fit=max&s=773804ae63276a464a855d670917fe15",
-        "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
-        "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
-        "published_at": "2026-12-04T13:00:53Z",
-        "image": "https://i.guim.co.uk/img/media/f729e57c72ba39d21ce18728f3b42203dcd1fa13/538_0_5032_4024/master/5032.jpg?width=460&quality=85&auto=format&fit=max&s=96dab70304921c12edfe318efab9bca7",
-        "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026 After years of progress, many top US retailers are abandoning commitments to reduce plastic and toxic chemical use, a new analysis by the…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
-        "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
-        "published_at": "2026-12-04T12:30:52Z",
-        "image": "https://i.guim.co.uk/img/media/51bbff01c0d0050c27043680bd3a95d23f234538/92_0_5085_4069/master/5085.jpg?width=460&quality=85&auto=format&fit=max&s=61205e20c03271bacd89d20825e57151",
-        "summary": "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "MESSENGER's First Day",
+        "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+        "published_at": "2026-12-05T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+        "summary": "Explanation: One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011 , during its first Mercury solar day in orbit, the…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -280,15 +289,6 @@
         "published_at": "2026-12-04T05:05:00Z",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=8533&h=8533&fit=clip",
         "summary": "Explanation: Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "The Dragon's Egg",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-        "published_at": "2026-12-03T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=3702&h=3702&fit=clip",
-        "summary": "Explanation: Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of…"
       }
     ]
   }
