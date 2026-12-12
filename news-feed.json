@@ -1,10 +1,28 @@
 {
-  "edition_date": "2026-12-11",
-  "updated_at": "2026-12-11T11:36:59.920271Z",
+  "edition_date": "2026-12-12",
+  "updated_at": "2026-12-12T11:53:16.664708Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "McFly’s Harry Judd: ‘We’re still selling tickets and everyone thought our shelf life was about three years’",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/mcfly-harry-judd-interview-still-selling-tickets",
+        "published_at": "2026-12-12T10:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/0762d6326c7dee3c8b8f5bcd3de6fff0f95b9f9c/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=a407e2d0cc1a2b0b5d01e7cdb92291b9",
+        "summary": "The drummer on calling out litterbugs, a devastating comment at school, and a chocolate secret revealed Born in Essex, Harry Judd, 40, became drummer for McFly in 2003. The band went on to have six UK Top 10 albums and seven No 1 singles. Judd has taken part…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "The 50 best albums of 2026",
+        "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+        "published_at": "2026-12-11T14:01:12Z",
+        "image": "https://i.guim.co.uk/img/media/9f5e53a4ba0d7f05da88cdd51ee5026a20338308/0_654_4000_3201/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=f8a8bed348630ad40e4ca0aa26684920",
+        "summary": "Phoebe Bridgers grapples with grief, Gilla Band make a racket and Madonna gets nostalgic • Tell us your favourite albums of 2026 • Read more about the best music of the year ***"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -22,27 +40,36 @@
         "published_at": "2026-12-11T03:02:07Z",
         "image": "https://i.guim.co.uk/img/media/364078020d9059131b219f10c91b67660a230d8e/0_540_3543_2834/master/3543.jpg?width=460&quality=85&auto=format&fit=max&s=a15ad8cb3000033c85e43f3ae1d32dc0",
         "summary": "This mythological hit – widely understood to be about early rock’n’roll – stands alone in a way that pop songs rarely do Don McLean dies aged 81 Inside the Tin and Lint, a bar in my home town of Saratoga Springs in upstate New York, there is a plaque next to…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Melissa McCarthy's JonBenét Ramsey drama and is Katseye falling apart? | The Close Up",
-        "url": "https://www.theguardian.com/culture/video/2026/dec/10/melissa-mccarthys-jonbenet-ramsey-drama-and-is-katseye-falling-apart-the-close-up",
-        "published_at": "2026-12-10T16:59:14Z",
-        "image": "https://i.guim.co.uk/img/media/6b8319a0437bb4d1ef889493837597116f42ff26/285_0_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=af10a989db4451a52d40915688d02863",
-        "summary": "How did everything become true crime? Netflix's The Murder of JonBenét Ramsey, starring Melissa McCarthy as Patsy Ramsey and Clive Owen as John Ramsey, comes out on 10 December, and true crime is everywhere this month. Carys and Lanre ask how it took over.…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "‘I refuse to feel bad about my OBE’: DJ Carl Cox on his scaffolder days, staying punk – and drag racing at 250mph",
-        "url": "https://www.theguardian.com/music/2026/dec/10/i-refuse-to-feel-bad-about-my-obe-dj-carl-cox-on-his-scaffolder-days-staying-punk-and-drag-racing-at-250mph",
-        "published_at": "2026-12-10T15:00:30Z",
-        "image": "https://i.guim.co.uk/img/media/41070364790cad7b593a35c88dbf2949c8ddb4d8/870_0_3338_2670/master/3338.jpg?width=460&quality=85&auto=format&fit=max&s=4f6bde48ab6f1769dff962ac07713942",
-        "summary": "Ahead of an almighty Christmas rave, the dance legend answers your questions on techno’s futuristic power, having Prince William as a fan and whether phones are killing clubbing Carl, I can remember back in the early days thinking techno/hardcore was like the…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
+        "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases",
+        "published_at": "2026-12-12T06:00:31Z",
+        "image": "https://i.guim.co.uk/img/media/393bf27aff8d5ca56d5bee9405bc96c5c1b44661/0_108_1080_864/master/1080.png?width=460&quality=85&auto=format&fit=max&s=9c8b3eb53410be042abeca7f78656aa2",
+        "summary": "The great and the good of the Harlem Renaissance, the dazzling life of Basquiat, paradise lost in Italy and a rerelease of the best Christmas movie ever made ***"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+        "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+        "published_at": "2026-12-11T12:41:42Z",
+        "image": "https://i.guim.co.uk/img/media/9fb758d17d3b4121147a3104b0e4aaee99a0b137/951_0_1812_1450/master/1812.jpg?width=460&quality=85&auto=format&fit=max&s=e0bb7917b49e7bc55ca6f565ab4ef44e",
+        "summary": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Two new rival films reflect enduring fascination with Audrey Hepburn",
+        "url": "https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly",
+        "published_at": "2026-12-11T12:41:39Z",
+        "image": "https://i.guim.co.uk/img/media/b06c14510c50f8d1f5a629a0dbfc4bb887e59080/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=e571a6895319f8087c06b4c84bec8b83",
+        "summary": "Feature dramas – one in post-production and the other in development – tell ‘completely different stories’ about Hollywood star Two rival feature films about Audrey Hepburn are being made by some of the industry’s foremost film-makers more than 30 years after…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -51,74 +78,56 @@
         "published_at": "2026-12-11T06:01:30Z",
         "image": "https://i.guim.co.uk/img/media/034c0d6363d90299266ea4b2310897dbeb3093f8/0_553_4000_3201/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=33f836d8d009cb14ddc4837914da93a1",
         "summary": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies released in the UK from the past 12 months of cinema • More on the best culture of 2026 • Read more about the best films of the year • Tell us your favourite…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Mark Tildesley obituary",
-        "url": "https://www.theguardian.com/film/2026/dec/10/mark-tildesley-obituary",
-        "published_at": "2026-12-10T16:12:50Z",
-        "image": "https://i.guim.co.uk/img/media/16af8c274a1a880992d54ee4488227fc0968cd8b/433_0_4330_3464/master/4330.jpg?width=460&quality=85&auto=format&fit=max&s=228b46cd37eb528b1c28c4ee6e7c6985",
-        "summary": "Award-winning production designer for a string of hit films and the opening ceremony of the 2012 London Olympics One summer evening 14 years ago, Mark Tildesley made millions of people all over the world lean closer to their screens murmuring, “No. It can’t…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
-        "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
-        "published_at": "2026-12-10T14:35:05Z",
-        "image": "https://i.guim.co.uk/img/media/bd4a875b8b6a698ff1e019ec5d4cdfd77b9f33b5/497_57_1720_1376/master/1720.jpg?width=460&quality=85&auto=format&fit=max&s=3caf6c4b77cf108732f1dc83b8b68a5f",
-        "summary": "The much-loved actor, who turns 77 this week, won the outstanding contribution prize at the British Independent Film awards last Sunday. We run down the roles the panel had in mind – and some they probably didn’t A two-bit Threepenny Opera adaptation directed…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "'I didn't take that many!': Robert Pattinson reacts to job theft memes after Bond reveal – video",
-        "url": "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video",
-        "published_at": "2026-12-10T14:22:00Z",
-        "image": "https://i.guim.co.uk/img/media/677dbb910c550b758bbd3adfcf08b9e61e00f5d2/188_0_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=0f85e962826abbb5b0ff6c0ac39e354b",
-        "summary": "The actor laughed off social media posts that joked he was being cast in every big Hollywood project and taking other actors' work, as he promoted Dune: Part Three at the London premiere. Pattinson told reporters he had yet to process being cast as the next…"
       }
     ],
     "art": [
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "‘A pretentious verdict that will leave many puzzled and unengaged’: our critic on the Turner prize winner",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/10/pretentious-verdict-turner-prize-winner-simeon-barclay",
-        "published_at": "2026-12-10T19:52:43Z",
-        "image": "https://i.guim.co.uk/img/media/dcc3a59d515323248405e2c95897bf984ba819e0/0_231_8209_6571/master/8209.jpg?width=460&quality=85&auto=format&fit=max&s=3a7a23894fccef3d73f5302cfd989c72",
-        "summary": "The coveted award has gone to Simeon Barclay, a performance poet and multimedia artist. What did the jury see in his sub-theatrical meanderings? Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62 The Turner prize has reverted to…"
+        "title": "‘I popped my head round the door to ask a question and saw Dandelion perched by the sink‘: Marlee Riddle’s best phone picture",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/marlee-riddle-best-phone-picture-dandelion-cat",
+        "published_at": "2026-12-12T11:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/32c7110d0431fca27bf1bb79e49ed91b09cbab6d/0_1716_3997_3195/master/3997.jpg?width=460&quality=85&auto=format&fit=max&s=4e76937d7992e42bb63fd5a3078315fb",
+        "summary": "The orange cat came into the lives of a student and her friend as a stray Dandelion began life as a stray. Marlee Riddle, a student at Savannah College of Art and Design, in Georgia, US, was hosting her parents for a visit when they heard meowing from the…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
-        "published_at": "2026-12-10T19:50:00Z",
-        "image": "https://i.guim.co.uk/img/media/5a77708a7e37dfcf49cdde11ba1bea9045c19ddf/392_0_4717_3773/master/4717.jpg?width=460&quality=85&auto=format&fit=max&s=070467c5da1b3fc2ea3facaa92ec8a4f",
-        "summary": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award Jonathan Jones’s view: ‘A pretentious verdict that will leave many puzzled and unengaged’ An artwork exploring masculinity, memory and the…"
+        "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
+        "published_at": "2026-12-12T08:00:28Z",
+        "image": "https://i.guim.co.uk/img/media/77f37467102881288856a80b0eb65f75b267f5fb/165_0_2651_2121/master/2651.jpg?width=460&quality=85&auto=format&fit=max&s=e62db1cf7bc14ad8224eef3b8499abe5",
+        "summary": "The colossal tower, to be designed by Foster + Partners, means one thing: that London will happily bend over for giant banks. But we all know what happened to the ancient Aztecs and Egyptians The pharaohs built them as spiritual launchpads into the afterlife.…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
-        "url": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
-        "published_at": "2026-12-10T19:15:35Z",
-        "image": "https://i.guim.co.uk/img/media/844db83de842ed8efe9ca5b988c20eb17bc051c5/0_0_1899_1520/master/1899.jpg?width=460&quality=85&auto=format&fit=max&s=e652f93445c0152f4515b945bf988559",
-        "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives Send the Filter your holiday shopping questions The nine best personalized gifts The best gifts for minimalists We all have that…"
+        "title": "From Mārama to Echo and the Bunnymen: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/12/going-out-staying-in-complete-entertainment-guide-week-ahead-marama-echo-bunnymen",
+        "published_at": "2026-12-12T06:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/1b20557e1028e4b8b4d5d613d56d9a65ebf472fe/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=84164d9cf5f60dd11f3172e0b525f5cb",
+        "summary": "A governess is in grisly peril in a spooky gothic horror, while the stately Liverpudlian indie rockers perform songs from their 13th album live Mārama Out now Taratoa Stappard’s spooky gothic chiller combines the classic horror location of a manor house in…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Sometimes Labour follows Reform’s playbook on migration. My cartoons help me highlight that | Samuel Ojo",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/10/labour-reform-playbook-migration-cartoons-artist",
-        "published_at": "2026-12-10T16:58:47Z",
-        "image": "https://i.guim.co.uk/img/media/0ec12c41011125ac23292448b740003d3f82f791/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=1afc08b91ff84baefcc375f4ffdc251d",
-        "summary": "As a migrant, I feel these issues deeply. As an artist, I know how cartoons can communicate strong ideas without the need for a single word Samuel Ojo’s Guardian cartoon on Shabana Mahmood and Labour policy won the Ellwood Atfield political cartoon of the…"
+        "title": "The week around the world in 20 pictures",
+        "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/11/the-week-around-the-world-in-20-pictures",
+        "published_at": "2026-12-11T18:11:51Z",
+        "image": "https://i.guim.co.uk/img/media/f203410978d28e3d7ad92275c610acf2bd303d3e/111_0_1705_1365/master/1705.jpg?width=460&quality=85&auto=format&fit=max&s=96b582e12ebab2c327b41aa80fdf35e2",
+        "summary": "A bison rescue, flooding in Gaza, a tribute to Michael Caine and Dakar fashion week – the past seven days as captured by the world’s leading photojournalists Warning: this gallery contains images some readers may find distressing"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
+        "url": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
+        "published_at": "2026-12-12T09:00:30Z",
+        "image": "https://i.guim.co.uk/img/media/4bf688e383f735e616c6674d02a714e550a61e62/483_598_2254_1803/master/2254.jpg?width=460&quality=85&auto=format&fit=max&s=09e34816b795bd8e8a174805e41dd9a1",
+        "summary": "Small presses run on a shoestring are winning prizes, selling TV rights and getting books on the school curriculum. What’s their secret – and which are their top hits of the year? In September, when the writer Caleb Klaces got an email from the Hawthornden…"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -136,133 +145,133 @@
         "published_at": "2026-12-10T14:00:29Z",
         "image": "https://i.guim.co.uk/img/media/7337748607251d488ed9e1dad3f90a9e9e086d2e/0_10_800_640/master/800.jpg?width=460&quality=85&auto=format&fit=max&s=a69b21007e885457ed56390692139f32",
         "summary": "The End of the Line, written in 1968, was found by an academic researching a forgotten TV play and will be published next year An unpublished George Smiley novella by John le Carré has been found in the author’s archive at the University of Oxford’s Bodleian…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Polar gothic, Muriel Spark and an inspirational teacher: Guardian readers’ best books of 2026",
-        "url": "https://www.theguardian.com/books/2026/dec/09/polar-gothic-muriel-spark-and-an-inspirational-teacher-guardian-readers-best-books-of-2026",
-        "published_at": "2026-12-09T16:30:12Z",
-        "image": "https://i.guim.co.uk/img/media/0233b148e3a5461456968d5f863b94babaeaf27a/468_0_4680_3744/master/4680.jpg?width=460&quality=85&auto=format&fit=max&s=dfc37501332263c41fe67ddeb7b0039a",
-        "summary": "From Elizabeth Strout’s everyday hero to a truly chilling Arctic adventure and an Irish asylum archive, readers share the books that gripped them this year Last week, Guardian critics picked their best books of 2026 , including Emma Cline’s Switzy, The…"
       }
     ],
     "politics": [
       {
         "category": "politics",
-        "source": "BBC News · China",
-        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T11:15:53Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+        "source": "The Guardian · China",
+        "title": "Are we heading for world war three? No, but maybe for something just as dangerous | Timothy Garton Ash",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/11/world-war-three-history-global-conflicts",
+        "published_at": "2026-12-11T16:42:27Z",
+        "image": "https://i.guim.co.uk/img/media/5d0ed679294a609d0fdc9a1fe8c26d66f2ab32a3/715_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=6b5b806c423ae460b3f62557962955a7",
+        "summary": "Yes, we should learn from history, but the new deadly threats are very different from those of 1914 or 1939 Here’s a cheerful question to chew on round your festive table: are we heading for a third world war? Certainly, we are again in a world of wars.…",
         "region": "china"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-        "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-        "published_at": "2026-12-11T11:04:05Z",
-        "image": "https://i.guim.co.uk/img/media/dcf26199b43bf2e3e62e67c8dd06c74be9f72f26/651_3_2276_1822/master/2276.jpg?width=460&quality=85&auto=format&fit=max&s=bf7c75564964e22ed8b4005fcdff9730",
-        "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan UK politics live – latest updates Europe live – latest updates The UK government is urgently investigating claims a security researcher accessed…"
+        "title": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
+        "url": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
+        "published_at": "2026-12-12T11:43:26Z",
+        "image": "https://i.guim.co.uk/img/media/360135f1b591a9dc8f46940bfc643dd2790d7637/0_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=cbe75d158d2cbee650262ffc2834a547",
+        "summary": "Coventry South MP claims she has been the victim of ‘vindictive and harassing treatment’ by party Zarah Sultana has quit Your Party after accusing its leaders of “bullying, intimidating and silencing” her, as well as sending her legal correspondence on the…"
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "UK economy stalls in October but overall growth robust",
-        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T10:07:51Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
-        "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+        "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+        "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-12T08:06:20Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+        "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-        "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T08:48:47Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/735bc140-f4bf-11f1-a177-cdd300155b36.jpg",
-        "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises."
+        "source": "The Guardian",
+        "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+        "url": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+        "published_at": "2026-12-12T07:00:28Z",
+        "image": "https://i.guim.co.uk/img/media/de95b4e30e44eebe789ed249040c54f6ccde4a27/1326_485_3182_2546/master/3182.jpg?width=460&quality=85&auto=format&fit=max&s=6918823bae838cd28b25cebc62d14260",
+        "summary": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconuts on a placard at a pro-Palestine demonstration has been cleared of misconduct…"
       }
     ],
     "technology": [
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T11:15:53Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-12T11:14:55Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "GTA VI sweeps the board at Video Game Awards 2026 with eight wins",
-        "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-        "published_at": "2026-12-11T11:14:40Z",
-        "image": "https://i.guim.co.uk/img/media/89937696d47d4abc649849ac5d9afb4594c6c660/21_0_1781_1425/master/1781.jpg?width=460&quality=85&auto=format&fit=max&s=45796faa09dd2f78f297a674119346b1",
-        "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game There was only likely to be one big winner’s at this year’s Game Awards, and as…"
+        "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+        "published_at": "2026-12-12T03:13:27Z",
+        "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=460&quality=85&auto=format&fit=max&s=3df65eabebaa389b0ecf7ac285fd9550",
+        "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down…"
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T11:02:30Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
-        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+        "title": "Tech Now",
+        "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-12T01:00:00Z",
+        "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psqx7s.jpg",
+        "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
       },
       {
         "category": "technology",
-        "source": "The Guardian",
-        "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
-        "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
-        "published_at": "2026-12-11T11:01:55Z",
-        "image": "https://i.guim.co.uk/img/media/fc0e4e448b38e9d7fb6f282f061283f5c173b302/686_23_2671_2137/master/2671.jpg?width=460&quality=85&auto=format&fit=max&s=6e55393e19fd8b71116aa769e34ac866",
-        "summary": "The return to Rapture and a big Witcher IV reveal asides, a host of millennial-pleasing revivals, the return of Ace Attorney and some intriguing new projects abounded in LA The annual Game Awards are often compared to the Oscars, and not just because the…"
+        "source": "BBC News",
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T21:49:15Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-        "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-        "published_at": "2026-12-11T09:37:53Z",
-        "image": "https://i.guim.co.uk/img/media/3144f1b4593bd60cf78e6cb8dfb0824405506181/741_0_2257_1806/master/2257.jpg?width=460&quality=85&auto=format&fit=max&s=485be9e1670abd5741359229cc5edcad",
-        "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major…"
+        "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+        "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+        "published_at": "2026-12-12T09:00:31Z",
+        "image": "https://i.guim.co.uk/img/media/63b624ce7aa955b7d15c9c859ae75360a7b12fc6/655_0_4226_3381/master/4226.jpg?width=460&quality=85&auto=format&fit=max&s=bc7889d16f3d889357240a9970894680",
+        "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-        "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-        "published_at": "2026-12-11T08:36:51Z",
-        "image": "https://i.guim.co.uk/img/media/3a78ff6978665b6b387517cd0941dce782365d3c/68_0_6000_4800/master/6000.jpg?width=460&quality=85&auto=format&fit=max&s=b34ddb907e6aae0f3093a068779a47ed",
-        "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search…"
+        "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+        "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+        "published_at": "2026-12-12T08:45:39Z",
+        "image": "https://i.guim.co.uk/img/media/3db67b9b1943ff8b752181b8b1bbfc74f13a07ea/0_321_1772_1418/master/1772.jpg?width=460&quality=85&auto=format&fit=max&s=f37c2defa98c9d6c24c033bd6248ace5",
+        "summary": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
-        "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
-        "published_at": "2026-12-11T08:00:08Z",
-        "image": "https://i.guim.co.uk/img/media/96ab99d31762ec66f9f25e5326f3d249d3b36acf/1686_477_4217_3374/master/4217.jpg?width=460&quality=85&auto=format&fit=max&s=f7d00b442857096542333e4cf667e6b2",
-        "summary": "This week’s best wildlife photographs from around the world"
+        "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+        "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+        "published_at": "2026-12-12T07:00:30Z",
+        "image": "https://i.guim.co.uk/img/media/11558bedf2dca92292680360dea92b7afeb3621e/456_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=54717b10dc08f1225693364402d35a71",
+        "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved “in secret” say campaigners, as the number of requests to use them has risen…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
-        "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
-        "published_at": "2026-12-11T06:00:49Z",
-        "image": "https://i.guim.co.uk/img/media/9ef1de6e4f1974c28a31e9b0b3b0b0c805cf9bcd/1363_0_5724_4581/master/5724.jpg?width=460&quality=85&auto=format&fit=max&s=7cad6a5a267607ba455e919dd6b91b3a",
-        "summary": "Researchers raise concern over ‘newer threats’ to lung health amid increase in home wood-burning in England Older people who heat their homes with solid fuel experience faster declines in their lung function, researchers have said. The finding comes from a…"
+        "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+        "published_at": "2026-12-12T06:00:33Z",
+        "image": "https://i.guim.co.uk/img/media/c8933c913644e412c3817e6111d64059e4db5142/0_0_3543_2835/master/3543.jpg?width=460&quality=85&auto=format&fit=max&s=3d967f2af1664c420d56c646796c7e84",
+        "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap?…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Phaethon's Brood",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+        "published_at": "2026-12-12T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
+        "summary": "Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -271,15 +280,6 @@
         "published_at": "2026-12-11T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
         "summary": "Explanation: An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax , the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Toward the Galactic Center with Roman",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-        "published_at": "2026-12-10T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
-        "summary": "Explanation: There are 300 million stars in the full resolution version of this image from the Galactic Center . It is one of the first seven images from NASA 's Roman Space Telescope released this week . After its launch in August 30, 2026 , Roman completed…"
       }
     ]
   }
