@@ -1,10 +1,19 @@
 {
-  "edition_date": "2026-12-13",
-  "updated_at": "2026-12-13T09:42:24.700468Z",
+  "edition_date": "2026-12-14",
+  "updated_at": "2026-12-14T10:01:34.740116Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "‘Our dad played Satan. That’s maximum metal’: Horndal, the Swedish sludge metallers with a very big conscience",
+        "url": "https://www.theguardian.com/music/2026/dec/14/horndal-swedish-sludge-metal-skinripper-steelworks",
+        "published_at": "2026-12-14T05:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/2df1b0649b8955e01ccb34756e24bbbeb0f3e7f4/1390_1567_5953_4765/master/5953.jpg?width=460&quality=85&auto=format&fit=max&s=1885011dab8890b48ce73331373a6061",
+        "summary": "They sing about datacentres and union spats – and each song on their upcoming album is about a horrific fatality at various steelworks around the world. Is it true they still use landlines and answering machines? ‘Horndal was always a steel town,” says Pontus…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -17,32 +26,50 @@
       {
         "category": "music",
         "source": "The Guardian",
+        "title": "What does the collapse of TRNSMT tell us about the state of the UK’s music festivals?",
+        "url": "https://www.theguardian.com/music/2026/dec/13/what-does-the-collapse-of-trnsmt-tell-us-about-the-state-of-the-uks-music-festivals",
+        "published_at": "2026-12-13T07:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/37868a9da25b0959edffb4ec49007c97514b5995/155_0_1160_928/master/1160.jpg?width=460&quality=85&auto=format&fit=max&s=f5bb090b713a21022f550766ae94c5d0",
+        "summary": "This year 46 festivals have been cancelled or postponed, including the Glasgow set piece. Some blame ageing headliners It is hard to find anyone in Glasgow who will miss TRNSMT music festival, which was Scotland’s biggest until organisers announced this week…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
         "title": "A glam rock band helped me to overcome shyness – then I got to play with my guitar hero",
         "url": "https://www.theguardian.com/culture/2026/dec/12/my-cultural-awakening-hush-glam-rock-band-steve-harley-brian-may-guitar",
         "published_at": "2026-12-12T12:00:34Z",
         "image": "https://i.guim.co.uk/img/media/ec825dcee6bb5d7e18ecb0f3dcb4be11408ed305/0_0_3398_2710/master/3398.jpg?width=460&quality=85&auto=format&fit=max&s=75caf1cef62eac1915bc7390f2cf5206",
         "summary": "Seeing Aussie rockers Hush on TV led this shy boy to learn to play the guitar – opening the door to a lifetime of experiences I would never have had otherwise It was a Sunday night in 1975, and Hush, an Australian glam rock band, were on ABC’s Countdown –…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "McFly’s Harry Judd: ‘We’re still selling tickets and everyone thought our shelf life was about three years’",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/mcfly-harry-judd-interview-still-selling-tickets",
-        "published_at": "2026-12-12T10:00:32Z",
-        "image": "https://i.guim.co.uk/img/media/0762d6326c7dee3c8b8f5bcd3de6fff0f95b9f9c/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=a407e2d0cc1a2b0b5d01e7cdb92291b9",
-        "summary": "The drummer on calling out litterbugs, a devastating comment at school, and a chocolate secret revealed Born in Essex, Harry Judd, 40, became drummer for McFly in 2003. The band went on to have six UK Top 10 albums and seven No 1 singles. Judd has taken part…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "The 50 best albums of 2026",
-        "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
-        "published_at": "2026-12-11T14:01:12Z",
-        "image": "https://i.guim.co.uk/img/media/9f5e53a4ba0d7f05da88cdd51ee5026a20338308/0_654_4000_3201/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=f8a8bed348630ad40e4ca0aa26684920",
-        "summary": "Phoebe Bridgers grapples with grief, Gilla Band make a racket and Madonna gets nostalgic • Tell us your favourite albums of 2026 • Read more about the best music of the year ***"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Best films of 2026 in the UK: No 5 – Possible Love",
+        "url": "https://www.theguardian.com/film/2026/dec/14/best-films-of-2026-in-the-uk-no-5-possible-love",
+        "published_at": "2026-12-14T06:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/d586d66f95cba042b513cae8df52d24ccb423585/787_0_2594_2076/master/2594.jpg?width=460&quality=85&auto=format&fit=max&s=6da8c797467005b59056b83ca6e51d6b",
+        "summary": "Lee Chang-dong’s seventh feature is an eclectic exploration of what happens when people are both let down by the world and encounter its understated delights The best films of 2026 in the UK More on the best culture of 2026 Midway through Possible Love, a…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+        "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+        "published_at": "2026-12-14T01:48:59Z",
+        "image": "https://i.guim.co.uk/img/media/ef6f7d472648f8f0e22e61d2bcea8410aa95d2a5/0_0_2636_2107/master/2636.jpg?width=460&quality=85&auto=format&fit=max&s=d97ea24ca0f55b5bb56f9b09b98b408e",
+        "summary": "Often appearing as a henchman, Leong garnered the nickname ‘most killed man in Hollywood’ for roles in 80s and 90s action blockbusters The actor, stuntman and martial artist Al Leong, whose credits include Lethal Weapon, Die Hard, Bill & Ted’s Excellent…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+        "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+        "published_at": "2026-12-13T10:00:01Z",
+        "image": "https://i.guim.co.uk/img/media/6e1fc18e3b18134d10d8c52df06146323a141dd7/184_531_3140_2512/master/3140.jpg?width=460&quality=85&auto=format&fit=max&s=909be3e581b1f1dbb4ab6734761110fd",
+        "summary": "The Odyssey has packed out Imax cinemas, young audiences are on the rise, and the likes of Obsession and You Can See Everything have contributed to a return to pre-pandemic profits. But the movie industry is still wary – what’s going on? The projection room…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -51,36 +78,27 @@
         "published_at": "2026-12-13T07:00:03Z",
         "image": "https://i.guim.co.uk/img/media/9dc9be991ce4b5a1bd67ecbfeba1eb8e8426b9a5/708_0_4046_3240/master/4046.jpg?width=460&quality=85&auto=format&fit=max&s=3cbef83f060de90b4fbbe35c7bf9b33a",
         "summary": "How hugging a tree on a New York street after his brother died led the Oscar-nominated director to Judi Dench’s garden and a live cinema project There is an ancient pine in Japan growing horizontally, held up by dozens of props; a jacaranda that beautifies a…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
-        "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases",
-        "published_at": "2026-12-12T06:00:31Z",
-        "image": "https://i.guim.co.uk/img/media/393bf27aff8d5ca56d5bee9405bc96c5c1b44661/0_108_1080_864/master/1080.png?width=460&quality=85&auto=format&fit=max&s=9c8b3eb53410be042abeca7f78656aa2",
-        "summary": "The great and the good of the Harlem Renaissance, the dazzling life of Basquiat, paradise lost in Italy and a rerelease of the best Christmas movie ever made ***"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
-        "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
-        "published_at": "2026-12-11T12:41:42Z",
-        "image": "https://i.guim.co.uk/img/media/9fb758d17d3b4121147a3104b0e4aaee99a0b137/951_0_1812_1450/master/1812.jpg?width=460&quality=85&auto=format&fit=max&s=e0bb7917b49e7bc55ca6f565ab4ef44e",
-        "summary": "A heartfelt appeal for audiences not to spoil the movie won’t erase the flood of post-credit scenes, trailer easter eggs and titbits from the directors themselves that hint at what’s to come Imagine Marvel selling us a jigsaw puzzle in instalments, charging…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Two new rival films reflect enduring fascination with Audrey Hepburn",
-        "url": "https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly",
-        "published_at": "2026-12-11T12:41:39Z",
-        "image": "https://i.guim.co.uk/img/media/b06c14510c50f8d1f5a629a0dbfc4bb887e59080/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=e571a6895319f8087c06b4c84bec8b83",
-        "summary": "Feature dramas – one in post-production and the other in development – tell ‘completely different stories’ about Hollywood star Two rival feature films about Audrey Hepburn are being made by some of the industry’s foremost film-makers more than 30 years after…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
+        "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
+        "published_at": "2026-12-13T22:15:47Z",
+        "image": "https://i.guim.co.uk/img/media/39315886bd6d22fce36c1249c9ce152e0d5d9375/66_0_2359_1887/master/2359.jpg?width=460&quality=85&auto=format&fit=max&s=0bd83c1838c01797f7edb5606e48454c",
+        "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts – obsessively tested Logging off is en vogue. From touting analog bags to playing vinyl records , many of us are tired of living…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "Browser tabs, old folders, stray icons: computer desktops have become art | Dave Schilling",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+        "published_at": "2026-12-13T12:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/04514d1f1a27d7cf674a76a5485397996a352c2e/1_0_2999_2400/master/2999.jpg?width=460&quality=85&auto=format&fit=max&s=eb5f9254b1118aea04a9680130828262",
+        "summary": "An exhibit at the Whitney explores the history of internet art. Its truest form is right on your laptop Is my computer art? If you ask the curators of New York’s Whitney Museum, they might say yes. Their new exhibit, artport: A History of Internet Art , is a…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -89,171 +107,162 @@
         "published_at": "2026-12-12T11:00:32Z",
         "image": "https://i.guim.co.uk/img/media/32c7110d0431fca27bf1bb79e49ed91b09cbab6d/0_1716_3997_3195/master/3997.jpg?width=460&quality=85&auto=format&fit=max&s=4e76937d7992e42bb63fd5a3078315fb",
         "summary": "The orange cat came into the lives of a student and her friend as a stray Dandelion began life as a stray. Marlee Riddle, a student at Savannah College of Art and Design, in Georgia, US, was hosting her parents for a visit when they heard meowing from the…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
-        "published_at": "2026-12-12T08:00:28Z",
-        "image": "https://i.guim.co.uk/img/media/77f37467102881288856a80b0eb65f75b267f5fb/165_0_2651_2121/master/2651.jpg?width=460&quality=85&auto=format&fit=max&s=e62db1cf7bc14ad8224eef3b8499abe5",
-        "summary": "The colossal tower, to be designed by Foster + Partners, means one thing: that London will happily bend over for giant banks. But we all know what happened to the ancient Aztecs and Egyptians The pharaohs built them as spiritual launchpads into the afterlife.…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "From Mārama to Echo and the Bunnymen: your complete entertainment guide to the week ahead",
-        "url": "https://www.theguardian.com/culture/2026/dec/12/going-out-staying-in-complete-entertainment-guide-week-ahead-marama-echo-bunnymen",
-        "published_at": "2026-12-12T06:00:26Z",
-        "image": "https://i.guim.co.uk/img/media/1b20557e1028e4b8b4d5d613d56d9a65ebf472fe/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=84164d9cf5f60dd11f3172e0b525f5cb",
-        "summary": "A governess is in grisly peril in a spooky gothic horror, while the stately Liverpudlian indie rockers perform songs from their 13th album live Mārama Out now Taratoa Stappard’s spooky gothic chiller combines the classic horror location of a manor house in…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "The week around the world in 20 pictures",
-        "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/11/the-week-around-the-world-in-20-pictures",
-        "published_at": "2026-12-11T18:11:51Z",
-        "image": "https://i.guim.co.uk/img/media/f203410978d28e3d7ad92275c610acf2bd303d3e/111_0_1705_1365/master/1705.jpg?width=460&quality=85&auto=format&fit=max&s=96b582e12ebab2c327b41aa80fdf35e2",
-        "summary": "A bison rescue, flooding in Gaza, a tribute to Michael Caine and Dakar fashion week – the past seven days as captured by the world’s leading photojournalists Warning: this gallery contains images some readers may find distressing"
       }
     ],
     "books": [
       {
         "category": "books",
         "source": "The Guardian",
-        "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
-        "url": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
-        "published_at": "2026-12-12T09:00:30Z",
-        "image": "https://i.guim.co.uk/img/media/4bf688e383f735e616c6674d02a714e550a61e62/483_598_2254_1803/master/2254.jpg?width=460&quality=85&auto=format&fit=max&s=09e34816b795bd8e8a174805e41dd9a1",
-        "summary": "Small presses run on a shoestring are winning prizes, selling TV rights and getting books on the school curriculum. What’s their secret – and which are their top hits of the year? In September, when the writer Caleb Klaces got an email from the Hawthornden…"
+        "title": "Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson",
+        "url": "https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson",
+        "published_at": "2026-12-13T15:00:06Z",
+        "image": "https://i.guim.co.uk/img/media/bc83d9ea7cba77a7e6a331ab12b32df3010d1e9a/204_485_1677_1340/master/1677.jpg?width=460&quality=85&auto=format&fit=max&s=859976edbe5f69eef9e1afc4a701794a",
+        "summary": "Poetry, essays, a novel in verse … The work of the Canadian author, who was awarded this year’s Nobel prize in literature, combines ancient love stories with a deadpan modern sensibility ‘Yesterday I won the Nobel Prize. / Odd day.” Titled “9 October ”, this…"
       },
       {
         "category": "books",
         "source": "The Guardian",
-        "title": "Gillian Slovo: ‘Hammett and Chandler made me want to get a woman to walk those mean streets’",
-        "url": "https://www.theguardian.com/books/2026/dec/11/gillian-slovo-hammett-and-chandler-made-me-want-to-get-a-woman-to-walk-those-mean-streets",
-        "published_at": "2026-12-11T10:00:02Z",
-        "image": "https://i.guim.co.uk/img/media/7dc6a3962bf5707d4751b41060e4a93ce8ee0862/1071_51_6568_5258/master/6568.jpg?width=460&quality=85&auto=format&fit=max&s=8582603e2ed04eadd361d4409292ca77",
-        "summary": "The South Africa-born author on how Harper Lee helped her to understand apartheid, the Philip Roth novel that impressed her the most and her hard-boiled inspiration My earliest reading memory I must have been six or seven, and living in Johannesburg, when I…"
+        "title": "Can we afford to stop growing?",
+        "url": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
+        "published_at": "2026-12-13T12:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/a345d8e55d524b22e79069a5ad4e53fe25545a9d/0_445_1847_1478/master/1847.jpg?width=460&quality=85&auto=format&fit=max&s=320132cb35defba5da104617229b88a4",
+        "summary": "Whether to embrace economic growth is a question that’s divided the left since the industrial revolution. But without it progressive politics becomes much harder This winter, 80% of English house­holds will get £100 off their energy bills. Andy Burnham has…"
+      },
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "What Kitty, Mary and Lydia did next … Which of Jane Austen’s minor characters deserves a main role?",
+        "url": "https://www.theguardian.com/books/2026/dec/13/what-kitty-mary-and-lydia-did-next-which-of-jane-austens-minor-characters-deserves-a-main-role",
+        "published_at": "2026-12-13T10:00:02Z",
+        "image": "https://i.guim.co.uk/img/media/28e359377495603cd66be0dcb6bc09575a7fe085/920_0_2400_1920/master/2400.jpg?width=460&quality=85&auto=format&fit=max&s=74dfde73c64731c323044a32069167d1",
+        "summary": "Sisters, aunts and castoff lovers … Jane Austen’s novels are populated by well-drawn extras. With The Other Bennet Sister returning for a Christmas special, which bit-part players are due their turn in the spotlight? Jane Austen’s heroines have serious main…"
       }
     ],
     "politics": [
       {
         "category": "politics",
-        "source": "BBC News · China",
-        "title": "500 applications and no luck: A top student's battle to find a job in China",
-        "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T22:59:55Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
-        "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+        "source": "The Guardian · China",
+        "title": "Not content with destroying Earth, Trump, Putin and Xi have set their sights on space | Simon Tisdall",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
+        "published_at": "2026-12-14T05:00:23Z",
+        "image": "https://i.guim.co.uk/img/media/5d80d838c0122c0519bd60127b14ae3a44f1f813/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=e0cadbc0cf124dc793df0c7a67cc01b3",
+        "summary": "The world’s biggest nuclear powers are recklessly weaponising the cosmos. It is hard to fathom the mentality that believes any of this is remotely necessary or safe China’s unprecedented test of an advanced space-based weapon , Russia’s reported plan to…",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
-        "url": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
-        "published_at": "2026-12-13T07:00:00Z",
-        "image": "https://i.guim.co.uk/img/media/f1c4e132b885a703a3d9aae046cd3ad15d9e7dc4/347_0_3490_2793/master/3490.jpg?width=460&quality=85&auto=format&fit=max&s=4b2939bb82dd12e58bc72f3ae009c697",
-        "summary": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes Retired civil servants Rosyln and Tony Lockhart say they have reached breaking point. The couple, both 75, have had no income since April last…"
-      },
-      {
-        "category": "politics",
         "source": "BBC News",
-        "title": "Burnham says plan will address 'social vandalism' of austerity",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T03:07:27Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
-        "summary": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+        "title": "Burnham will call out Putin if he joins G20 via video",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T09:15:49Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
-        "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
-        "published_at": "2026-12-12T22:30:46Z",
-        "image": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/465_0_4200_3361/master/4200.jpg?width=460&quality=85&auto=format&fit=max&s=662c3b3dc43b8372750517c8d93fbfe5",
-        "summary": "Areas most in need will have access by 2030 under 10-year plan set to be unveiled next week Deprived towns will get dedicated funding for a youth club, a library and green space under Andy Burnham’s 10-year plan to revitalise Britain. The most deprived areas…"
+        "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+        "published_at": "2026-12-14T07:41:12Z",
+        "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=460&quality=85&auto=format&fit=max&s=02c28030f9fda4ac083e50b08146a330",
+        "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with Ukraine: knocking out power…"
+      },
+      {
+        "category": "politics",
+        "source": "The Guardian",
+        "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+        "published_at": "2026-12-14T07:00:28Z",
+        "image": "https://i.guim.co.uk/img/media/8abecf2a5696be0ddd28291b3d68dfd80e4013a5/291_0_2918_2334/master/2918.jpg?width=460&quality=85&auto=format&fit=max&s=11af795a53839f40e53e4a56f2aecdc9",
+        "summary": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact North Sea drillers may have to pay for the emissions from the fossil fuels they produce by helping to fund the government’s multibillion-pound carbon…"
       }
     ],
     "technology": [
       {
         "category": "technology",
-        "source": "The Guardian",
-        "title": "Download with care: fake mobile apps can cost you dear",
-        "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-        "published_at": "2026-12-13T07:00:01Z",
-        "image": "https://i.guim.co.uk/img/media/c04fe207ec7c779f74130cd3c1ee1d624dde1649/1349_715_4090_3271/master/4090.jpg?width=460&quality=85&auto=format&fit=max&s=af57c419181efd71bbf16093d28cfaaa",
-        "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children Your son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him download it and sign…"
+        "source": "BBC News",
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T09:52:15Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-        "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-        "published_at": "2026-12-13T03:46:04Z",
-        "image": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=460&quality=85&auto=format&fit=max&s=4d81b5441e6ae692ffdd1d20a58fd787",
-        "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime…"
+        "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+        "published_at": "2026-12-14T09:35:13Z",
+        "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=9c4456f997c0dab652eb0ecada6491d3",
+        "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp. More than…"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-        "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-        "published_at": "2026-12-12T17:00:40Z",
-        "image": "https://i.guim.co.uk/img/media/e0f396214eee36167d6dc43043c9013803feb65b/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=64a82e78da283ecaa452399b96a16ece",
-        "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing.…"
+        "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+        "published_at": "2026-12-14T08:05:06Z",
+        "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=460&quality=85&auto=format&fit=max&s=b038377629985b5f9583293620778585",
+        "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said…"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-        "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
-        "published_at": "2026-12-12T12:00:35Z",
-        "image": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=460&quality=85&auto=format&fit=max&s=948243d0e5f8989b9685b5d8ef50c0ad",
-        "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an…"
+        "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+        "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+        "published_at": "2026-12-14T06:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=460&quality=85&auto=format&fit=max&s=72d79af3bf88e8874deab3340d7234a0",
+        "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study…"
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
-        "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
-        "published_at": "2026-12-13T06:00:01Z",
-        "image": "https://i.guim.co.uk/img/media/c157afcaf41a104b24358861d6c93361fc409d50/719_0_5564_4452/master/5564.jpg?width=460&quality=85&auto=format&fit=max&s=b730f03a8eb72251f226f00c881db779",
-        "summary": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice…"
+        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "published_at": "2026-12-14T09:03:06Z",
+        "image": "https://i.guim.co.uk/img/media/a71aa36c30d94490e92d461073ff8a81441d21b6/349_0_2913_2329/master/2913.jpg?width=460&quality=85&auto=format&fit=max&s=f78b08051bcb7f78a4209edacbb829a5",
+        "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remaining North Sea business to the British company Serica Energy in a deal valued…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-        "published_at": "2026-12-13T01:13:28Z",
-        "image": "https://i.guim.co.uk/img/media/49a342801990dad753997f6f0bd419bd7b290c84/32_0_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=da662e6b64c06a16ee2af9a136b6ac58",
-        "summary": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into…"
+        "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+        "published_at": "2026-12-14T07:00:28Z",
+        "image": "https://i.guim.co.uk/img/media/8abecf2a5696be0ddd28291b3d68dfd80e4013a5/291_0_2918_2334/master/2918.jpg?width=460&quality=85&auto=format&fit=max&s=11af795a53839f40e53e4a56f2aecdc9",
+        "summary": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact North Sea drillers may have to pay for the emissions from the fossil fuels they produce by helping to fund the government’s multibillion-pound carbon…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-        "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-        "published_at": "2026-12-12T15:00:37Z",
-        "image": "https://i.guim.co.uk/img/media/1ec18537f1c5a4de7602ff46d6abd33cf0f36729/845_0_2309_1848/master/2309.jpg?width=460&quality=85&auto=format&fit=max&s=41edf2b65e9e8d0613dde02b2cc86b67",
-        "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains.…"
+        "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+        "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+        "published_at": "2026-12-14T05:00:24Z",
+        "image": "https://i.guim.co.uk/img/media/d56590dc923750d6867d6942294bff3549eec2fe/456_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=6165ab3b100d0acd1005e7abd4182168",
+        "summary": "Poland’s Białowieża Forest is a reminder of the wildwood that once stretched across the continent – and so precious that parts are closed to all but scientists At an undisclosed location, in the strictest part of the “strict reserve” of Białowieża Forest…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
-        "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-        "published_at": "2026-12-12T09:00:31Z",
-        "image": "https://i.guim.co.uk/img/media/63b624ce7aa955b7d15c9c859ae75360a7b12fc6/655_0_4226_3381/master/4226.jpg?width=460&quality=85&auto=format&fit=max&s=bc7889d16f3d889357240a9970894680",
-        "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg…"
+        "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
+        "published_at": "2026-12-14T04:27:28Z",
+        "image": "https://i.guim.co.uk/img/media/1626faaa3a925c5e149c71e0fc14a7d40e865542/457_0_4551_3640/master/4551.jpg?width=460&quality=85&auto=format&fit=max&s=35a92f13c62d73cf95849c42d9907a71",
+        "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name Get our breaking news email , free app or daily news podcast The traditional owners of world heritage-listed K’gari say the…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Wings of the Seagull Nebula",
+        "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+        "published_at": "2026-12-14T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+        "summary": "Explanation: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -262,15 +271,6 @@
         "published_at": "2026-12-13T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
         "summary": "Explanation: What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year's remarkably…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Phaethon's Brood",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-        "published_at": "2026-12-12T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
-        "summary": "Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a…"
       }
     ]
   }
