@@ -1,10 +1,28 @@
 {
-  "edition_date": "2026-12-16",
-  "updated_at": "2026-12-16T09:52:52.276279Z",
+  "edition_date": "2026-12-17",
+  "updated_at": "2026-12-17T02:31:53.707719Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
+        "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
+        "published_at": "2026-12-16T14:00:42Z",
+        "image": "https://i.guim.co.uk/img/media/293ca5321a55d5202c4b2aec216b1862604af16b/0_7_8670_6937/master/8670.jpg?width=460&quality=85&auto=format&fit=max&s=82fa98c9dacf60961c1ae028bc43fd63",
+        "summary": "The latest five-star record in an incredible run expands the Irish band’s sound with synths and eerie atmospherics that flesh out their haunting dystopian world • Share your top five albums of the year​ on socials with our handy template • The 50 best albums…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
+        "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
+        "published_at": "2026-12-16T10:25:50Z",
+        "image": "https://i.guim.co.uk/img/media/74c41b9a5bf303f00fa536a2e17251991d32ede1/140_0_1706_1365/master/1706.jpg?width=460&quality=85&auto=format&fit=max&s=b4a537636203880f645992c14df720c4",
+        "summary": "This weekend Buenos Aires plays host to a very different kind of World Cup final: one where ivories-bashing cumbia musicians battle each other. Its organisers explain their hard-won cultural phenomenon Usually when Argentina is on tenterhooks ahead of a World…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -17,40 +35,40 @@
       {
         "category": "music",
         "source": "The Guardian",
-        "title": "The 50 best albums of 2026",
-        "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
-        "published_at": "2026-12-15T14:01:06Z",
-        "image": "https://i.guim.co.uk/img/media/9f5e53a4ba0d7f05da88cdd51ee5026a20338308/0_654_4000_3201/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=f8a8bed348630ad40e4ca0aa26684920",
-        "summary": "Robyn makes a sparkling opus about doing solo IVF and becoming a champion shagger as our countdown continues • Share your top five albums of the year​ on socials with our handy template • Tell us your favourite albums of 2026 • Read more about the best music…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
         "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
         "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
         "published_at": "2026-12-15T14:00:02Z",
         "image": "https://i.guim.co.uk/img/media/6ef8560f529d6083987ce028bf5f7c03887dc91c/0_1035_2756_2205/master/2756.jpg?width=460&quality=85&auto=format&fit=max&s=1e58cbf6a8ffe06aa15af560046c35a3",
         "summary": "After 2018’s muted Honey, Robyn returned to pop’s centre with a playful, curious record about becoming a single mother by day and a champion shagger by night • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
-        "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
-        "published_at": "2026-12-15T11:00:07Z",
-        "image": "https://i.guim.co.uk/img/media/f71f04d5df9421a55778aa4dd343ea33aae6a545/641_0_4072_3257/master/4072.jpg?width=460&quality=85&auto=format&fit=max&s=0c6ada7649f3c06adca26ecf5d9ee2e3",
-        "summary": "Originally released in 1994, Mariah Carey’s festive anthem is in its 24th week at No 1 in the US The bags of bite-size Halloween candy had barely hit the clearance shelves but as I walked into Target the day after Halloween, I was suddenly surrounded by all…"
       }
     ],
     "film": [
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
-        "url": "https://www.theguardian.com/film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
-        "published_at": "2026-12-16T06:00:31Z",
-        "image": "https://i.guim.co.uk/img/media/97ce38214f1868e7b782441430764a71a861b7dd/45_0_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=64a898e66eece86c9ae27b5ce53f7685",
-        "summary": "Tone and mood are constantly at odds in the Ukrainian director’s Stalin-era drama, making for a movie that is harrowing and hilarious, often at the same time The best films of 2026 in the UK More on the best culture of 2026 The tone of a film and its mood are…"
+        "title": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_at": "2026-12-16T15:05:22Z",
+        "image": "https://i.guim.co.uk/img/media/146640e128bff19624c2bf689b1bf07828e6e70b/0_0_1440_1152/master/1440.jpg?width=460&quality=85&auto=format&fit=max&s=a7148847cb89635f76a219190d939436",
+        "summary": "The three-time Oscar winner seemed superb casting for Narnia’s supreme monarch in Greta Gerwig’s The Magician’s Nephew. And then the trailer was released To look at Greta Gerwig’s forthcoming adaptation of The Magician’s Nephew is to see one potential pitfall…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
+        "url": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
+        "published_at": "2026-12-16T14:13:04Z",
+        "image": "https://i.guim.co.uk/img/media/9d87559a9bc164a0e6b52f2b2c85e2710228bada/354_0_3543_2835/master/3543.jpg?width=460&quality=85&auto=format&fit=max&s=db1e78ae99b7c369798d14fef9806030",
+        "summary": "While The Odyssey and Spider-Man might have ruled up top, Hollywood’s huge comeback year also saw a wide variety of record-breaking hits As Hollywood kept hoping and praying for the box office to truly return post-pandemic, it had seemed like the strategy was…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Sergei Loznitsa: ‘Did Navalny believe dying in prison was his destiny?’",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sergei-loznitsa-did-navalny-believe-dying-in-prison-was-his-destiny",
+        "published_at": "2026-12-16T07:19:32Z",
+        "image": "https://i.guim.co.uk/img/media/9aa2abb1d8af4098dfe1a9c51e9c57ac09dc23bc/177_0_3096_2477/master/3096.jpg?width=460&quality=85&auto=format&fit=max&s=53b47eff05c55b23f08c2b09d7a62087",
+        "summary": "Two Prosecutors, the latest drama by Sergei Loznitsa, is our No 3 film of the year . The Ukrainian director discusses Stalinism, Putin’s Russia and Navalny’s return from exile The best films of 2026 in the UK More on the best culture of 2026 Two Prosecutors…"
       },
       {
         "category": "film",
@@ -60,62 +78,44 @@
         "published_at": "2026-12-15T20:48:36Z",
         "image": "https://i.guim.co.uk/img/media/8fae26a2b431ec6c2ff4bab8c5d3fe1d0d7d60e6/491_0_4891_3915/master/4891.jpg?width=460&quality=85&auto=format&fit=max&s=ec02e2ce09df358e949ee26530c4011c",
         "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’ Johnny Depp , formerly one of Hollywood’s most bankable stars, is getting the Netflix docuseries treatment. The streaming service will air a four-part series…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Bah humbug! Why are there no great Christmas films any more?",
-        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
-        "published_at": "2026-12-15T10:00:19Z",
-        "image": "https://i.guim.co.uk/img/media/05a3a5994c9783bbb777b18855f2ebca26f0ebc4/385_0_2230_1784/master/2230.jpg?width=460&quality=85&auto=format&fit=max&s=3e967d2ba4fdcf5b342444040543456d",
-        "summary": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home Alone, are hard to find A quick scroll through the charts provided by the major streaming services reveals exactly what you’d expect in the…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
-        "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
-        "published_at": "2026-12-15T07:00:15Z",
-        "image": "https://i.guim.co.uk/img/media/3ec06b0ec77a87e7d996cde950d573b28a0dac94/521_0_3574_2858/master/3574.jpg?width=460&quality=85&auto=format&fit=max&s=474f6c0df83e97362d8358ca35525518",
-        "summary": "Nancy Meyers’ cosy seasonal romance is about new beginnings, the thrill of escape and the possibility of change. We speak to the real-life Kate Winslets and Cameron Diazs who threw caution to the wind Twenty years ago, two lonely, dissatisfied women stumbled…"
       }
     ],
     "art": [
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "‘A lovely hike with world-class art thrown in’: discovering Andy Goldsworthy’s genius in North Yorkshire",
-        "url": "https://www.theguardian.com/travel/2026/dec/16/a-lovely-hike-with-world-class-art-thrown-in-discovering-andy-goldsworthys-genius-in-north-yorkshire",
-        "published_at": "2026-12-16T07:00:31Z",
-        "image": "https://i.guim.co.uk/img/media/a0accfa98663605e4c8d0b5c35de3c04a922d69f/156_0_4641_3715/master/4641.jpg?width=460&quality=85&auto=format&fit=max&s=f771c2d58af82872048cc7a5b3cfc5c2",
-        "summary": "A six-mile trail between 10 barns across the moors takes in artworks inspired by the landscape around them Through purple heather and red-berried rowan trees, we make our way to the seventh barn. Rabbits zigzag through the bracken; buzzards circle overhead.…"
+        "title": "Banksy confirms new mural on Newport vape shop is his work",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
+        "published_at": "2026-12-16T22:49:24Z",
+        "image": "https://i.guim.co.uk/img/media/10cfe3230f39dd103daa3cfbac386dffb9816cb8/576_0_5639_4510/master/5639.jpg?width=460&quality=85&auto=format&fit=max&s=c1b1a6b4b354427c9e153f1f2e2d0c9d",
+        "summary": "Artwork depicting a yellow hot air balloon crashing into two electricity pylons was first spotted in November The street artist Banksy has confirmed that a mural depicting a yellow hot air balloon with a large smiley face crashing into two electricity pylons…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-        "published_at": "2026-12-16T01:36:31Z",
-        "image": "https://i.guim.co.uk/img/media/019371c56483a039346293e93a7337d36271670a/646_0_7580_6064/master/7580.jpg?width=460&quality=85&auto=format&fit=max&s=e11b7fb59059106eb734528e8947dcaa",
-        "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait…"
+        "title": "Historic Route 66 diner wins landmark status amid demolition threat",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/mels-drive-in-landmark-demolition",
+        "published_at": "2026-12-16T21:33:47Z",
+        "image": "https://i.guim.co.uk/img/media/e39b423a91868a71d2a1c2261410758757101aae/0_0_5001_4002/master/5001.jpg?width=460&quality=85&auto=format&fit=max&s=29acb6dad3735f3b18261c2809cccd4f",
+        "summary": "Mel’s Drive-In’s Santa Monica location has been designated a landmark in an effort to preserve its Googie-style architecture A Googie-style building in Santa Monica, now home to an outpost of the iconic California burger chain Mel’s Drive-In, has been…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Trump administration claims lives would be put at risk without DC arch",
-        "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-arch-dc-court-filing",
-        "published_at": "2026-12-15T20:54:57Z",
-        "image": "https://i.guim.co.uk/img/media/0fa6f98e9dfef4351c2520893f9c00be7d212139/682_0_6810_5449/master/6810.jpg?width=460&quality=85&auto=format&fit=max&s=d12659868155d20d56b0be3667570180",
-        "summary": "Filing argues ‘more than 59’ other cities have one and that DC is ‘totally vulnerable to attack’ without 250ft arch The Trump administration asked a federal appeals court on Monday to allow it to continue building the president’s triumphal arch , claiming…"
+        "title": "Elizabeth Conran obituary",
+        "url": "https://www.theguardian.com/culture/2026/dec/16/elizabeth-conran-obituary",
+        "published_at": "2026-12-16T20:38:52Z",
+        "image": "https://i.guim.co.uk/img/media/9d6f8abc9649b555e99cfbc850a9e8c40adc2353/0_2_241_193/master/241.jpg?width=460&quality=85&auto=format&fit=max&s=4856f267205baf0fb1f30417b064d9a2",
+        "summary": "My friend and neighbour Elizabeth Conran, who has died aged 87, was best known as the curator of the Bowes Museum in Barnard Castle , County Durham, from 1979 to 2001. Elizabeth was intent on developing the Bowes Museum to its fullest potential. She…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Demolition of divisive Tbilisi landmark proves as controversial as its construction",
-        "url": "https://www.theguardian.com/world/2026/dec/15/demolition-divisive-tbilisi-landmark-rike-tubes-georgia",
-        "published_at": "2026-12-15T07:41:57Z",
-        "image": "https://i.guim.co.uk/img/media/52be1d1439560c9394967ba13bd6fde33df859f6/1208_459_3203_2562/master/3203.jpg?width=460&quality=85&auto=format&fit=max&s=deddf4a3926009df1dbb7695ea2ee491",
-        "summary": "Dismantling of Rike Tubes – part of ex-president Mikheil Saakashvili’s reinvention of former Soviet republic – is symbol of Georgia’s shifting geopolitical allegiances Workers on the banks of the Mtkvari River in Tbilisi spent the day tearing apart two giant…"
+        "title": "Forget a partridge in a pear tree – these free art shows have jailbirds, lovebirds and, well, dead birds",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/16/free-art-shows-jordan-strafer-gareth-mcconnell-the-rupture-ida-applebroog",
+        "published_at": "2026-12-16T15:45:47Z",
+        "image": "https://i.guim.co.uk/img/media/ecc35eed9592270ed695923b193a6ce82b7f86ec/186_0_4800_3840/master/4800.jpg?width=460&quality=85&auto=format&fit=max&s=f48fde59e0b8ffe02e62fac889b49ace",
+        "summary": "There’s a vulva, an ode to misery and a sectarian rave amid the ornithology in Edinburgh – while in London, a woman’s romance with a death row inmate gets the soap opera treatment ★★★★☆"
       }
     ],
     "books": [
@@ -133,115 +133,115 @@
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-        "published_at": "2026-12-16T05:06:20Z",
-        "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=460&quality=85&auto=format&fit=max&s=751777ef8615f7aa2e15e6c10e6fecb9",
-        "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi…",
+        "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+        "published_at": "2026-12-17T02:05:08Z",
+        "image": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=460&quality=85&auto=format&fit=max&s=378c472eb2dc482052a544a425b62d81",
+        "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in…",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-        "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T09:51:25Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75f2/live/e56fb4a0-f927-11f1-a15d-43558e374c22.png",
-        "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety."
+        "source": "The Guardian",
+        "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+        "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+        "published_at": "2026-12-17T00:01:58Z",
+        "image": "https://i.guim.co.uk/img/media/c30dc03a1639368d0f7cc95f3e993e9eab162396/99_0_1591_1273/master/1591.jpg?width=460&quality=85&auto=format&fit=max&s=dc8eee098ce0a5d0a45c9386c8d1fdfb",
+        "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in…"
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "UK inflation rate remains at 3.6%",
-        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T09:11:30Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
-        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+        "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T22:31:12Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+        "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\"."
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Government to propose £150 fee on all households to fund BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T09:09:25Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
-        "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180."
+        "source": "The Guardian",
+        "title": "What to expect in Andy Burnham’s 10-year plan",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+        "published_at": "2026-12-16T22:30:56Z",
+        "image": "https://i.guim.co.uk/img/media/d6d9b54566390d42f4d00eb728ab7cdbd2726a3b/161_0_4007_3205/master/4007.jpg?width=460&quality=85&auto=format&fit=max&s=55dea0dac358a2036d3bef5ed6360030",
+        "summary": "The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with Europe Andy Burnham’s 10-year plan is coming, and just before Christmas as promised. The prime minister will set out the blueprint…"
       }
     ],
     "technology": [
       {
         "category": "technology",
-        "source": "The Guardian",
-        "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-        "published_at": "2026-12-16T08:00:33Z",
-        "image": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=460&quality=85&auto=format&fit=max&s=8c620ef2cfee6312feac81352061a7ab",
-        "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "Be suspicious and change passwords: what to do if your data is caught in a hack",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
-        "published_at": "2026-12-16T08:00:33Z",
-        "image": "https://i.guim.co.uk/img/media/a5a811aca4b11930a3e79b8c918e860864d3630f/356_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=7e7b65cbce6162fd0b3ee30c6d9ce479",
-        "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ Bell have been hit…"
+        "source": "BBC News",
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T02:23:09Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+        "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T07:42:40Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-        "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T01:19:32Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+        "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T06:21:05Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-        "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T00:18:13Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      },
+      {
+        "category": "technology",
+        "source": "BBC News",
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T21:15:58Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-        "published_at": "2026-12-16T07:00:31Z",
-        "image": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=460&quality=85&auto=format&fit=max&s=699485a13a2eb2dc60244a97b162dbca",
-        "summary": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with severe disruptions to food supply, as climate breakdown and…"
+        "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+        "published_at": "2026-12-17T00:01:58Z",
+        "image": "https://i.guim.co.uk/img/media/de224279e6717dffb727b497ccbb4b4458eaa5c2/648_0_6797_5437/master/6797.jpg?width=460&quality=85&auto=format&fit=max&s=1a18f411e4330e828da83f08b2b4e41b",
+        "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-        "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-        "published_at": "2026-12-16T05:00:30Z",
-        "image": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=92f4161a0450c057277abfbcfa9438eb",
-        "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn…"
+        "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+        "published_at": "2026-12-16T14:42:15Z",
+        "image": "https://i.guim.co.uk/img/media/03845f2fc8b1bdc11f74dcc4a0a7320ad6329ba7/613_0_6146_4918/master/6146.jpg?width=460&quality=85&auto=format&fit=max&s=065535d3103652df74948b47a3c3dd78",
+        "summary": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles , there were elevated levels of…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-        "published_at": "2026-12-16T05:00:29Z",
-        "image": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=460&quality=85&auto=format&fit=max&s=f256f741076f35d40b4bc82750495313",
-        "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world.…"
+        "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+        "published_at": "2026-12-16T14:00:41Z",
+        "image": "https://i.guim.co.uk/img/media/657663fbc1e5be802d589d7a7a0d47af1ec43e33/296_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=a8005e1c4e5c3861308188707ad459d8",
+        "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-        "published_at": "2026-12-15T22:06:06Z",
-        "image": "https://i.guim.co.uk/img/media/2aef21bacf19ef8940d11aec8e78ea68336e321a/1620_1112_5288_4232/master/5288.jpg?width=460&quality=85&auto=format&fit=max&s=d8dd628a5f63f2528f829924267ad7b5",
-        "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc…"
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "published_at": "2026-12-16T11:01:36Z",
+        "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=460&quality=85&auto=format&fit=max&s=fa13521e355a2510e931dbbfb1eaa661",
+        "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power…"
       }
     ],
     "space": [
