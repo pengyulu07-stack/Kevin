@@ -1,10 +1,19 @@
 {
   "edition_date": "2026-12-18",
-  "updated_at": "2026-12-18T01:32:03.254231Z",
+  "updated_at": "2026-12-18T08:27:35.755694Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+        "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+        "published_at": "2026-12-18T02:00:54Z",
+        "image": "https://i.guim.co.uk/img/media/73fad9af9baa8ee0e51e97b05920461b85f13004/332_0_2613_2091/master/2613.jpg?width=460&quality=85&auto=format&fit=max&s=4aa36cb17c4d1dc8ceb372e9f503b00a",
+        "summary": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears Justin Timberlake has alleged he was abused as a toddler by a pastor linked to a daycare centre he attended. Speaking in…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -31,18 +40,36 @@
         "published_at": "2026-12-17T13:58:14Z",
         "image": "https://i.guim.co.uk/img/media/3740f219c46bfa1796dc5a1dbe45d9b1bc7eb15d/127_0_2250_1800/master/2250.jpg?width=460&quality=85&auto=format&fit=max&s=6456bfc074d721f93c01a03082477de6",
         "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged 80 after a brief illness. A statement…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "CPS releases new guidance on gangs and drill music to prevent racial bias in trials",
-        "url": "https://www.theguardian.com/law/2026/dec/17/cps-new-guidance-gangs-drill-music-prevent-racial-bias",
-        "published_at": "2026-12-17T12:42:08Z",
-        "image": "https://i.guim.co.uk/img/media/3bb076ab6e65cc34a0fcb54ca10109799b3b2812/0_0_4526_3621/master/4526.jpg?width=460&quality=85&auto=format&fit=max&s=6befca28b7896eead96102c8eb8238eb",
-        "summary": "Campaigners welcome development but say further ‘statutory safeguards’ requiring expert evidence are needed Criminal prosecutors have announced a shake-up of how they deal with gangs and drill music as a result of concerns young black men are being unjustly…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Best films of 2026 in the UK: No 1 – Minotaur",
+        "url": "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur",
+        "published_at": "2026-12-18T06:00:04Z",
+        "image": "https://i.guim.co.uk/img/media/4e2de9fd752ce023c6ae5c9c8f6cb05cfab3bf3a/1692_0_3937_3150/master/3937.jpg?width=460&quality=85&auto=format&fit=max&s=33996a3321f3e02f3d7a72a1860ab97d",
+        "summary": "The ever-remarkable Andrey Zvyagintsev cuts deep with a superlative drama about a provincial, white-collar Russian couple whose lives have absorbed the grim violence and bad faith of the war effort The best films of 2026 in the UK More on the best culture of…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+        "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
+        "published_at": "2026-12-18T06:00:02Z",
+        "image": "https://i.guim.co.uk/img/media/e1557fc902c29ba1a219f3b8f71d900f3da09747/0_0_6242_4996/master/6242.jpg?width=460&quality=85&auto=format&fit=max&s=0151616ad3878cf9a6d3f912076a7d53",
+        "summary": "The Russian actor and breakout star of the Guardian’s No 1 film of 2026 on her role in Andrey Zvyagintsev’s remake of An Unfaithful Woman, moving to Dubai and the war in Ukraine The 50 best films of 2026 More on the best culture of 2026 Share your top five…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+        "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+        "published_at": "2026-12-18T05:00:02Z",
+        "image": "https://i.guim.co.uk/img/media/077ad37046a474740c6ff407a20ffca0d9c9eede/0_905_5464_4369/master/5464.jpg?width=460&quality=85&auto=format&fit=max&s=485c62ed326c03d4974554b080971c35",
+        "summary": "The Colombian-American actor rode the zeitgeist in 2026, starring in Christopher Nolan’s smash hit and the record-breaking GTA VI. He discusses partying hard, fighting for Latin representation and coming to blows with Patrick Swayze One man connects the two…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -51,36 +78,18 @@
         "published_at": "2026-12-17T13:08:11Z",
         "image": "https://i.guim.co.uk/img/media/b4696b9252899a6e91a60ae73d977ac322443d2d/241_0_3333_2667/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=b5d0801cd545cfb1e1a5f9cb762257fc",
         "summary": "The director added that his favourite Bond film is Sean Connery’s Thunderball and that Pattinson ‘will have that inner darkness but also the hint of humour in his eyes’ Robert Pattinson will be a “rock star” James Bond says Denis Villeneuve, the director who…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-        "published_at": "2026-12-17T12:02:40Z",
-        "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=460&quality=85&auto=format&fit=max&s=0b634351938d8bfd79124648108a2a08",
-        "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
-        "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
-        "published_at": "2026-12-17T06:50:16Z",
-        "image": "https://i.guim.co.uk/img/media/4efe0d29af5a85b4164287d7d08e15b2c0ee28df/442_0_4509_3607/master/4509.jpg?width=460&quality=85&auto=format&fit=max&s=1c3499dfad227e3a99f6782dfe653a1f",
-        "summary": "The actor-director of the dinner-party comedy talks about audience appetite for risk, taking inspiration from Steven Spielberg’s Jaws and receiving seven Golden Globe nominations We’re speaking on the day The Invite has received seven Golden Globe…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Best films of 2026 in the UK: No 2 – The Invite",
-        "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
-        "published_at": "2026-12-17T06:00:05Z",
-        "image": "https://i.guim.co.uk/img/media/da41eaf649a37e55a95895b0c333b685694df850/618_0_2698_2160/master/2698.jpg?width=460&quality=85&auto=format&fit=max&s=890ff04acf5cff5b7fbad30c947ab58d",
-        "summary": "Director Olivia Wilde joins Seth Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing The best films of 2026 in the UK More on the best culture of 2026 It’s been a year of splashy…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "Week in wildlife: a toothy jaguar, angelic starlings and a monkey acrobat",
+        "url": "https://www.theguardian.com/environment/gallery/2026/dec/18/week-in-wildlife-a-toothy-jaguar-angelic-starlings-and-a-monkey-acrobat",
+        "published_at": "2026-12-18T08:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/9bbe8542993f29e7b5f16a54837563c93813bfe0/0_400_1377_1101/master/1377.jpg?width=460&quality=85&auto=format&fit=max&s=0de96af5f0b1dc8265c0314722cc5638",
+        "summary": "This week’s best wildlife photographs from around the world"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -107,15 +116,6 @@
         "published_at": "2026-12-16T22:49:24Z",
         "image": "https://i.guim.co.uk/img/media/10cfe3230f39dd103daa3cfbac386dffb9816cb8/576_0_5639_4510/master/5639.jpg?width=460&quality=85&auto=format&fit=max&s=c1b1a6b4b354427c9e153f1f2e2d0c9d",
         "summary": "Artwork depicting a yellow hot air balloon crashing into two electricity pylons was first spotted in November The street artist Banksy has confirmed that a mural depicting a yellow hot air balloon with a large smiley face crashing into two electricity pylons…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Historic Route 66 diner wins landmark status amid demolition threat",
-        "url": "https://www.theguardian.com/us-news/2026/dec/16/mels-drive-in-landmark-demolition",
-        "published_at": "2026-12-16T21:33:47Z",
-        "image": "https://i.guim.co.uk/img/media/e39b423a91868a71d2a1c2261410758757101aae/0_0_5001_4002/master/5001.jpg?width=460&quality=85&auto=format&fit=max&s=29acb6dad3735f3b18261c2809cccd4f",
-        "summary": "Mel’s Drive-In’s Santa Monica location receives designation in effort to preserve its Googie-style architecture A Googie-style building in Santa Monica, now home to an outpost of the renowned California burger chain Mel’s Drive-In, has been designated a…"
       }
     ],
     "books": [
@@ -133,118 +133,127 @@
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
-        "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-        "published_at": "2026-12-18T00:44:03Z",
-        "image": "https://i.guim.co.uk/img/media/1c84b9a2e8760811ccabf7bddb9cfa5a98c76449/468_0_4250_3400/master/4250.jpg?width=460&quality=85&auto=format&fit=max&s=872d1c880f83488fb746f9b5ee3488fa",
-        "summary": "Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security…",
+        "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+        "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+        "published_at": "2026-12-18T03:33:59Z",
+        "image": "https://i.guim.co.uk/img/media/86680c4249b667ca7b33d93262604760372b43a8/229_0_1554_1244/master/1554.jpg?width=460&quality=85&auto=format&fit=max&s=282ab791b27ade4a1c59435963ba49f9",
+        "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to…",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "Higher benefits for people who have paid into system under Burnham’s plan",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-        "published_at": "2026-12-17T22:52:16Z",
-        "image": "https://i.guim.co.uk/img/media/b036ac6b988cfff6a6071fb794cd19a0676ec04e/0_0_3405_2724/master/3405.jpg?width=460&quality=85&auto=format&fit=max&s=e28921f2c148826f93c563f6f3abdfc5",
-        "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year…"
+        "source": "BBC News",
+        "title": "Has the PM upset the Palace with his plan for the Lords?",
+        "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T08:27:02Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db0e/live/6cda01a0-fa6a-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\"."
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T20:47:12Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-        "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+        "title": "Lords proposal is 'half-baked', says Lib Dems deputy leader",
+        "url": "https://www.bbc.co.uk/news/videos/cqlymm3lrj92o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T08:03:56Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e502/live/19030c80-fab9-11f1-857b-116d6e26972c.jpg",
+        "summary": "Liberal Democrats deputy leader Daisy Cooper says the PM still has a lot of details to work out in his plan to scrap the House of Lords."
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-        "published_at": "2026-12-17T20:13:32Z",
-        "image": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=460&quality=85&auto=format&fit=max&s=29a21b97635ecf8248964cfb15e1cb92",
-        "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She…"
+        "source": "BBC News",
+        "title": "'Burnham hasn't thought any of this through', says Conservative deputy leader",
+        "url": "https://www.bbc.co.uk/news/videos/cw78223plvyyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T07:48:40Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeb7/live/3ef743a0-fab6-11f1-83aa-1be806eb3ef7.jpg",
+        "summary": "Deputy leader of the Conservatives Alex Burghart says Burnham's House of Lords proposal is a \"dangerous distraction\"."
       }
     ],
     "technology": [
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T07:06:04Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+        "published_at": "2026-12-18T07:00:02Z",
+        "image": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=460&quality=85&auto=format&fit=max&s=653711de21a17923f64c9d8fdc777aae",
+        "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026…"
+      },
+      {
+        "category": "technology",
+        "source": "BBC News",
+        "title": "Crypto thefts soar past $9bn to new high, researchers say",
+        "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T02:13:28Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+        "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
+      },
+      {
+        "category": "technology",
+        "source": "BBC News",
+        "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
         "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-18T00:32:48Z",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
         "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-      },
-      {
-        "category": "technology",
-        "source": "BBC News",
-        "title": "Amazon versus Walmart – the race for faster delivery",
-        "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T00:02:50Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?"
-      },
-      {
-        "category": "technology",
-        "source": "BBC News",
-        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T23:22:33Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-      },
-      {
-        "category": "technology",
-        "source": "BBC News",
-        "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-        "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T14:03:48Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "The social media platform said it strongly disagreed with the decision and would be appealing."
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Crack in California cliffside amid record tides prompts emergency repair work",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
-        "published_at": "2026-12-18T00:04:50Z",
-        "image": "https://i.guim.co.uk/img/media/197f00e9b8395898597e9147d35e628bbb234562/39_48_845_676/master/845.jpg?width=460&quality=85&auto=format&fit=max&s=0d704843baac6bcae11e3e83b06356d5",
-        "summary": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to…"
+        "title": "Week in wildlife: a toothy jaguar, angelic starlings and a monkey acrobat",
+        "url": "https://www.theguardian.com/environment/gallery/2026/dec/18/week-in-wildlife-a-toothy-jaguar-angelic-starlings-and-a-monkey-acrobat",
+        "published_at": "2026-12-18T08:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/9bbe8542993f29e7b5f16a54837563c93813bfe0/0_400_1377_1101/master/1377.jpg?width=460&quality=85&auto=format&fit=max&s=0de96af5f0b1dc8265c0314722cc5638",
+        "summary": "This week’s best wildlife photographs from around the world"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
-        "published_at": "2026-12-17T19:24:22Z",
-        "image": "https://i.guim.co.uk/img/media/3fdf2193f9e507f9efd31537acaffce7635e71ab/333_0_3334_2667/master/3334.jpg?width=460&quality=85&auto=format&fit=max&s=892f3cb1e14f5ef55ed24baa904ca4b1",
-        "summary": "Action focuses on neonicotinoid chemicals, which critics say harm bees and other pollinators and possibly humans Bayer has engaged in consumer fraud in its sales and marketing of seeds coated with insecticides, according to a lawsuit filed in St Clair county…"
+        "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
+        "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+        "published_at": "2026-12-18T07:00:02Z",
+        "image": "https://i.guim.co.uk/img/media/af5a3cfe0e408d0aac0859b573338fe4acd7b235/0_0_6240_4995/master/6240.jpg?width=460&quality=85&auto=format&fit=max&s=5a44494ea561681c7f18cd894c1ad55e",
+        "summary": "In this week’s newsletter: From cyber-attacks to extreme weather events, our food supply chains are at increasing risk of collapse. Our leaders are still woefully unprepared • Don’t get Down to Earth delivered to your inbox? Sign up here Since the UK…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
-        "published_at": "2026-12-17T14:00:41Z",
-        "image": "https://i.guim.co.uk/img/media/2a247e609a6905319fece7f57c2b0b37e53a927a/359_0_4313_3450/master/4313.jpg?width=460&quality=85&auto=format&fit=max&s=e0c42f14f98ce059ff7a49c4d3d1971a",
-        "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a vast plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the area’s…"
+        "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+        "published_at": "2026-12-18T06:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/ca2bdd34d7f503cfa4a5cf1967fec2ef011dec4a/92_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=59c50fb6c6b3de178ba84f93e06d79c1",
+        "summary": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
-        "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
-        "published_at": "2026-12-17T06:00:06Z",
-        "image": "https://i.guim.co.uk/img/media/a1b8f523f95918b15b4d223114766031f78c1130/0_252_3212_2568/master/3212.jpg?width=460&quality=85&auto=format&fit=max&s=28f7f2296c540bedb30daa01b35659a8",
-        "summary": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans Permission has been granted for “mini-fracking” of gas on the site of a potential bitcoin mining datacentre in a Yorkshire village, despite…"
+        "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+        "published_at": "2026-12-18T05:48:48Z",
+        "image": "https://i.guim.co.uk/img/media/cdc83518cc2a46ac0c4478c321469b6797059cbb/526_0_5256_4207/master/5256.jpg?width=460&quality=85&auto=format&fit=max&s=e6f8c0c2c500beff25dca178b51697c0",
+        "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or daily news podcast Conservationists have…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Candidate GRB Lens Pair",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+        "published_at": "2026-12-18T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+        "summary": "Explanation: Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -253,15 +262,6 @@
         "published_at": "2026-12-17T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
         "summary": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "LBN 777: the Baby Eagle Nebula",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-        "published_at": "2026-12-16T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
-        "summary": "Explanation: From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by…"
       }
     ]
   }
