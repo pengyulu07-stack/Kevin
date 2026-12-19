@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-19",
-  "updated_at": "2026-12-19T01:24:33.585215Z",
+  "updated_at": "2026-12-19T08:04:30.634042Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
@@ -46,6 +46,15 @@
       {
         "category": "film",
         "source": "The Guardian",
+        "title": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
+        "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
+        "published_at": "2026-12-19T06:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/928_0_2615_2092/master/2615.jpg?width=460&quality=85&auto=format&fit=max&s=ec0909c9983c1353c7c063bf0d7b1110",
+        "summary": "An excellent new Dune, a not excellent new Avengers, teen strife in La Gradiva and big trouble in the Big Apple in Paper Tiger ***"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
         "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
         "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
         "published_at": "2026-12-18T20:48:02Z",
@@ -69,18 +78,18 @@
         "published_at": "2026-12-18T13:36:46Z",
         "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/742_0_2612_2092/master/2612.jpg?width=460&quality=85&auto=format&fit=max&s=af8053326d14f07510a63337fcd6c230",
         "summary": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘They’re going to duke it out’: Dunesday on track for huge box office returns",
-        "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-huge-box-office-returns-avengers-doomsday-dune-3",
-        "published_at": "2026-12-18T12:12:00Z",
-        "image": "https://i.guim.co.uk/img/media/04115da3d0f8f3324f2b91b2510cd91a0ac9d8a0/527_0_4598_3679/master/4598.jpg?width=460&quality=85&auto=format&fit=max&s=9eee1dc3519b82bb7eba74c635031ea5",
-        "summary": "Early reports suggest excitement is backed up by returns as the latest Marvel movie, Avengers: Doomsday, and the final instalment of the sci-fi epic Dune are released Box office expectations are sky high this weekend as two of the year’s biggest films…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
+        "published_at": "2026-12-19T06:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/e97069abe41564d54ceec8e3f6f992d8a7c5fc01/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=5a4fc5e017857d3f6a89de3fcdeb6c74",
+        "summary": "The third helping of sandy sci-fi from Denis Villeneuve lands in cinemas, while the Cole Porter musical brings a breath of sea air to Reading Dune: Part Three Out now Timothée Chalamet’s Paul Atreides is now an all-powerful emperor, and matters are coming to…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -107,15 +116,6 @@
         "published_at": "2026-12-18T15:28:37Z",
         "image": "https://i.guim.co.uk/img/media/25eb74739c08c691dd704d0f27d0f4899602c5cb/0_317_3257_2606/master/3257.jpg?width=460&quality=85&auto=format&fit=max&s=4114699665d9b217d56cce6d38388a6c",
         "summary": "Prosecutors say raids are part of investigation into vast forgery network, also thought to have struck Dalí, Monet and Matisse exhibitions Thousands of artworks have been seized as part of an investigation into a vast international forgery network that duped…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Julian Maynard Smith obituary",
-        "url": "https://www.theguardian.com/stage/2026/dec/18/julian-maynard-smith-obituary",
-        "published_at": "2026-12-18T13:22:27Z",
-        "image": "https://i.guim.co.uk/img/media/6a65c22288fdaa96f148c12b6e16459b668840ad/247_0_4800_3840/master/4800.jpg?width=460&quality=85&auto=format&fit=max&s=2c7dec38a9eca7a4780b9a616be27be0",
-        "summary": "Co-founder of Station House Opera, which combines performance art and theatre in ambitious, mesmerising spectacles With the emergence of performance art in the late 1960s and early 70s, British theatre began to absorb influences not only from graduates of…"
       }
     ],
     "books": [
@@ -142,30 +142,30 @@
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Fresh talks on future of Chagos Islands set for new year",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T19:50:41Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
-        "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\"."
+        "source": "The Guardian",
+        "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+        "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+        "published_at": "2026-12-19T07:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=d1aacaab9644ad85cfa424e74a10a5f7",
+        "summary": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-        "published_at": "2026-12-18T17:56:38Z",
-        "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=460&quality=85&auto=format&fit=max&s=58e9ab0c311ccb3a1ce717971b411f5f",
-        "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said…"
+        "title": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
+        "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+        "published_at": "2026-12-19T06:50:21Z",
+        "image": "https://i.guim.co.uk/img/media/2cad9221591dc08843aa6252d545b8132beb1868/735_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=55c57b77d2eda289c758ab189a2d78f3",
+        "summary": "Despite storming May’s local elections, Reform ends the year rocked by scandal and with its popularity battered – can its leader right the ship? At the Reform UK conference in 2024, Nigel Farage rummaged around in his pockets on stage before pulling out a…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-        "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-        "published_at": "2026-12-18T17:47:02Z",
-        "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=460&quality=85&auto=format&fit=max&s=5887c658958f7fb6c1363cd983ede411",
-        "summary": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles…"
+        "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
+        "published_at": "2026-12-19T05:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/6467c413b6ded14b65c9620b1a2a1ed8987b0fdd/159_0_2457_1965/master/2457.jpg?width=460&quality=85&auto=format&fit=max&s=a3a3adbd4d337f60c5e37d4cda73ac8c",
+        "summary": "Pasqual Maragall brought the Olympics and Freddie Mercury to the city. But his inspiring, inclusive vision went way beyond that Barcelonians of all political stripes, and none, queued in their thousands for hours this week to bid farewell to their former…"
       }
     ],
     "technology": [
@@ -210,20 +210,20 @@
       {
         "category": "earth",
         "source": "The Guardian",
+        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+        "published_at": "2026-12-19T06:49:56Z",
+        "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=460&quality=85&auto=format&fit=max&s=17d751da76fd91d2d84916233b6868f5",
+        "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries…"
+      },
+      {
+        "category": "earth",
+        "source": "The Guardian",
         "title": "Scientists discover first new land mammal in the US for 88 years",
         "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
         "published_at": "2026-12-18T22:38:28Z",
         "image": "https://i.guim.co.uk/img/media/0aa94c72e36e56d0785c969f08e3e917c8e779b2/139_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=7ae7738c41662495c4780891de32ab8b",
         "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "published_at": "2026-12-18T19:23:13Z",
-        "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=460&quality=85&auto=format&fit=max&s=17d751da76fd91d2d84916233b6868f5",
-        "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American…"
       },
       {
         "category": "earth",
@@ -248,20 +248,20 @@
       {
         "category": "space",
         "source": "NASA APOD",
+        "title": "Pinhole Panorama Solargraph",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+        "published_at": "2026-12-19T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
+        "summary": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint…"
+      },
+      {
+        "category": "space",
+        "source": "NASA APOD",
         "title": "Candidate GRB Lens Pair",
         "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
         "published_at": "2026-12-18T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
         "summary": "Explanation: Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Geminids Between Winter Walnut Trees",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-        "published_at": "2026-12-17T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
-        "summary": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the…"
       }
     ]
   }
