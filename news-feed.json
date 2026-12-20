@@ -1,10 +1,19 @@
 {
-  "edition_date": "2026-12-19",
-  "updated_at": "2026-12-19T08:04:30.634042Z",
+  "edition_date": "2026-12-20",
+  "updated_at": "2026-12-20T01:05:20.138113Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis",
+        "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
+        "published_at": "2026-12-19T12:00:36Z",
+        "image": "https://i.guim.co.uk/img/media/4289464101485bcd6b6bac492b136010fb253ab2/0_0_5000_4000/master/5000.png?width=460&quality=85&auto=format&fit=max&s=b979f4694737524e6ebabf5c3f92f566",
+        "summary": "While pop’s 1% played it safe, a crop of fearless fledgling stars and tenacious bands unleashed purgative pleasures that resonated in an era when half-measures no longer cut it On the face of it, 2026 has seemed an oddly sluggish year for music. There was…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -31,18 +40,27 @@
         "published_at": "2026-12-18T14:00:12Z",
         "image": "https://i.guim.co.uk/img/media/6f04135858b25e103c78e466bab583f32640391f/0_0_4563_3651/master/4563.jpg?width=460&quality=85&auto=format&fit=max&s=db85b18676efe07ac9d873926fd1409d",
         "summary": "Popstar was only meant to be a brief album – until Tinashe struck on singing about pop stardom. The concept inspired a magnificently ambitious eclectic stew of electronic and R&B sounds that finally made her a mainstream star The 50 best albums of 2026: No 1…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "The 50 best albums of 2026",
-        "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
-        "published_at": "2026-12-18T13:59:43Z",
-        "image": "https://i.guim.co.uk/img/media/f36d50fe87eed1a2c04b74fba435f9fbaebc778a/0_0_4000_3200/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=2802e75b4a318c48276e86303631e914",
-        "summary": "Our countdown reaches its conclusion with a gamechanging, hyperactive pop record that finally made a star out of its long-serving creator • Share your top five albums of the year​ on socials with our handy template • Tell us your favourite albums of 2026 •…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_at": "2026-12-19T10:00:33Z",
+        "image": "https://i.guim.co.uk/img/media/07b8b2e84495078857af18c23c2ca1640fd2e06f/179_32_2245_1797/master/2245.jpg?width=460&quality=85&auto=format&fit=max&s=b4a384a1d726e29944676e063c0dd4c8",
+        "summary": "Documentaries can powerfully drive real world change. The Theranos founder is hoping that a return to the spotlight and new evidence will help vacate her fraud conviction One of the greatest testaments to the power of film is the potential for documentaries…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+        "published_at": "2026-12-19T07:00:29Z",
+        "image": "https://i.guim.co.uk/img/media/d1b843e4135dd65d6188b7883d8518ae4682f910/279_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=6d43884c242e09730d846ccaacda1fa3",
+        "summary": "Now you’ve seen Marvel’s latest blockbuster, it’s time to unpack the Steve Rogers situation, Magneto’s moral dilemma and the bonkers set up for Secret Wars This article contains spoilers for Avengers: Doomsday Seven years on from Avengers: Endgame , Marvel…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -60,27 +78,18 @@
         "published_at": "2026-12-18T20:48:02Z",
         "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=460&quality=85&auto=format&fit=max&s=0bb7fbd9c99a05b275fbbe1522c59201",
         "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
-        "published_at": "2026-12-18T15:50:11Z",
-        "image": "https://i.guim.co.uk/img/media/a74fea17deda08793d7a5edf111e01f1ae8c6841/237_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=cf3073329c71a08e17bd1b167b14e9ee",
-        "summary": "You need a degree in Marvel studies to enjoy its latest superhero outing – but charming sci-fi Project Hail Mary and the refreshingly simple Star Wars: Starfighter are beacons of hope for next year What did we learn about Hollywood and geek cinema in 2026?…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
-        "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
-        "published_at": "2026-12-18T13:36:46Z",
-        "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/742_0_2612_2092/master/2612.jpg?width=460&quality=85&auto=format&fit=max&s=af8053326d14f07510a63337fcd6c230",
-        "summary": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "‘I was like a moth to a flame when I saw this green neon sign’: Anthony Ginns’ best phone picture",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia",
+        "published_at": "2026-12-19T11:00:35Z",
+        "image": "https://i.guim.co.uk/img/media/9121ccc6d0e537cfdb73d483ef9b83f51f5c8424/0_0_3780_3024/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=5c16c3848748ae2e649e01514289e750",
+        "summary": "Thick fog in the Australian suburb of Sebastopol proved irresistible to a photographer with a taste for the dystopian ‘I get so excited when any place I visit is enveloped in fog,” says Anthony Ginns. On the evening he took this photograph, he’d been working…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -107,18 +116,18 @@
         "published_at": "2026-12-18T18:18:57Z",
         "image": "https://i.guim.co.uk/img/media/52cab6b29e972c581a82942b8b6f4c3844444a74/528_0_4634_3708/master/4634.jpg?width=460&quality=85&auto=format&fit=max&s=d547324ac8bb42d4604fee83c1f44af2",
         "summary": "Parkour in Gaza, the G20, Joshua defeats Fury, and a symbolic Christmas tree in Kyiv – the past seven days as captured by the world’s leading photojournalists"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
-        "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
-        "published_at": "2026-12-18T15:28:37Z",
-        "image": "https://i.guim.co.uk/img/media/25eb74739c08c691dd704d0f27d0f4899602c5cb/0_317_3257_2606/master/3257.jpg?width=460&quality=85&auto=format&fit=max&s=4114699665d9b217d56cce6d38388a6c",
-        "summary": "Prosecutors say raids are part of investigation into vast forgery network, also thought to have struck Dalí, Monet and Matisse exhibitions Thousands of artworks have been seized as part of an investigation into a vast international forgery network that duped…"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "Kink, wine or walking: which of the new book clubs is right for you?",
+        "url": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
+        "published_at": "2026-12-19T09:00:32Z",
+        "image": "https://i.guim.co.uk/img/media/69ec99e7c8254cf694a03509f299a0daed5b052f/0_764_3248_2597/master/3248.jpg?width=460&quality=85&auto=format&fit=max&s=d8a8d70dd1d32c61590dba914901d595",
+        "summary": "Reading groups have had a glow up. As a serial attender, here’s my guide to the best of the bunch – and my surefire rules for success One of my book clubs recently met to discuss Laurie Lee’s Village Christmas , a romantic but never sentimental look at the…"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -133,7 +142,7 @@
       {
         "category": "politics",
         "source": "BBC News · China",
-        "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+        "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
         "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-18T23:01:59Z",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
@@ -143,70 +152,88 @@
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
-        "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-        "published_at": "2026-12-19T07:00:32Z",
-        "image": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=d1aacaab9644ad85cfa424e74a10a5f7",
-        "summary": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy…"
+        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+        "published_at": "2026-12-19T20:11:49Z",
+        "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=460&quality=85&auto=format&fit=max&s=25cd597d13463ad0a7684c36a874dfbc",
+        "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
-        "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
-        "published_at": "2026-12-19T06:50:21Z",
-        "image": "https://i.guim.co.uk/img/media/2cad9221591dc08843aa6252d545b8132beb1868/735_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=55c57b77d2eda289c758ab189a2d78f3",
-        "summary": "Despite storming May’s local elections, Reform ends the year rocked by scandal and with its popularity battered – can its leader right the ship? At the Reform UK conference in 2024, Nigel Farage rummaged around in his pockets on stage before pulling out a…"
+        "title": "Thank God for Reform’s very white Christmas",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+        "published_at": "2026-12-19T15:29:13Z",
+        "image": "https://i.guim.co.uk/img/media/10f5369128e92e235fabcc29df44c1c00148ebc2/18_0_1593_1274/master/1593.jpg?width=460&quality=85&auto=format&fit=max&s=8f100e0ed72721e6d309d9085a93a1a3",
+        "summary": "Fake snow and the second coming of Nige. It’s the story of us – why else was the Bible written in English? Arthur sits alone in his house. Thinking of his wife who died recently. Outside there is a flurry of fake snow. Everywhere is white. This is Christmas…"
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
-        "published_at": "2026-12-19T05:00:27Z",
-        "image": "https://i.guim.co.uk/img/media/6467c413b6ded14b65c9620b1a2a1ed8987b0fdd/159_0_2457_1965/master/2457.jpg?width=460&quality=85&auto=format&fit=max&s=a3a3adbd4d337f60c5e37d4cda73ac8c",
-        "summary": "Pasqual Maragall brought the Olympics and Freddie Mercury to the city. But his inspiring, inclusive vision went way beyond that Barcelonians of all political stripes, and none, queued in their thousands for hours this week to bid farewell to their former…"
+        "source": "BBC News",
+        "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
+        "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T11:30:36Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ea/live/238be9c0-f7b1-11f1-8af3-d54e01305421.jpg",
+        "summary": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney."
       }
     ],
     "technology": [
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "Tech Now",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-19T01:00:00Z",
-        "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
-        "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon."
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T00:40:33Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "007 will return - James Bond game sequel revealed to be in the works",
-        "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T18:08:57Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-        "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
+        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T23:05:29Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+        "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
       },
       {
         "category": "technology",
-        "source": "BBC News",
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T16:25:48Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+        "source": "The Guardian",
+        "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+        "published_at": "2026-12-19T14:00:39Z",
+        "image": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=460&quality=85&auto=format&fit=max&s=09a8c59e8c39680bc8e6b23289e31b16",
+        "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a…"
       },
       {
         "category": "technology",
-        "source": "BBC News",
-        "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T15:20:54Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
+        "source": "The Guardian",
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+        "published_at": "2026-12-19T14:00:38Z",
+        "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=460&quality=85&auto=format&fit=max&s=1fe77bb1a193dab0adae6decd57d17a6",
+        "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands…"
       }
     ],
     "earth": [
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+        "published_at": "2026-12-19T23:43:01Z",
+        "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=34ca11b8364c531559bcb4f27909c8d8",
+        "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they…"
+      },
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+        "published_at": "2026-12-19T23:39:51Z",
+        "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=460&quality=85&auto=format&fit=max&s=bf3a20527ce0caa86a2c7703c17b434f",
+        "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the…"
+      },
       {
         "category": "earth",
         "source": "The Guardian",
@@ -224,24 +251,6 @@
         "published_at": "2026-12-18T22:38:28Z",
         "image": "https://i.guim.co.uk/img/media/0aa94c72e36e56d0785c969f08e3e917c8e779b2/139_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=7ae7738c41662495c4780891de32ab8b",
         "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-        "published_at": "2026-12-18T19:00:15Z",
-        "image": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=460&quality=85&auto=format&fit=max&s=6915873f327b4f9d8cbd3c08869b17dc",
-        "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-        "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-        "published_at": "2026-12-18T11:17:06Z",
-        "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=69850d6f49a3fbd26456fe35b7a2a937",
-        "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among…"
       }
     ],
     "space": [
