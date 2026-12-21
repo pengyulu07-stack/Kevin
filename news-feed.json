@@ -1,10 +1,28 @@
 {
   "edition_date": "2026-12-21",
-  "updated_at": "2026-12-21T01:21:10.273291Z",
+  "updated_at": "2026-12-21T09:07:56.850053Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+        "published_at": "2026-12-21T04:46:04Z",
+        "image": "https://i.guim.co.uk/img/media/566cda6848e33a7b2d612381913d87f6c4b2f0cb/346_184_2155_1724/master/2155.jpg?width=460&quality=85&auto=format&fit=max&s=d758ca6695ca91b97d5b117760d97c74",
+        "summary": "Blessed with an otherworldly falsetto, the Four Seasons frontman predated rock’n’roll – but kept pace with pop’s changing fashions better than anyone of his era Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92 Frankie Valli: a life in…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+        "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+        "published_at": "2026-12-20T17:27:50Z",
+        "image": "https://i.guim.co.uk/img/media/b2baee4ff5ddc5986ea8a046caa4e69e99c9886b/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=2ceb9d42ac634040c861ca406792ba2d",
+        "summary": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas Kylie Minogue has said she is not expecting another Christmas No 1 hit after recording a charity choral version of her previous seasonal…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -25,6 +43,15 @@
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+        "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+        "published_at": "2026-12-21T05:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/d405a883cdf9dfe007ed806fd02d2a6badae62da/625_0_2700_2160/master/2700.jpg?width=460&quality=85&auto=format&fit=max&s=7bea2e02e1fc12b7be72174ea04a0afd",
+        "summary": "The hit horror movie grossed more than $500m on a $750,000 budget and made its lead a bona fide star. She discusses the career lull after filming it – and her upcoming Marvel role For anyone who saw the breakout horror hit Obsession this year, Inde…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -51,18 +78,18 @@
         "published_at": "2026-12-19T10:00:33Z",
         "image": "https://i.guim.co.uk/img/media/07b8b2e84495078857af18c23c2ca1640fd2e06f/179_32_2245_1797/master/2245.jpg?width=460&quality=85&auto=format&fit=max&s=b4a384a1d726e29944676e063c0dd4c8",
         "summary": "Documentaries can powerfully drive real world change. The Theranos founder is hoping that a return to the spotlight and new evidence will help vacate her fraud conviction One of the greatest testaments to the power of film is the potential for documentaries…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
-        "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
-        "published_at": "2026-12-19T07:00:29Z",
-        "image": "https://i.guim.co.uk/img/media/d1b843e4135dd65d6188b7883d8518ae4682f910/279_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=6d43884c242e09730d846ccaacda1fa3",
-        "summary": "Now you’ve seen Marvel’s latest blockbuster, it’s time to unpack the Steve Rogers situation, Magneto’s moral dilemma and the bonkers set up for Secret Wars This article contains spoilers for Avengers: Doomsday Seven years on from Avengers: Endgame , Marvel…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "News agency photographers of 2026",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/21/news-agency-photographers-of-2026",
+        "published_at": "2026-12-21T08:00:30Z",
+        "image": "https://i.guim.co.uk/img/media/6f2c6d4ae330f58e26001a9f15712286036aca54/410_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f7ec054df8f2e76d1b0f231bdd8d9564",
+        "summary": "The Guardian’s picture editors highlight the work of photojournalists working for news agencies worldwide whose images have made an impact and contributed to our journalism during 2026 Millions of images have been filed to our picture desks over the course of…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -89,15 +116,6 @@
         "published_at": "2026-12-20T06:01:00Z",
         "image": "https://i.guim.co.uk/img/media/91781477c03cfd4ad099f20a06ab83b8f08e5d78/0_1154_4000_3198/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=2b62b8886f82b28dae57bb119e47ef14",
         "summary": "From Henry Cole’s travails with temperance campaigners back in 1843 to Harry and Meghan in 2026, sending a Christmas card has long had its pitfalls So much for goodwill to all people. When the Duke and Duchess of Sussex released their annual Christmas card…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "‘I was like a moth to a flame when I saw this green neon sign’: Anthony Ginns’ best phone picture",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia",
-        "published_at": "2026-12-19T11:00:35Z",
-        "image": "https://i.guim.co.uk/img/media/9121ccc6d0e537cfdb73d483ef9b83f51f5c8424/0_0_3780_3024/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=5c16c3848748ae2e649e01514289e750",
-        "summary": "Thick fog in the Australian suburb of Sebastopol proved irresistible to a photographer with a taste for the dystopian ‘I get so excited when any place I visit is enveloped in fog,” says Anthony Ginns. On the evening he took this photograph, he’d been working…"
       }
     ],
     "books": [
@@ -109,57 +127,57 @@
         "published_at": "2026-12-20T12:00:09Z",
         "image": "https://i.guim.co.uk/img/media/c9311ce6e669a29398dc9fea83f7c7092a3c67bd/904_0_5523_4419/master/5523.jpg?width=460&quality=85&auto=format&fit=max&s=ed1a118067f76523dab09f1fa74817ee",
         "summary": "What to buy the spy fiction fan who’s finished the Slow Horses series, or the Booker‑inspired newcomer to weird fiction? A guide to literary stocking-fillers for everyone in your life Christmas is, I think we can all agree, a complete nightmare. It may be…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Kink, wine or walking: which of the new book clubs is right for you?",
-        "url": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
-        "published_at": "2026-12-19T09:00:32Z",
-        "image": "https://i.guim.co.uk/img/media/69ec99e7c8254cf694a03509f299a0daed5b052f/0_764_3248_2597/master/3248.jpg?width=460&quality=85&auto=format&fit=max&s=d8a8d70dd1d32c61590dba914901d595",
-        "summary": "Reading groups have had a glow up. As a serial attender, here’s my guide to the best of the bunch – and my surefire rules for success One of my book clubs recently met to discuss Laurie Lee’s Village Christmas , a romantic but never sentimental look at the…"
       }
     ],
     "politics": [
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "US Senate passes export-control bill amid Nvidia concerns",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-        "published_at": "2026-12-21T00:19:42Z",
-        "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=460&quality=85&auto=format&fit=max&s=80cdb9dcb37318f0d91dff82b5ecbfe4",
-        "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive…",
+        "title": "China confirms first Mers virus cases since 2015, including one death",
+        "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+        "published_at": "2026-12-21T05:58:56Z",
+        "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=460&quality=85&auto=format&fit=max&s=0b88945d23f4d7dbba4ac408a32e5d51",
+        "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The…",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-        "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-        "published_at": "2026-12-20T19:24:32Z",
-        "image": "https://i.guim.co.uk/img/media/335571effe043b851ee7d6ca47aea83283876be8/71_0_2859_2287/master/2859.jpg?width=460&quality=85&auto=format&fit=max&s=ee4cfbb5e09c7dc2c51a0be6e107785f",
-        "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it…"
-      },
-      {
-        "category": "politics",
-        "source": "The Guardian",
-        "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
-        "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
-        "published_at": "2026-12-20T19:09:32Z",
-        "image": "https://i.guim.co.uk/img/media/c2c09a9afa586e194921595ec42c51258026009b/0_804_1575_1260/master/1575.jpg?width=460&quality=85&auto=format&fit=max&s=acbae16888256faf6910953d4318b3c5",
-        "summary": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can hardly come as too much of a surprise to…"
-      },
-      {
-        "category": "politics",
         "source": "BBC News",
-        "title": "Briefings against King over Lords plan must stop, says No 10",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-20T19:08:49Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
-        "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+        "title": "Councils confident they can offer all rough sleepers route off street by Christmas",
+        "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T08:36:49Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
+        "summary": "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas."
+      },
+      {
+        "category": "politics",
+        "source": "The Guardian",
+        "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+        "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+        "published_at": "2026-12-21T07:00:29Z",
+        "image": "https://i.guim.co.uk/img/media/0cd52c5219462821a5ddabad6e27f41eedec7864/0_0_4949_3959/master/4949.jpg?width=460&quality=85&auto=format&fit=max&s=c745757f2208a44999f21fbc330d8c3d",
+        "summary": "Adverts on Instagram, Facebook and X come as group tries to avoid temporary nationalisation of debt-laden utility Thames Water’s creditors have paid more than £100,000 for adverts on Facebook and Instagram to try to convince the public that they will be…"
+      },
+      {
+        "category": "politics",
+        "source": "The Guardian",
+        "title": "Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge",
+        "url": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
+        "published_at": "2026-12-21T06:00:29Z",
+        "image": "https://i.guim.co.uk/img/media/83ae1eeda777118b801d6a4eb30267f621004964/404_0_4683_3746/master/4683.jpg?width=460&quality=85&auto=format&fit=max&s=3d54cbd2e377d600345ac2d5e3658781",
+        "summary": "Experts warn of obstacles to ‘permanent’ Everyone In policy such as complex cases and unsuitable accommodation Andy Burnham’s pledge to get rough sleepers off the streets will be “difficult” to meet, frontline workers have warned. The prime minister promised…"
       }
     ],
     "technology": [
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+        "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+        "published_at": "2026-12-21T07:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/561681f84fe886223335296c8c60005dbd616d55/1068_680_6349_5080/master/6349.jpg?width=460&quality=85&auto=format&fit=max&s=bf966934d9b6eca6d9dccaba2231780f",
+        "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean…"
+      },
       {
         "category": "technology",
         "source": "The Guardian",
@@ -186,18 +204,18 @@
         "published_at": "2026-12-20T14:00:07Z",
         "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=460&quality=85&auto=format&fit=max&s=bab3bde1c42664b809b30233bcf1c8b7",
         "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "How long can organisations keep your data, and should you be concerned?",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-        "published_at": "2026-12-20T12:00:05Z",
-        "image": "https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=460&quality=85&auto=format&fit=max&s=053487d8c66ed72907ef2bf1ad65c071",
-        "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten…"
       }
     ],
     "earth": [
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+        "published_at": "2026-12-21T04:51:16Z",
+        "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=3a677411448d9ad4eee21ddec8081ff0",
+        "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day…"
+      },
       {
         "category": "earth",
         "source": "The Guardian",
@@ -224,18 +242,18 @@
         "published_at": "2026-12-20T06:00:59Z",
         "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=460&quality=85&auto=format&fit=max&s=ab76e5db5f9ccbf90d794472e8c3a513",
         "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-        "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-        "published_at": "2026-12-20T03:07:36Z",
-        "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=460&quality=85&auto=format&fit=max&s=bf3a20527ce0caa86a2c7703c17b434f",
-        "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "NGC 1365: The Great Barred Spiral Galaxy",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+        "published_at": "2026-12-21T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
+        "summary": "Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -244,15 +262,6 @@
         "published_at": "2026-12-20T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
         "summary": "Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Pinhole Panorama Solargraph",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-        "published_at": "2026-12-19T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
-        "summary": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint…"
       }
     ]
   }
