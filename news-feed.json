@@ -1,10 +1,37 @@
 {
-  "edition_date": "2026-12-22",
-  "updated_at": "2026-12-22T03:22:28.704679Z",
+  "edition_date": "2026-12-23",
+  "updated_at": "2026-12-23T02:33:54.088718Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "The 10 best jazz albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+        "published_at": "2026-12-22T14:00:05Z",
+        "image": "https://i.guim.co.uk/img/media/9fdbf32032a6dcce53a447ee0708cab280cea8f6/633_0_4800_3840/master/4800.jpg?width=460&quality=85&auto=format&fit=max&s=02715eb49e81a64462e6a33a2242a50d",
+        "summary": "Enrico Rava fuses improv and lyricism, Maria Schneider considers our noisy digital world and Julie Campiche’s jazz harp vaults genres • More on the best music of 2026 • More on the best culture of 2026 The UK-born bass virtuoso and 1960s Thelonious Monk and…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+        "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+        "published_at": "2026-12-22T12:00:02Z",
+        "image": "https://i.guim.co.uk/img/media/8a2dfaa9d783f148916026836128620d5badb4a4/271_0_4640_3712/master/4640.jpg?width=460&quality=85&auto=format&fit=max&s=d5ad734341338476ea09f4ac24c429c0",
+        "summary": "For more than 30 years I’ve been coming to Ray’s Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever In early December, I met my aunt Sara at Ray’s Jazz Shop inside Foyles, the famous bookstore on…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+        "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+        "published_at": "2026-12-22T08:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/5a285814ff2d922dcdbdd1a42a485705cf8cffb1/0_0_3929_3142/master/3929.jpg?width=460&quality=85&auto=format&fit=max&s=33300e97984dbd81ad4bc0145fef515b",
+        "summary": "Big retailers have decided the Christmas No 1 race is still worth fighting – as have activists with axes to grind. Between them, the magic of this British tradition could be ebbing away For more than half a century, the race for the Christmas No 1 single has…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -13,36 +40,36 @@
         "published_at": "2026-12-21T16:37:32Z",
         "image": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=460&quality=85&auto=format&fit=max&s=24479d3c5507fbab8f0c03f9bce7e369",
         "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
-        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
-        "published_at": "2026-12-21T15:30:38Z",
-        "image": "https://i.guim.co.uk/img/media/e9e7eb7a980734b4d3e30aaaf74e85a6cf8c9ac7/51_23_4272_3417/master/4272.jpg?width=460&quality=85&auto=format&fit=max&s=d8c918fd8d827faf2817817269a9c72a",
-        "summary": "From solid-gold classics to dance-floor staples and beyond, Valli’s hits with the Four Seasons and as a solo artist helped define the 1960s and 70s, and made him an evergreen star Eight years after he had recorded his debut single, a Johnnie Ray-like ballad…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "The 19 best Australian albums of 2026",
-        "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/22/best-australian-albums-2026",
-        "published_at": "2026-12-21T14:00:38Z",
-        "image": "https://i.guim.co.uk/img/media/059b6a11fca6772ffccb6bfe6687eae904cd054b/0_569_4000_3200/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=f2ff15110f2ec3d7257f95eed907a846",
-        "summary": "Our ears were absolutely spoiled this year with new music from the Avalanches, Genesis Owusu, Troye Sivan, Daine and many, many more Tell us your favourite albums of 2026 Best Australian TV shows and films of 2026 ***"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
-        "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
-        "published_at": "2026-12-21T11:00:32Z",
-        "image": "https://i.guim.co.uk/img/media/723df99eec17cbf74c646d0513126f75b2043ced/0_484_4950_3961/master/4950.jpg?width=460&quality=85&auto=format&fit=max&s=2480fc809d9a10f0634cad07e63dcebb",
-        "summary": "Now 95, the singer recalls how moving in with Woody Guthrie transformed him from a teenage cowboy into a musician with over 40 albums. Martin Scorsese should take notice, he says He lives in a rented bungalow north of San Francisco, where Highway One races…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_at": "2026-12-22T15:49:56Z",
+        "image": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_1574/master/1968.jpg?width=460&quality=85&auto=format&fit=max&s=9ebb65eb45caf0371c6264d2e5671303",
+        "summary": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in pictures Actors, friends and fellow…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+        "published_at": "2026-12-22T12:46:11Z",
+        "image": "https://i.guim.co.uk/img/media/5330b826ded02091e3469901cebcbbc3be6aff81/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=d677c59104adc80c0343438706001b1d",
+        "summary": "Denis Villeneuve’s ‘free adaptation’ of Dune: Messiah takes us back to Arrakis with new characters, dizzying spectacle and ominous visions It was perhaps a foregone conclusion that Dune: Part Three would pull audiences to theaters; the final installment of…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+        "published_at": "2026-12-22T07:00:57Z",
+        "image": "https://i.guim.co.uk/img/media/9757a85edeb192c28aaafd338b8a9627b21d6b1d/369_0_1976_1582/master/1976.jpg?width=460&quality=85&auto=format&fit=max&s=8d2d476e3bc6c5bbb4409723d02f69db",
+        "summary": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -51,36 +78,27 @@
         "published_at": "2026-12-21T12:46:00Z",
         "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=460&quality=85&auto=format&fit=max&s=28ede56d2462984ee7a5740c5a8ad210",
         "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-        "published_at": "2026-12-21T11:28:45Z",
-        "image": "https://i.guim.co.uk/img/media/6f2b7cb893042a5aa6f80fdef3b08fa83df01296/1074_0_2614_2092/master/2614.jpg?width=460&quality=85&auto=format&fit=max&s=e55b53a6799ba48a35a2afe7cd2cfc25",
-        "summary": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history Early box office results suggest that hotly anticipated superhero movie Avengers: Doomsday has…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "‘Still transports me back’: why The Parent Trap is my feelgood movie",
-        "url": "https://www.theguardian.com/film/2026/dec/21/the-parent-trap-feelgood-movie",
-        "published_at": "2026-12-21T10:00:33Z",
-        "image": "https://i.guim.co.uk/img/media/3bce191412e3495fa7229b64bfdb89a16859e40d/0_88_1619_1295/master/1619.jpg?width=460&quality=85&auto=format&fit=max&s=024814811f70b5c16d20ca3debc4b6d7",
-        "summary": "Continuing our series of writers sharing their most rewatched comfort films is a fondly remembered 90s comedy remake with two Lindsay Lohans When I’m stressed about work or dating or the approaching apocalypse, I have a foolproof method of self-soothing: I…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
-        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
-        "published_at": "2026-12-21T05:07:23Z",
-        "image": "https://i.guim.co.uk/img/media/a259d4b3b0a7a8ffb7b06d3c49964a1771c464d3/507_262_2866_2293/master/2866.jpg?width=460&quality=85&auto=format&fit=max&s=a0f9d95dda81d48af103b7e590c8dc32",
-        "summary": "The prolific actor had more than 250 roles across sci-fi, horror and drama films and TV, including Steven Spielberg’s Close Encounters of the Third Kind Lance Henriksen: a life in pictures Lance Henriksen, who played Bishop in the Alien film franchise and…"
       }
     ],
     "art": [
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "The painstakingly crafted eyeballs on display in a major puppet exhibition | Hidden Gems – video",
+        "url": "https://www.theguardian.com/culture/video/2026/dec/23/the-painstakingly-crafted-eyeballs-on-display-in-a-major-puppet-exhibition-hidden-gems-video",
+        "published_at": "2026-12-22T22:46:35Z",
+        "image": "https://i.guim.co.uk/img/media/59e25a272dee231d3c9a9cdc51c1a5cf41be4dfc/396_175_1130_905/master/1130.jpg?width=460&quality=85&auto=format&fit=max&s=83e6fed2182b5c00d1f46ba90ebff21e",
+        "summary": "More than 50 puppets from around the world are on display at Melbourne's Acmi as part of an exhibition of on-screen puppetry. Lifelike features Pinocchio, Sesame Street and Jurassic Park – but the exhibition's curator, Juliette Hanson, wants to show us one…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "The best of 2026 in culture seen from across Europe",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/the-best-of-2026-in-culture-seen-from-across-europe",
+        "published_at": "2026-12-22T12:00:03Z",
+        "image": "https://i.guim.co.uk/img/media/771117710fa811acf811b1fa9152ef327c1e4bc3/879_639_3957_3167/master/3957.jpg?width=460&quality=85&auto=format&fit=max&s=c41f28604fa8ea32060ce3035825e5a9",
+        "summary": "From a Spanish pop triumph and a blockbuster telling of a Polish classic to an Austrian sensation at Venice and a Slovenian doomsday dance party, critics from across the continent pick out their years’ highlights • More on the best culture of 2026 In my 80s…"
+      },
       {
         "category": "art",
         "source": "The Guardian",
@@ -89,36 +107,18 @@
         "published_at": "2026-12-21T08:00:30Z",
         "image": "https://i.guim.co.uk/img/media/6f2c6d4ae330f58e26001a9f15712286036aca54/410_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f7ec054df8f2e76d1b0f231bdd8d9564",
         "summary": "The Guardian’s picture editors highlight the work of photojournalists working for news agencies worldwide whose images have made an impact and contributed to our journalism during 2026 Millions of images have been filed to our picture desks over the course of…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Mick Rooney obituary",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/20/mick-rooney-obituary",
-        "published_at": "2026-12-20T21:37:04Z",
-        "image": "https://i.guim.co.uk/img/media/ff07cda4f49035ed814c43389590fcf21c4d3a60/1791_754_1911_1529/master/1911.jpg?width=460&quality=85&auto=format&fit=max&s=dcb7db0196f194fc9f3a5b52c1fc6108",
-        "summary": "My father-in-law and friend Mick Rooney, who has died aged 82, was a celebrated figurative painter whose subject was life’s kaleidoscope. Influenced by Otto Dix’s depictions of everyday life, he found his protagonists on the stage of the ordinary. His…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
-        "url": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts",
-        "published_at": "2026-12-20T18:32:20Z",
-        "image": "https://i.guim.co.uk/img/media/ac71606def6decca211ecfc66a2f09820cf06fe5/1_0_2499_2000/master/2499.jpg?width=460&quality=85&auto=format&fit=max&s=1bd77a08e2ef726a05bc1adb6cfa3c03",
-        "summary": "From Guyanese rum to soft Australian bedsheets, you don’t have to buy a plane ticket to enjoy Guardian staff’s international favorites – perfect for holidays The 145 best holiday gifts Our editors and writers have lived across the globe, from Abu Dhabi to…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
-        "url": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive",
-        "published_at": "2026-12-20T06:01:00Z",
-        "image": "https://i.guim.co.uk/img/media/91781477c03cfd4ad099f20a06ab83b8f08e5d78/0_1154_4000_3198/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=2b62b8886f82b28dae57bb119e47ef14",
-        "summary": "From Henry Cole’s travails with temperance campaigners back in 1843 to Harry and Meghan in 2026, sending a Christmas card has long had its pitfalls So much for goodwill to all people. When the Duke and Duchess of Sussex released their annual Christmas card…"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+        "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+        "published_at": "2026-12-22T15:51:34Z",
+        "image": "https://i.guim.co.uk/img/media/272b193cded3601d5894815879f59b60fc208f50/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=251de5d2148fd460ff37165056e37a2d",
+        "summary": "The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last week M Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festive chart. Murdoku sold 39,939…"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -136,133 +136,133 @@
         "published_at": "2026-12-21T11:19:58Z",
         "image": "https://i.guim.co.uk/img/media/b791117314a30cf187ab0b89f0d23de6d5b1d22b/0_0_5760_3456/master/5760.jpg?width=460&quality=85&auto=format&fit=max&s=c753dfbe5a6b836c6326a3bef4cc40d4",
         "summary": "We would like to hear about the books you’ve particularly enjoyed this month As part of The Guardian’s “ what we’re reading ” series, we would like to hear about the books you’ve particularly enjoyed this month. Have you read a book in recent weeks – fiction…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Need a last-minute Christmas present? The best books to give every type of reader",
-        "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
-        "published_at": "2026-12-20T12:00:09Z",
-        "image": "https://i.guim.co.uk/img/media/c9311ce6e669a29398dc9fea83f7c7092a3c67bd/904_0_5523_4419/master/5523.jpg?width=460&quality=85&auto=format&fit=max&s=ed1a118067f76523dab09f1fa74817ee",
-        "summary": "What to buy the spy fiction fan who’s finished the Slow Horses series, or the Booker‑inspired newcomer to weird fiction? A guide to literary stocking-fillers for everyone in your life Christmas is, I think we can all agree, a complete nightmare. It may be…"
       }
     ],
     "politics": [
       {
         "category": "politics",
-        "source": "The Guardian · China",
-        "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-        "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-        "published_at": "2026-12-21T21:56:24Z",
-        "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=460&quality=85&auto=format&fit=max&s=0eb827617114a0c3b9f62a0c82400d96",
-        "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive…",
+        "source": "BBC News · China",
+        "title": "UK calls for release of Jimmy Lai following reports of hospitalisation",
+        "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T02:01:15Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+        "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.",
         "region": "china"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-        "published_at": "2026-12-21T21:56:46Z",
-        "image": "https://i.guim.co.uk/img/media/a8d3f90da11894cc7a12526faddf35384ef3c399/712_431_2565_2052/master/2565.jpg?width=460&quality=85&auto=format&fit=max&s=dd43316a5328059861c903efd3f232ae",
-        "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision…"
+        "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+        "published_at": "2026-12-23T00:14:09Z",
+        "image": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=460&quality=85&auto=format&fit=max&s=bc654ab961dcb59fd9b0ebce8d245cb9",
+        "summary": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales…"
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "'Nothing is agreed' on budget following 'successful' talks",
-        "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T21:09:44Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b303/live/70f2d960-adb7-11f1-b1d1-571ed4d7ff2c.jpg",
-        "summary": "Deputy First Minster Emma Little-Pengelly has said it would be \"premature\" to suggest negotiations have concluded."
+        "title": "Stormont budget breakthrough 'gives us immediate stability'",
+        "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T22:16:36Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96c6/live/bd5e0700-fe54-11f1-ba8e-a9e6b7c2da96.jpg",
+        "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\"."
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "Manchester City owners received £120m in taxpayer-funded property loans",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-        "published_at": "2026-12-21T18:00:41Z",
-        "image": "https://i.guim.co.uk/img/media/a10b4127e1f5c22f1db9b281d1bb1f1734f576ee/0_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=0e8e3c693e4f69e6a18ff60e9ae5ceaa",
-        "summary": "Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable home The billionaire owners of Manchester City received £120m in taxpayer-funded loans as part of a “sweetheart” property deal that failed to deliver a single affordable…"
+        "source": "BBC News",
+        "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+        "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T20:27:10Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/644a/live/09823800-fe4a-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase."
       }
     ],
     "technology": [
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "US passes bill to ban prediction market bets on death and war",
-        "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T02:55:57Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+        "title": "Why TV prices are beating inflation",
+        "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T00:01:37Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "When most things are getting more expensive, televisions have become better value. Why is that?"
       },
       {
         "category": "technology",
         "source": "BBC News",
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T22:46:57Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+        "title": "Tech Life",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T22:30:00Z",
+        "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+        "summary": "A fictional scenario tests international experts on how to handle an AI emergency."
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-        "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-        "published_at": "2026-12-21T21:56:24Z",
-        "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=460&quality=85&auto=format&fit=max&s=0eb827617114a0c3b9f62a0c82400d96",
-        "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive…"
+        "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
+        "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
+        "published_at": "2026-12-22T20:15:12Z",
+        "image": "https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=58eedabe0c09d87e99304f118d9ed74d",
+        "summary": "No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era"
       },
       {
         "category": "technology",
-        "source": "BBC News",
-        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T20:46:23Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-        "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
+        "source": "The Guardian",
+        "title": "Federal government joins states for first time in lawsuit against Roblox",
+        "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+        "published_at": "2026-12-22T19:24:37Z",
+        "image": "https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=460&quality=85&auto=format&fit=max&s=1abfa6d2b0c68de4df9408c4d90d3f8d",
+        "summary": "Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived The federal government and two more states have sued the maker of the popular online game Roblox, saying children and teens have been exploited by adult…"
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
-        "published_at": "2026-12-21T18:30:41Z",
-        "image": "https://i.guim.co.uk/img/media/b0b51757629f412d998c70e0891fc17c02a45b4e/560_0_5600_4480/master/5600.jpg?width=460&quality=85&auto=format&fit=max&s=287760f0b1ca72085fe2cbeac80634cf",
-        "summary": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces. But the fact that the countries most exposed to…"
+        "title": "Chile charges Anglo American executives over copper mine river spill",
+        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "published_at": "2026-12-23T00:44:34Z",
+        "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=460&quality=85&auto=format&fit=max&s=39116286a73266a426133a1c9e92d32e",
+        "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
-        "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
-        "published_at": "2026-12-21T17:08:38Z",
-        "image": "https://i.guim.co.uk/img/media/5be733b78873d324109c38e01cbc52ee32b820e8/397_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=f375735a79bcb85759fcadef269ef51c",
-        "summary": "Recent storms have caused the SS Jacob Luckenbach to discharge oil, affecting birds from Monterey to Sonoma Hundreds of seabirds across the northern California coast have been turning up covered in oil released from a freighter vessel that sank in 1953…"
+        "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+        "published_at": "2026-12-22T21:15:51Z",
+        "image": "https://i.guim.co.uk/img/media/e26a9afad424b5404cf70fdbca2c86c206c81a44/775_0_6203_4964/master/6203.jpg?width=460&quality=85&auto=format&fit=max&s=5ed0f03a4ef686829c2af444da2b3dbe",
+        "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-        "published_at": "2026-12-21T16:32:03Z",
-        "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=3a677411448d9ad4eee21ddec8081ff0",
-        "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that…"
+        "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+        "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "published_at": "2026-12-22T18:00:09Z",
+        "image": "https://i.guim.co.uk/img/media/fd492735e11f254bdc6d943836868202e2d9406b/480_0_4800_3840/master/4800.jpg?width=460&quality=85&auto=format&fit=max&s=f83034120f4485d7e58f2bd5f8981185",
+        "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has been…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
-        "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
-        "published_at": "2026-12-21T16:00:39Z",
-        "image": "https://i.guim.co.uk/img/media/7d18e8ed1d33206f79d8334a88a146511d026398/577_0_2923_2339/master/2923.jpg?width=460&quality=85&auto=format&fit=max&s=d5ac018141a23836c4ef00893abb5493",
-        "summary": "‘Profit for purpose’ company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects A rewilding company that once owned three Highland estates has told its scientific staff they could be laid off amid fears the…"
+        "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+        "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+        "published_at": "2026-12-22T16:53:01Z",
+        "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=460&quality=85&auto=format&fit=max&s=e71881f4d75edd3a0ce580611bb04c82",
+        "summary": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds Mother sea turtles are passing fragments of plastic into their eggs, revealing an intergenerational transfer of contamination that…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Stars Dance and Sing with Gaia",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+        "published_at": "2026-12-22T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/gaia-frame.png",
+        "summary": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -271,15 +271,6 @@
         "published_at": "2026-12-21T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
         "summary": "Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Solstice: A Year of California Sunsets",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-        "published_at": "2026-12-20T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-        "summary": "Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica…"
       }
     ]
   }
