@@ -1,10 +1,28 @@
 {
-  "edition_date": "2026-12-24",
-  "updated_at": "2026-12-24T02:44:05.401242Z",
+  "edition_date": "2026-12-25",
+  "updated_at": "2026-12-25T02:38:59.143290Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "The 10 best folk albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
+        "published_at": "2026-12-24T14:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/be961747e6667a6b3adb27454beaf267f4fdba95/0_300_3000_2400/master/3000.jpg?width=460&quality=85&auto=format&fit=max&s=b9fd2c5585c6fb239ef02ad88cf7f249",
+        "summary": "Radie Peat offered endless, edifying depths, Sairie dazzled in shades of 1970s folk-rock, while Shovel Dance Collective’s epic endeavour cranked things up to 11 • More on the best music of 2026 • More on the best culture of 2026 A magical album in two…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
+        "published_at": "2026-12-24T13:00:24Z",
+        "image": "https://i.guim.co.uk/img/media/4efbe2cf5966e1d34e22c9446f2a9a3188d054a8/1440_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=6441471ca84a62f4050de4aa974179e7",
+        "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -22,82 +40,73 @@
         "published_at": "2026-12-23T13:00:33Z",
         "image": "https://i.guim.co.uk/img/media/162bb8c06ac1975fb6f2e492e706b30938a2f005/679_108_5230_4184/master/5230.jpg?width=460&quality=85&auto=format&fit=max&s=323529f260217218a59a305d91186145",
         "summary": "From Badly Drawn Boy to a Yoko Ono B-side, readers share their obscure festive favourites As the charts again fill up with the same old tired hits streamed every December, you may be wondering if there is anything more to Christmas music than an endless loop…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
-        "published_at": "2026-12-23T12:28:34Z",
-        "image": "https://i.guim.co.uk/img/media/b70c919ad8058dfbeaa7bfeb5c866db734ee939f/514_0_5735_4588/master/5735.jpg?width=460&quality=85&auto=format&fit=max&s=1dc4608658daf5fdaa2a58b2e21bc56c",
-        "summary": "State broadcaster RTVE announces country is pulling out of event for second consecutive year as a protest Spain will not take part in next year’s Eurovision song contest in protest at Israel’s participation in the event, the state broadcaster RTVE has said.…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Samaritans angers volunteers with plan to close music festival service",
-        "url": "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
-        "published_at": "2026-12-23T08:00:27Z",
-        "image": "https://i.guim.co.uk/img/media/15b69b2888a9ab5f93bc1c6f2ab2fb41634b8d67/0_0_3333_2667/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=24b8c73ef2db5b02859b76e15f7bc271",
-        "summary": "Mental health charity’s festivals branch has provided round-the-clock help at festivals such as Glastonbury for more than 50 years Samaritans is to close its music festival service, which has offered face-to-face emotional support to tens of thousands of…"
       }
     ],
     "film": [
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
-        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
-        "published_at": "2026-12-23T19:17:00Z",
-        "image": "https://i.guim.co.uk/img/media/4a06f0dd84287b57695ae0d1490953c9a67f4a0a/6_0_3030_2424/master/3030.jpg?width=460&quality=85&auto=format&fit=max&s=3a3fd443ef15aa03ea67e01e2fa94fe3",
-        "summary": "The actor was a political free spirit who supported Republicans and Democrats and ultimately identified as a libertarian The death of a former mayor of Carmel-by-the-Sea, California, would not normally be cause for an outpouring of heartfelt eulogies from…"
+        "title": "Márta Mészáros obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+        "published_at": "2026-12-24T16:23:22Z",
+        "image": "https://i.guim.co.uk/img/media/db8fbc04ac2371fe904c54c55175c1227497b307/134_0_2772_2217/master/2772.jpg?width=460&quality=85&auto=format&fit=max&s=1f959d799b61aad881147709a703e597",
+        "summary": "Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the…"
       },
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
-        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
-        "published_at": "2026-12-23T16:54:28Z",
-        "image": "https://i.guim.co.uk/img/media/bb950ccad6d75d1b7b77d610f41ad4edc2075e0b/157_6_2885_2307/master/2885.jpg?width=460&quality=85&auto=format&fit=max&s=9adb839fe3dbb6549ca37a7185a56d75",
-        "summary": "Eastwood rescued the cowboy film several times, returning just often enough to make it seem as if his character had continued to live even while we weren’t watching Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 ‘The poncho. The…"
+        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "published_at": "2026-12-24T11:58:18Z",
+        "image": "https://i.guim.co.uk/img/media/a290368778d675b88867b7bf47a56faaedab73bd/0_0_2000_1600/master/2000.jpg?width=460&quality=85&auto=format&fit=max&s=d1571d5cdd67057301be8e5c394f9d0f",
+        "summary": "While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s…"
       },
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "Clint Eastwood: tributes and reaction after iconic Hollywood star’s death aged 96 – as it happened",
-        "url": "https://www.theguardian.com/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates",
-        "published_at": "2026-12-23T16:11:45Z",
-        "image": "https://i.guim.co.uk/img/media/129fcacc519b7d88f54b10540a52ec2a12019c03/19_0_5041_4035/master/5041.jpg?width=460&quality=85&auto=format&fit=max&s=6f11c1401831740066e6ce27e7e459d7",
-        "summary": "Academy pays tribute to legacy of actor and director who ‘continually challenged our understanding of strength, vulnerability and what it means to be human’ Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Tribute: Clint was a…"
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_at": "2026-12-24T11:29:23Z",
+        "image": "https://i.guim.co.uk/img/media/f5b98dc33ab99c4780eb302e94550f16b16b6064/28_0_3432_2747/master/3432.jpg?width=460&quality=85&auto=format&fit=max&s=37138818cd72deb37c7f52cd69587afe",
+        "summary": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of…"
       },
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
-        "url": "https://www.theguardian.com/film/video/2026/dec/23/a-giant-of-american-cinema-the-life-of-clint-eastwood-video-obituary",
-        "published_at": "2026-12-23T15:08:49Z",
-        "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/51_0_2742_2194/master/2742.jpg?width=460&quality=85&auto=format&fit=max&s=3b342048dbbb78f6439c51cab340d0f5",
-        "summary": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international…"
+        "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+        "published_at": "2026-12-24T10:00:05Z",
+        "image": "https://i.guim.co.uk/img/media/891ce15f7b70f394ffe59fb0127009e92311ca8c/258_0_4680_3744/master/4680.jpg?width=460&quality=85&auto=format&fit=max&s=9eabc01f6fc2655f9286e14299a24570",
+        "summary": "From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most Warning: spoilers ahead At this point, there’s little to say about You Can See Everything that has not already been said. But trust me…"
       }
     ],
     "art": [
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "The painstakingly crafted eyeballs on display in a major puppet exhibition | Hidden Gems – video",
-        "url": "https://www.theguardian.com/culture/video/2026/dec/23/the-painstakingly-crafted-eyeballs-on-display-in-a-major-puppet-exhibition-hidden-gems-video",
-        "published_at": "2026-12-22T22:46:35Z",
-        "image": "https://i.guim.co.uk/img/media/59e25a272dee231d3c9a9cdc51c1a5cf41be4dfc/396_175_1130_905/master/1130.jpg?width=460&quality=85&auto=format&fit=max&s=83e6fed2182b5c00d1f46ba90ebff21e",
-        "summary": "More than 50 puppets from around the world are on display at Melbourne's Acmi as part of an exhibition of on-screen puppetry. Lifelike features Pinocchio, Sesame Street and Jurassic Park – but the exhibition's curator, Juliette Hanson, wants to show us one…"
+        "title": "David Firmstone obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary",
+        "published_at": "2026-12-24T17:54:36Z",
+        "image": "https://i.guim.co.uk/img/media/5435548f50c2a34b1039bc68ed45b9b93ba1ad4f/0_372_842_674/master/842.jpg?width=460&quality=85&auto=format&fit=max&s=6be854117c8e68d789db7f95367a4046",
+        "summary": "My uncle David Firmstone , who has died aged 83, spent many years as an art teacher and local authority art adviser before becoming, in his mid-50s, a much-admired painter in his own right. He left his job as senior art adviser at Cheshire county council in…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "The best of 2026 in culture seen from across Europe",
-        "url": "https://www.theguardian.com/culture/2026/dec/22/the-best-of-2026-in-culture-seen-from-across-europe",
-        "published_at": "2026-12-22T12:00:03Z",
-        "image": "https://i.guim.co.uk/img/media/771117710fa811acf811b1fa9152ef327c1e4bc3/879_639_3957_3167/master/3957.jpg?width=460&quality=85&auto=format&fit=max&s=c41f28604fa8ea32060ce3035825e5a9",
-        "summary": "From a Spanish pop triumph and a blockbuster telling of a Polish classic to an Austrian sensation at Venice and a Slovenian doomsday dance party, critics from across the continent pick out their years’ highlights • More on the best culture of 2026 In my 80s…"
+        "title": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
+        "published_at": "2026-12-24T08:00:58Z",
+        "image": "https://i.guim.co.uk/img/media/5b2607fbcf821a8dbd5807b30a9546f02f13e9f6/190_0_4109_3289/master/4109.jpg?width=460&quality=85&auto=format&fit=max&s=6480ba00f47d40b5afcbc8eb36b78760",
+        "summary": "Sunil Gupta’s shapshots of love, David Hockney’s farewell show, Michael Sorkin’s New York, Van Eyck’s Portraits and more – our critics look back on a brilliant year • More on the best culture of 2026"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
+        "published_at": "2026-12-24T05:00:53Z",
+        "image": "https://i.guim.co.uk/img/media/7541e1d58bdd064ed6933a110a0fa301011241fd/545_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=08148da880c900e4b2d1edd37fdfb57f",
+        "summary": "The exhibits and experiences that stuck with me this year were an antidote to content that sucks us into endless scrolling. We need more of the same There is a store just streets away from my apartment in Paris that I go into regularly, and never buy anything…"
       }
     ],
     "books": [
@@ -109,150 +118,141 @@
         "published_at": "2026-12-23T16:49:11Z",
         "image": "https://i.guim.co.uk/img/media/9b9b74cc169e5adde3b5ea73248d5aa0b4205c92/782_43_3586_2869/master/3586.jpg?width=460&quality=85&auto=format&fit=max&s=c77db9e0a83e0540fb5eccecf54dad60",
         "summary": "Author, known for works on Lytton Strachey, Augustus John and George Bernard Shaw, showed biography ‘could be alive, funny, penetrating’ The influential biographer Michael Holroyd, best known for his portraits of Lytton Strachey, Augustus John and George…"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
-        "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
-        "published_at": "2026-12-22T15:51:34Z",
-        "image": "https://i.guim.co.uk/img/media/272b193cded3601d5894815879f59b60fc208f50/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=251de5d2148fd460ff37165056e37a2d",
-        "summary": "The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last week M Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festive chart. Murdoku sold 39,939…"
       }
     ],
     "politics": [
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "US and China agree to extend trade truce for another six months",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-        "published_at": "2026-12-23T22:48:12Z",
-        "image": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=460&quality=85&auto=format&fit=max&s=0bc8b8eb3453d0c3aaedb5b955dcbc0f",
-        "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it…",
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "published_at": "2026-12-25T00:33:24Z",
+        "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=460&quality=85&auto=format&fit=max&s=73441b08ed010adcf1cfdeb15a6e9def",
+        "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new…",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-        "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T01:50:32Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg",
-        "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
+        "source": "The Guardian",
+        "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+        "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "published_at": "2026-12-24T18:00:30Z",
+        "image": "https://i.guim.co.uk/img/media/b39b7bc66cda9ffe426421139cea7de2c31e3f6a/240_0_3200_2560/master/3200.jpg?width=460&quality=85&auto=format&fit=max&s=7d6d4de387d46ec910e5b9e9bf0f4874",
+        "summary": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-        "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-        "published_at": "2026-12-24T00:01:46Z",
-        "image": "https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/17_0_4163_3333/master/4163.jpg?width=460&quality=85&auto=format&fit=max&s=768ab9f9be301a363d9d76e5b884c2ae",
-        "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December Andy Burnham has reiterated his promise to offer every rough sleeper in England a route off the streets in a Christmas message, delivered from a…"
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_at": "2026-12-24T16:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=460&quality=85&auto=format&fit=max&s=8af63928ac3f4f9d8265cb0deebdcea5",
+        "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and…"
       },
       {
         "category": "politics",
-        "source": "BBC News",
-        "title": "Lord offers £50k for ex-minister's stolen medals",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T20:04:41Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
-        "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
+        "source": "The Guardian",
+        "title": "Make it easier for women to have babies, says Bridget Phillipson",
+        "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
+        "published_at": "2026-12-24T14:25:57Z",
+        "image": "https://i.guim.co.uk/img/media/dbce455c87fbc444578cbefb2d67e560f5ca7fbb/0_1080_3327_2661/master/3327.jpg?width=460&quality=85&auto=format&fit=max&s=f9f6ed7aea5b9145a2354c92f0548936",
+        "summary": "Minister for women and equalities says declining fertility rate is ‘bad for society’ and will make planning public services harder in long run Ministers must invest in better-paid parental leave, childcare and maternal safety to prevent a demographic…"
       }
     ],
     "technology": [
       {
         "category": "technology",
+        "source": "The Guardian",
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "published_at": "2026-12-25T00:33:24Z",
+        "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=460&quality=85&auto=format&fit=max&s=73441b08ed010adcf1cfdeb15a6e9def",
+        "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new…"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+        "published_at": "2026-12-24T18:55:21Z",
+        "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=460&quality=85&auto=format&fit=max&s=7c1f0159af964ca760504b96204335d5",
+        "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media…"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+        "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+        "published_at": "2026-12-24T17:00:28Z",
+        "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=460&quality=85&auto=format&fit=max&s=c0a5c9b4170b83797fa0a2789c5bb81c",
+        "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI…"
+      },
+      {
+        "category": "technology",
         "source": "BBC News",
-        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T23:54:02Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "published_at": "2026-12-23T17:14:53Z",
-        "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=460&quality=85&auto=format&fit=max&s=97f6d70ba2302ef06ea530fe73beb702",
-        "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
-        "url": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
-        "published_at": "2026-12-23T15:00:36Z",
-        "image": "https://i.guim.co.uk/img/media/0616753cc1ed9af91ab3b80af603c5d780ce51de/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=96f6c942182db6ddc302f4b53fe4f3ff",
-        "summary": "Looking to ease seasonal affective disorder, sleep better or lift your mood? We spent months putting daylight lamps – and even a pair of glasses – to the test • The best sunrise alarm clocks A friend of mine was once told something illuminating by a visitor…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "Hidden gems and unexpected favourites: ​the best games of 2026 according to you",
-        "url": "https://www.theguardian.com/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
-        "published_at": "2026-12-23T15:00:35Z",
-        "image": "https://i.guim.co.uk/img/media/664c261b400d56f1652e501d1f25ef8f9f3d67ea/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=51a14b7a95f14879478cbd2030e60592",
-        "summary": "This wonderfully eclectic collection from our readers proves that not every great gaming experience shows up on the best-of lists • Don’t get Pushing Buttons delivered to your inbox? Sign up here Over the past few weeks, you have been sending in your…"
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T16:40:54Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+        "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-        "published_at": "2026-12-23T22:46:32Z",
-        "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=460&quality=85&auto=format&fit=max&s=908d5f6c10987c7c84f181427420cac8",
-        "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries…"
+        "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+        "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+        "published_at": "2026-12-24T15:23:55Z",
+        "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=460&quality=85&auto=format&fit=max&s=6ca18c30e69f7a0d18ce6bc07561d999",
+        "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-        "published_at": "2026-12-23T21:46:48Z",
-        "image": "https://i.guim.co.uk/img/media/d4591498818e032cc1f38953c9d4f8b2a09c443d/251_0_7562_6048/master/7562.jpg?width=460&quality=85&auto=format&fit=max&s=caf49bed8db42597fd6f5833f8249e3e",
-        "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for severe flooding in coastal areas. The…"
+        "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+        "published_at": "2026-12-24T15:00:27Z",
+        "image": "https://i.guim.co.uk/img/media/793959cb7742bea8591f6b601eb4190aca29cd7e/9_7_1482_1186/master/1482.jpg?width=460&quality=85&auto=format&fit=max&s=e953d4e9dbf1d26b437a7ddaa4a98817",
+        "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-        "published_at": "2026-12-23T15:37:13Z",
-        "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=460&quality=85&auto=format&fit=max&s=39116286a73266a426133a1c9e92d32e",
-        "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of…"
+        "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+        "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+        "published_at": "2026-12-24T14:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/ed9b8c58c597afa8ef83850e9eeac70c2db4ac75/0_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=de806b65b2336b834a3a1f7ac4864daf",
+        "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from rules designed to ensure developers enhance…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
-        "published_at": "2026-12-23T15:31:30Z",
-        "image": "https://i.guim.co.uk/img/media/c28388300bd0107afd7d4be230d6a8c398e40056/428_0_5984_4786/master/5984.jpg?width=460&quality=85&auto=format&fit=max&s=680715daf0795a3044109293a808048d",
-        "summary": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand Right, we need to talk about your mum’s festive vol-au-vent because they’ve been sullied. These puffed-pastry pockets of…"
+        "title": "Trump administration to scrap rules around preventing methane emissions",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+        "published_at": "2026-12-24T13:00:25Z",
+        "image": "https://i.guim.co.uk/img/media/e925b4a00dad5fadc341becd7ffe727344c9bf65/509_0_3001_2400/master/3001.jpg?width=460&quality=85&auto=format&fit=max&s=8896013272db19dc9b291fa6a5b2c70f",
+        "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is…"
       }
     ],
     "space": [
       {
         "category": "space",
         "source": "NASA APOD",
-        "title": "The Missing Corpse in SNR G156.2+5.7",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-        "published_at": "2026-12-23T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
-        "summary": "Explanation: What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons…"
+        "title": "A Christmas Tree Star Cluster in X-Rays",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+        "published_at": "2026-12-24T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
+        "summary": "Explanation: Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The…"
       },
       {
         "category": "space",
         "source": "NASA APOD",
-        "title": "Stars Dance and Sing with Gaia",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-        "published_at": "2026-12-22T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/gaia-frame.png",
-        "summary": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their…"
+        "title": "The Missing Corpse in SNR G156.2+5.7",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+        "published_at": "2026-12-23T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/snr_g1562_57_original.png",
+        "summary": "Explanation: What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons…"
       }
     ]
   }
