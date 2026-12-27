@@ -1,6 +1,6 @@
 {
-  "edition_date": "2026-12-26",
-  "updated_at": "2026-12-26T02:24:54.817086Z",
+  "edition_date": "2026-12-27",
+  "updated_at": "2026-12-27T01:40:16.105620Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
@@ -13,94 +13,58 @@
         "published_at": "2026-12-25T14:00:54Z",
         "image": "https://i.guim.co.uk/img/media/16098c5ec44391e8b0bb2b59bebd656d12e4beef/1072_840_2716_2173/master/2716.jpg?width=460&quality=85&auto=format&fit=max&s=3a8cbd61c1b30ed9410c720ddf9ba74f",
         "summary": "Vanishing Twin find their sweet spot, Sofie Birch channels joy and the Tara Clerkin Trio push their spacey instrumentals into song-like forms • More on the best music of 2026 • More on the best culture of 2026 The first outing from Melbourne duo Synergy…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "The 10 best folk albums of 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
-        "published_at": "2026-12-24T14:00:26Z",
-        "image": "https://i.guim.co.uk/img/media/be961747e6667a6b3adb27454beaf267f4fdba95/0_300_3000_2400/master/3000.jpg?width=460&quality=85&auto=format&fit=max&s=b9fd2c5585c6fb239ef02ad88cf7f249",
-        "summary": "Radie Peat offered endless, edifying depths, Sairie dazzled in shades of 1970s folk-rock, while Shovel Dance Collective’s epic endeavour cranked things up to 11 • More on the best music of 2026 • More on the best culture of 2026 A magical album in two…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
-        "published_at": "2026-12-24T13:00:24Z",
-        "image": "https://i.guim.co.uk/img/media/4efbe2cf5966e1d34e22c9446f2a9a3188d054a8/1440_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=6441471ca84a62f4050de4aa974179e7",
-        "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an…"
       }
     ],
     "film": [
       {
         "category": "film",
         "source": "The Guardian",
-        "title": "Márta Mészáros obituary",
-        "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
-        "published_at": "2026-12-24T16:23:22Z",
-        "image": "https://i.guim.co.uk/img/media/db8fbc04ac2371fe904c54c55175c1227497b307/134_0_2772_2217/master/2772.jpg?width=460&quality=85&auto=format&fit=max&s=1f959d799b61aad881147709a703e597",
-        "summary": "Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s history Although female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
-        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
-        "published_at": "2026-12-24T11:58:18Z",
-        "image": "https://i.guim.co.uk/img/media/a290368778d675b88867b7bf47a56faaedab73bd/0_0_2000_1600/master/2000.jpg?width=460&quality=85&auto=format&fit=max&s=d1571d5cdd67057301be8e5c394f9d0f",
-        "summary": "While some fans were treated to an extra scene after the credits of the latest Marvel instalment, others were left baffled and sitting around until the cleaners turned up. What was Disney thinking? Spoiler warning: contains details on Avengers: Doomsday’s…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
-        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
-        "published_at": "2026-12-24T11:29:23Z",
-        "image": "https://i.guim.co.uk/img/media/f5b98dc33ab99c4780eb302e94550f16b16b6064/28_0_3432_2747/master/3432.jpg?width=460&quality=85&auto=format&fit=max&s=37138818cd72deb37c7f52cd69587afe",
-        "summary": "Actor’s return after three-year hiatus leads to dawn screenings, flashmobs and a 40ft paper effigy at one event From Mumbai to the Malabar Coast, the multiplexes of Pune to the village halls of rural Punjab, Indian film fans are out in their droves because of…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
-        "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
-        "published_at": "2026-12-24T10:00:05Z",
-        "image": "https://i.guim.co.uk/img/media/891ce15f7b70f394ffe59fb0127009e92311ca8c/258_0_4680_3744/master/4680.jpg?width=460&quality=85&auto=format&fit=max&s=9eabc01f6fc2655f9286e14299a24570",
-        "summary": "From Obsession and Artificial to You Can See Everything, Guardian writers pick the scenes that stayed with them the most Warning: spoilers ahead At this point, there’s little to say about You Can See Everything that has not already been said. But trust me…"
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_at": "2026-12-26T09:00:17Z",
+        "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=460&quality=85&auto=format&fit=max&s=b641415100d875eca4cb73cc9c1eb1ed",
+        "summary": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to reality"
       }
     ],
     "art": [
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "David Firmstone obituary",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary",
-        "published_at": "2026-12-24T17:54:36Z",
-        "image": "https://i.guim.co.uk/img/media/5435548f50c2a34b1039bc68ed45b9b93ba1ad4f/0_372_842_674/master/842.jpg?width=460&quality=85&auto=format&fit=max&s=6be854117c8e68d789db7f95367a4046",
-        "summary": "My uncle David Firmstone , who has died aged 83, spent many years as an art teacher and local authority art adviser before becoming, in his mid-50s, a much-admired painter in his own right. He left his job as senior art adviser at Cheshire county council in…"
+        "title": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia",
+        "published_at": "2026-12-26T11:00:20Z",
+        "image": "https://i.guim.co.uk/img/media/c99bf0d6256110a35090bf28434336f4f147938f/0_535_3024_2419/master/3024.jpg?width=460&quality=85&auto=format&fit=max&s=909a7a53b73577978e98f59795357660",
+        "summary": "The photographer spotted the flower peeking out from behind a fence while out with friends in the early hours Minnesota-born Ava Wick says her current home of Savannah, Georgia, is like an “architectural museum draped in Spanish moss. It’s a beautifully…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
-        "published_at": "2026-12-24T08:00:58Z",
-        "image": "https://i.guim.co.uk/img/media/5b2607fbcf821a8dbd5807b30a9546f02f13e9f6/190_0_4109_3289/master/4109.jpg?width=460&quality=85&auto=format&fit=max&s=6480ba00f47d40b5afcbc8eb36b78760",
-        "summary": "Sunil Gupta’s shapshots of love, David Hockney’s farewell show, Michael Sorkin’s New York, Van Eyck’s Portraits and more – our critics look back on a brilliant year • More on the best culture of 2026"
+        "title": "Edmund de Waal: ‘I built my own kiln and was firing it with propane gas. There was an explosion. I survived’",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/edmund-de-waal-author-potter-latest-book-how-to-begin",
+        "published_at": "2026-12-26T10:00:18Z",
+        "image": "https://i.guim.co.uk/img/media/f3b666533eebbe73be7fff468416c6c3317e51d7/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=a7fb96b22a6640c2a18b23859f0a5105",
+        "summary": "The author and potter on his paralysing fear of technology, harsh words from a bank manager, and his dog’s 4am wake-up calls Born in Nottingham, Edmund de Waal, 62, became a potter’s apprentice and then studied English literature at the University of…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
-        "published_at": "2026-12-24T05:00:53Z",
-        "image": "https://i.guim.co.uk/img/media/7541e1d58bdd064ed6933a110a0fa301011241fd/545_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=08148da880c900e4b2d1edd37fdfb57f",
-        "summary": "The exhibits and experiences that stuck with me this year were an antidote to content that sucks us into endless scrolling. We need more of the same There is a store just streets away from my apartment in Paris that I go into regularly, and never buy anything…"
+        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+        "published_at": "2026-12-26T06:00:15Z",
+        "image": "https://i.guim.co.uk/img/media/05bb2190606b80b50466f0127f92bddb3883c624/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=60449d519e31584e2059c69c5d8cda6b",
+        "summary": "The Rock returns in the fun and, they say, final instalment of the body-swap franchise, while the civilian edition of the parlour game series returns Jumanji: Open World Out now In the fifth and allegedly final instalment of the Jumanji series, body-swapping…"
       }
     ],
     "books": [
+      {
+        "category": "books",
+        "source": "The Guardian",
+        "title": "The big books quiz of 2026",
+        "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+        "published_at": "2026-12-26T09:00:18Z",
+        "image": "https://i.guim.co.uk/img/media/17fa0fa75df61b4c3aaa1179471a26a5cfdfa2ce/0_57_3484_2787/master/3484.png?width=460&quality=85&auto=format&fit=max&s=fc9922072740bba1fefa098f25363c78",
+        "summary": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover"
+      },
       {
         "category": "books",
         "source": "The Guardian",
@@ -115,118 +79,127 @@
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-        "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-        "published_at": "2026-12-25T05:00:46Z",
-        "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=460&quality=85&auto=format&fit=max&s=781473fe6f4cbe1f8e24e9e897b2f398",
-        "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout…",
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "published_at": "2026-12-26T10:00:18Z",
+        "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=f8680b41845103d4eb99b63ec78df38d",
+        "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery…",
         "region": "china"
       },
       {
         "category": "politics",
-        "source": "The Guardian",
-        "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-        "published_at": "2026-12-25T17:30:01Z",
-        "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=460&quality=85&auto=format&fit=max&s=ff17135406cd9239708f7d6837854e7c",
-        "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of…"
+        "source": "BBC News",
+        "title": "The year a Green surge changed London's politics",
+        "url": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T18:02:47Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3f3/live/65c13730-f7c7-11f1-9602-df1e2a6c7f07.jpg",
+        "summary": "A look back at what has been a busy political year for London."
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-        "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-        "published_at": "2026-12-25T13:00:54Z",
-        "image": "https://i.guim.co.uk/img/media/120a68b95d3f61fa73f03dd08b36bdb25847df89/189_0_4329_3463/master/4329.jpg?width=460&quality=85&auto=format&fit=max&s=e96b1e4a74622976b1fed5a25d8899af",
-        "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more…"
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_at": "2026-12-26T16:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=460&quality=85&auto=format&fit=max&s=55166fbba79f4eb5fc4acb79fa65ab1c",
+        "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy. Drug dealing may be a…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-        "published_at": "2026-12-25T08:00:47Z",
-        "image": "https://i.guim.co.uk/img/media/519ee920827aa928f2ba5165285edadda2d49722/933_0_5840_4672/master/5840.jpg?width=460&quality=85&auto=format&fit=max&s=60bfa1682bec9cd8a46f905feae40cb2",
-        "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many…"
+        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+        "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+        "published_at": "2026-12-26T15:15:50Z",
+        "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=460&quality=85&auto=format&fit=max&s=d5c0f82cad493b55542407f204c15982",
+        "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders…"
       }
     ],
     "technology": [
       {
         "category": "technology",
-        "source": "BBC News",
-        "title": "German voice actors who fear being dubbed out of existence by AI",
-        "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-26T00:15:05Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-        "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+        "source": "The Guardian",
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_at": "2026-12-26T16:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=460&quality=85&auto=format&fit=max&s=af5a994cb2bad46ed760ae59b74944b5",
+        "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in…"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-        "published_at": "2026-12-25T15:10:36Z",
-        "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=23b2f946cefa3402e013c3715167a15a",
-        "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address…"
-      },
-      {
-        "category": "technology",
-        "source": "BBC News",
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-25T14:01:20Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+        "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+        "published_at": "2026-12-26T15:00:25Z",
+        "image": "https://i.guim.co.uk/img/media/6d9311ca9dc8097a7482a5de1154df86976f0f41/0_0_1875_1500/master/1875.jpg?width=460&quality=85&auto=format&fit=max&s=7e5fa8826c9384c6c40234e2c3b84f81",
+        "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ● The best film and TV to slob out with 007 First Light PS5…"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
-        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-        "published_at": "2026-12-25T12:00:53Z",
-        "image": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=460&quality=85&auto=format&fit=max&s=f87658b3c1e57e8548843f217fe090e0",
-        "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s…"
+        "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+        "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+        "published_at": "2026-12-26T15:00:24Z",
+        "image": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=460&quality=85&auto=format&fit=max&s=5d809eec0287bc3efc83ba158a7fff32",
+        "summary": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to…"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_at": "2026-12-26T13:00:23Z",
+        "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=460&quality=85&auto=format&fit=max&s=e4fcfa16e5c4e6c279a0d89081636602",
+        "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found…"
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-        "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-        "published_at": "2026-12-25T14:00:56Z",
-        "image": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=c79304e40218ff189504f7c62e2a085d",
-        "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project…"
+        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "published_at": "2026-12-26T11:00:21Z",
+        "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=460&quality=85&auto=format&fit=max&s=2194afa67a843e3c1632be249cb519f9",
+        "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Floating drones use UV light to clear US lakes of dangerous algae",
-        "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-        "published_at": "2026-12-25T12:00:53Z",
-        "image": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=460&quality=85&auto=format&fit=max&s=f87658b3c1e57e8548843f217fe090e0",
-        "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s…"
+        "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
+        "url": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
+        "published_at": "2026-12-26T10:00:20Z",
+        "image": "https://i.guim.co.uk/img/media/3c3c21b0a1a74d651da61abaef3fec098d521d67/0_1667_3811_3049/master/3811.jpg?width=460&quality=85&auto=format&fit=max&s=ef292c2ba7cab3008973466ec82e348e",
+        "summary": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourism At dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa River, expecting the familiar safari ritual of dusty…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
-        "published_at": "2026-12-25T11:00:51Z",
-        "image": "https://i.guim.co.uk/img/media/23a023837486a46e2b029f25f9e987684a909f0f/797_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=0305fd4321343c33b735162d67aa3db0",
-        "summary": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather…"
+        "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+        "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+        "published_at": "2026-12-26T08:00:17Z",
+        "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=460&quality=85&auto=format&fit=max&s=573587af7276276ece0d746259be41f9",
+        "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-        "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-        "published_at": "2026-12-25T08:50:57Z",
-        "image": "https://i.guim.co.uk/img/media/2a5b530e1ef6edcf89621df8890370ba99abb30f/250_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=e228e6ab95099b19c96e2a03f4f050a6",
-        "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High…"
+        "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+        "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+        "published_at": "2026-12-26T06:00:15Z",
+        "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=460&quality=85&auto=format&fit=max&s=f64e0ca6f6fba390aeb94b63469e2e61",
+        "summary": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to this new normal? At 1.27pm on the hottest day of the hottest…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Starry Night by Jean-François Millet",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+        "published_at": "2026-12-26T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+        "summary": "Explanation: An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -235,15 +208,6 @@
         "published_at": "2026-12-25T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
         "summary": "Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "A Christmas Tree Star Cluster in X-Rays",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-        "published_at": "2026-12-24T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
-        "summary": "Explanation: Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The…"
       }
     ]
   }
