@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-27",
-  "updated_at": "2026-12-27T01:40:16.105620Z",
+  "updated_at": "2026-12-27T08:58:27.608806Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
@@ -88,6 +88,15 @@
       },
       {
         "category": "politics",
+        "source": "The Guardian",
+        "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+        "published_at": "2026-12-27T07:00:46Z",
+        "image": "https://i.guim.co.uk/img/media/2cb9c50e9113f88d80e71d2265e85336dcd459f3/0_0_2915_2332/master/2915.jpg?width=460&quality=85&auto=format&fit=max&s=b922f2b8117943a8b9f95cd97eacb732",
+        "summary": "NPCC wants evidential drug testing at the scene, allowing officers to charge motorists immediately Drug-driving has a high price – but rollout of roadside tests offers hope Police chiefs are calling for extra powers to temporarily seize the licences of…"
+      },
+      {
+        "category": "politics",
         "source": "BBC News",
         "title": "The year a Green surge changed London's politics",
         "url": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
@@ -103,15 +112,6 @@
         "published_at": "2026-12-26T16:00:26Z",
         "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=460&quality=85&auto=format&fit=max&s=55166fbba79f4eb5fc4acb79fa65ab1c",
         "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy. Drug dealing may be a…"
-      },
-      {
-        "category": "politics",
-        "source": "The Guardian",
-        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-        "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-        "published_at": "2026-12-26T15:15:50Z",
-        "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=460&quality=85&auto=format&fit=max&s=d5c0f82cad493b55542407f204c15982",
-        "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders…"
       }
     ],
     "technology": [
@@ -156,20 +156,20 @@
       {
         "category": "earth",
         "source": "The Guardian",
+        "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+        "published_at": "2026-12-27T06:21:25Z",
+        "image": "https://i.guim.co.uk/img/media/f0a81568df358634b3973d74e8ac08df1a3b8329/261_0_2027_1623/master/2027.jpg?width=460&quality=85&auto=format&fit=max&s=d0bb6ce67b7d481cb3cc89f6f3d1cdcc",
+        "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as…"
+      },
+      {
+        "category": "earth",
+        "source": "The Guardian",
         "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
         "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
         "published_at": "2026-12-26T11:00:21Z",
         "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=460&quality=85&auto=format&fit=max&s=2194afa67a843e3c1632be249cb519f9",
         "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
-        "url": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
-        "published_at": "2026-12-26T10:00:20Z",
-        "image": "https://i.guim.co.uk/img/media/3c3c21b0a1a74d651da61abaef3fec098d521d67/0_1667_3811_3049/master/3811.jpg?width=460&quality=85&auto=format&fit=max&s=ef292c2ba7cab3008973466ec82e348e",
-        "summary": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourism At dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa River, expecting the familiar safari ritual of dusty…"
       },
       {
         "category": "earth",
@@ -183,14 +183,23 @@
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
-        "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
-        "published_at": "2026-12-26T06:00:15Z",
-        "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=460&quality=85&auto=format&fit=max&s=f64e0ca6f6fba390aeb94b63469e2e61",
-        "summary": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to this new normal? At 1.27pm on the hottest day of the hottest…"
+        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+        "published_at": "2026-12-26T07:27:33Z",
+        "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=460&quality=85&auto=format&fit=max&s=eb468b55e3a1eb560eba85634baa691f",
+        "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Geminid Meteors over the Mangyu Waterfall",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+        "published_at": "2026-12-27T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+        "summary": "Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -199,15 +208,6 @@
         "published_at": "2026-12-26T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
         "summary": "Explanation: An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Star Forming Region S106: The Celestial Snow Angel",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-        "published_at": "2026-12-25T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
-        "summary": "Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in…"
       }
     ]
   }
