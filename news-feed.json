@@ -1,10 +1,19 @@
 {
   "edition_date": "2026-12-28",
-  "updated_at": "2026-12-28T02:13:06.926906Z",
+  "updated_at": "2026-12-28T09:57:25.683684Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "published_at": "2026-12-27T16:48:23Z",
+        "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=460&quality=85&auto=format&fit=max&s=be66c06a6926734211be4baf7fcd3aae",
+        "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -31,15 +40,6 @@
         "published_at": "2026-12-27T08:00:45Z",
         "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=460&quality=85&auto=format&fit=max&s=549516d4cd4a6a007287a51b192373b4",
         "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
-        "url": "https://www.theguardian.com/culture/2026/dec/27/greg-roberts-big-audio-dynamite-drummer-dead-aged-70",
-        "published_at": "2026-12-27T01:46:40Z",
-        "image": "https://i.guim.co.uk/img/media/0579e4ed3e746ec13348f543523d19d45c0d7b87/373_0_3439_2752/master/3439.jpg?width=460&quality=85&auto=format&fit=max&s=cd40b38333737f95a51eb1c053ce1820",
-        "summary": "Roberts, who also went by the stage name Greg Dread, started playing drums when he was 11 Greg Roberts, a founding member of the band Big Audio Dynamite, has died aged 70. The drummer passed suddenly after a brief illness on 24 December, his band Dreadzone…"
       }
     ],
     "film": [
@@ -60,15 +60,6 @@
         "published_at": "2026-12-27T10:00:48Z",
         "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=25face37fd97510d99588e0ecefe21dc",
         "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been…"
-      },
-      {
-        "category": "film",
-        "source": "The Guardian",
-        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
-        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
-        "published_at": "2026-12-26T09:00:17Z",
-        "image": "https://i.guim.co.uk/img/media/0abd8b838b324e7fc132be4138fcf390ad22b957/0_532_3213_2569/master/3213.jpg?width=460&quality=85&auto=format&fit=max&s=b641415100d875eca4cb73cc9c1eb1ed",
-        "summary": "From cult hits such as Backrooms to must-watch telly including Waiting for the Out – plus classics of the big and small screen – here are our home entertainment suggestions for the gap between Xmas and the return to reality"
       }
     ],
     "art": [
@@ -109,27 +100,35 @@
         "summary": "The photographer spotted the flower peeking out from behind a fence while out with friends in the early hours Minnesota-born Ava Wick says her current home of Savannah, Georgia, is like an “architectural museum draped in Spanish moss. It’s a beautifully…"
       }
     ],
-    "books": [
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "The big books quiz of 2026",
-        "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
-        "published_at": "2026-12-26T09:00:18Z",
-        "image": "https://i.guim.co.uk/img/media/17fa0fa75df61b4c3aaa1179471a26a5cfdfa2ce/0_57_3484_2787/master/3484.png?width=460&quality=85&auto=format&fit=max&s=fc9922072740bba1fefa098f25363c78",
-        "summary": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover"
-      }
-    ],
+    "books": [],
     "politics": [
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-        "published_at": "2026-12-28T00:39:46Z",
-        "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=460&quality=85&auto=format&fit=max&s=e890b3ef96034e8ec5c34e7c63b4e408",
-        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…",
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_at": "2026-12-28T06:00:34Z",
+        "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=460&quality=85&auto=format&fit=max&s=2eac0c2e003ab724bae60d72e2939452",
+        "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI…",
         "region": "china"
+      },
+      {
+        "category": "politics",
+        "source": "BBC News",
+        "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+        "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T04:29:56Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16d/live/7e8f4170-b100-11f1-a451-6b1ff10ed362.jpg",
+        "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\"."
+      },
+      {
+        "category": "politics",
+        "source": "BBC News",
+        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T03:49:15Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7fc/live/a4a1aa40-fdf1-11f1-857b-116d6e26972c.jpg",
+        "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?"
       },
       {
         "category": "politics",
@@ -139,65 +138,56 @@
         "published_at": "2026-12-28T00:01:05Z",
         "image": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=460&quality=85&auto=format&fit=max&s=a7b2985d13d9d56aac2c9abd7bb3d52a",
         "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the…"
-      },
-      {
-        "category": "politics",
-        "source": "The Guardian",
-        "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-        "published_at": "2026-12-28T00:01:04Z",
-        "image": "https://i.guim.co.uk/img/media/80eb2d8fc6a2b82e65363e8fd8aed839b3cf03dc/42_0_1964_1571/master/1964.jpg?width=460&quality=85&auto=format&fit=max&s=e2300dc74d0e257c5c3ded2747744b1f",
-        "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files…"
-      },
-      {
-        "category": "politics",
-        "source": "BBC News",
-        "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-        "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-27T18:22:24Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
-        "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year."
       }
     ],
     "technology": [
       {
         "category": "technology",
+        "source": "The Guardian",
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_at": "2026-12-28T06:00:34Z",
+        "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=460&quality=85&auto=format&fit=max&s=2eac0c2e003ab724bae60d72e2939452",
+        "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI…"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "The 10 most anticipated video games of 2027",
+        "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+        "published_at": "2026-12-28T06:00:12Z",
+        "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&quality=85&auto=format&fit=max&s=24720094c58a67a4c54a4c97f0cba048",
+        "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the…"
+      },
+      {
+        "category": "technology",
         "source": "BBC News",
-        "title": "Indian courts have more than 50 million pending cases - can AI help?",
-        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T00:20:31Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-        "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T03:37:58Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-        "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-        "published_at": "2026-12-27T14:00:53Z",
-        "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=460&quality=85&auto=format&fit=max&s=184506d759c426052051dce60923e6ef",
-        "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
-        "published_at": "2026-12-27T10:00:48Z",
-        "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=25face37fd97510d99588e0ecefe21dc",
-        "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "The year the big tech backlash got real",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-        "published_at": "2026-12-26T16:00:26Z",
-        "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=460&quality=85&auto=format&fit=max&s=af5a994cb2bad46ed760ae59b74944b5",
-        "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in…"
+        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+        "published_at": "2026-12-28T00:39:46Z",
+        "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=460&quality=85&auto=format&fit=max&s=e890b3ef96034e8ec5c34e7c63b4e408",
+        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…"
       }
     ],
     "earth": [
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "Extreme snowfall kills at least nine in Kashmir region",
+        "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+        "published_at": "2026-12-28T09:36:50Z",
+        "image": "https://i.guim.co.uk/img/media/a773540c6007119e61e9fd71390c60a738241a27/59_0_4883_3906/master/4883.jpg?width=460&quality=85&auto=format&fit=max&s=c8dc5bed898cf25f2e2c4c1f4568c106",
+        "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the…"
+      },
       {
         "category": "earth",
         "source": "The Guardian",
@@ -224,18 +214,18 @@
         "published_at": "2026-12-26T11:00:21Z",
         "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=460&quality=85&auto=format&fit=max&s=2194afa67a843e3c1632be249cb519f9",
         "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-        "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-        "published_at": "2026-12-26T08:00:17Z",
-        "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=460&quality=85&auto=format&fit=max&s=573587af7276276ece0d746259be41f9",
-        "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa…"
       }
     ],
     "space": [
+      {
+        "category": "space",
+        "source": "NASA APOD",
+        "title": "Moon Corona, Halo, and Arcs over Manitoba",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+        "published_at": "2026-12-28T05:05:00Z",
+        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+        "summary": "Explanation: Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction , reflection , and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of…"
+      },
       {
         "category": "space",
         "source": "NASA APOD",
@@ -244,15 +234,6 @@
         "published_at": "2026-12-27T05:05:00Z",
         "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
         "summary": "Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the…"
-      },
-      {
-        "category": "space",
-        "source": "NASA APOD",
-        "title": "Starry Night by Jean-François Millet",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-        "published_at": "2026-12-26T05:05:00Z",
-        "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
-        "summary": "Explanation: An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star…"
       }
     ]
   }
