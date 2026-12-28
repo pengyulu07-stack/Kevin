@@ -1,6 +1,6 @@
 {
-  "edition_date": "2026-12-27",
-  "updated_at": "2026-12-27T08:58:27.608806Z",
+  "edition_date": "2026-12-28",
+  "updated_at": "2026-12-28T02:13:06.926906Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
@@ -8,14 +8,59 @@
       {
         "category": "music",
         "source": "The Guardian",
-        "title": "The 10 best experimental albums of 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
-        "published_at": "2026-12-25T14:00:54Z",
-        "image": "https://i.guim.co.uk/img/media/16098c5ec44391e8b0bb2b59bebd656d12e4beef/1072_840_2716_2173/master/2716.jpg?width=460&quality=85&auto=format&fit=max&s=3a8cbd61c1b30ed9410c720ddf9ba74f",
-        "summary": "Vanishing Twin find their sweet spot, Sofie Birch channels joy and the Tara Clerkin Trio push their spacey instrumentals into song-like forms • More on the best music of 2026 • More on the best culture of 2026 The first outing from Melbourne duo Synergy…"
+        "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+        "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+        "published_at": "2026-12-27T09:00:46Z",
+        "image": "https://i.guim.co.uk/img/media/523f3f7baf865906a22d153005d0cddc4c2c3bf7/0_0_1428_1142/master/1428.jpg?width=460&quality=85&auto=format&fit=max&s=61572e4a876a106a95ce8d97fee03b01",
+        "summary": "The former Doctor Who star loves East 17 and fully commits to singing Rhianna at karaoke, but which 90s angst-pop classic allows her to do some surreptitious swearing? The first song I fell in love with It’s Alright by East 17. When that came out, I felt like…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+        "published_at": "2026-12-27T08:00:47Z",
+        "image": "https://i.guim.co.uk/img/media/5a16f720d821d1a4029ea54f36a374a83c1bfb89/667_0_3333_2667/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=e072219a6c8c7c05c0a5d62e20cf62c8",
+        "summary": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preserved Hundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise towers…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+        "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+        "published_at": "2026-12-27T08:00:45Z",
+        "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=460&quality=85&auto=format&fit=max&s=549516d4cd4a6a007287a51b192373b4",
+        "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/greg-roberts-big-audio-dynamite-drummer-dead-aged-70",
+        "published_at": "2026-12-27T01:46:40Z",
+        "image": "https://i.guim.co.uk/img/media/0579e4ed3e746ec13348f543523d19d45c0d7b87/373_0_3439_2752/master/3439.jpg?width=460&quality=85&auto=format&fit=max&s=cd40b38333737f95a51eb1c053ce1820",
+        "summary": "Roberts, who also went by the stage name Greg Dread, started playing drums when he was 11 Greg Roberts, a founding member of the band Big Audio Dynamite, has died aged 70. The drummer passed suddenly after a brief illness on 24 December, his band Dreadzone…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_at": "2026-12-27T18:09:21Z",
+        "image": "https://i.guim.co.uk/img/media/72292e3c410c093c038c0774092ffb73ab20e9a7/49_0_1040_832/master/1040.jpg?width=460&quality=85&auto=format&fit=max&s=ddadab43a7435747a6914dc09b686127",
+        "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere . The makers of…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_at": "2026-12-27T10:00:48Z",
+        "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=25face37fd97510d99588e0ecefe21dc",
+        "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -30,29 +75,38 @@
       {
         "category": "art",
         "source": "The Guardian",
+        "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
+        "published_at": "2026-12-27T14:00:55Z",
+        "image": "https://i.guim.co.uk/img/media/8566127403faced1c2f8fc3c9b89f04ee63e2146/565_60_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=63bc70ca580d976efa18e5cfb17e8e1e",
+        "summary": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid Get our breaking news email , free app or daily news podcast The superhuman figures stand strong and heroic…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
+        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
+        "published_at": "2026-12-27T14:00:54Z",
+        "image": "https://i.guim.co.uk/img/media/204db8046fc163c243a1a0f7bd1f6ca6cf49a906/72_0_2165_1732/master/2165.jpg?width=460&quality=85&auto=format&fit=max&s=4fbea67dbbfe1d336add82489470ed23",
+        "summary": "The celebrated novelist turned the camera on his family to document a day at his mother’s nail salon. ‘Even in one day,’ he writes, ‘I know I missed so much’ Get our weekend culture and lifestyle email I started taking photographs during my freshman year at…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
+        "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+        "published_at": "2026-12-27T10:00:47Z",
+        "image": "https://i.guim.co.uk/img/media/46598d6237a54a74be5747d36f498702a019db73/21_0_5788_4630/master/5788.jpg?width=460&quality=85&auto=format&fit=max&s=b5882453f24c9f6d3e6254bf3d1311fe",
+        "summary": "Major was admired by John Berger and considered superior to LS Lowry – by Lowry himself. But the Wigan-born artist lived in squalor and died relatively unknown. Now though his masterpieces may finally see the light At the turn of the millennium in Bonhams…"
+      },
+      {
+        "category": "art",
+        "source": "The Guardian",
         "title": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
         "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia",
         "published_at": "2026-12-26T11:00:20Z",
         "image": "https://i.guim.co.uk/img/media/c99bf0d6256110a35090bf28434336f4f147938f/0_535_3024_2419/master/3024.jpg?width=460&quality=85&auto=format&fit=max&s=909a7a53b73577978e98f59795357660",
         "summary": "The photographer spotted the flower peeking out from behind a fence while out with friends in the early hours Minnesota-born Ava Wick says her current home of Savannah, Georgia, is like an “architectural museum draped in Spanish moss. It’s a beautifully…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "Edmund de Waal: ‘I built my own kiln and was firing it with propane gas. There was an explosion. I survived’",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/edmund-de-waal-author-potter-latest-book-how-to-begin",
-        "published_at": "2026-12-26T10:00:18Z",
-        "image": "https://i.guim.co.uk/img/media/f3b666533eebbe73be7fff468416c6c3317e51d7/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=a7fb96b22a6640c2a18b23859f0a5105",
-        "summary": "The author and potter on his paralysing fear of technology, harsh words from a bank manager, and his dog’s 4am wake-up calls Born in Nottingham, Edmund de Waal, 62, became a potter’s apprentice and then studied English literature at the University of…"
-      },
-      {
-        "category": "art",
-        "source": "The Guardian",
-        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
-        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
-        "published_at": "2026-12-26T06:00:15Z",
-        "image": "https://i.guim.co.uk/img/media/05bb2190606b80b50466f0127f92bddb3883c624/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=60449d519e31584e2059c69c5d8cda6b",
-        "summary": "The Rock returns in the fun and, they say, final instalment of the body-swap franchise, while the civilian edition of the parlour game series returns Jumanji: Open World Out now In the fifth and allegedly final instalment of the Jumanji series, body-swapping…"
       }
     ],
     "books": [
@@ -64,57 +118,75 @@
         "published_at": "2026-12-26T09:00:18Z",
         "image": "https://i.guim.co.uk/img/media/17fa0fa75df61b4c3aaa1179471a26a5cfdfa2ce/0_57_3484_2787/master/3484.png?width=460&quality=85&auto=format&fit=max&s=fc9922072740bba1fefa098f25363c78",
         "summary": "Test your wits against Bernardine Evaristo, William Boyd, Luke Kennard and more. Plus the year in books and guess the title from the cover"
-      },
-      {
-        "category": "books",
-        "source": "The Guardian",
-        "title": "Children’s and teens roundup – the best new picture books and novels",
-        "url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-        "published_at": "2026-12-25T12:00:51Z",
-        "image": "https://i.guim.co.uk/img/media/da4b1d1112e13911b1344d192aebf188279d5d0c/978_0_1722_1378/master/1722.jpg?width=460&quality=85&auto=format&fit=max&s=9b4826fb1566b0f3f984ab919c001a04",
-        "summary": "Memory and music; lost in Japan; Michael Rosen poems; a deadly game; a supernatural thriller and more Granny Is a Rockstar by Issy Emeney and Sandhya Prabhat, Templar, £7.99 Granny has always been a rockstar to Bonnie – but when her brain begins to play…"
       }
     ],
     "politics": [
       {
         "category": "politics",
         "source": "The Guardian · China",
-        "title": "China hopes boosting childcare will address looming demographic crisis",
-        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-        "published_at": "2026-12-26T10:00:18Z",
-        "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=f8680b41845103d4eb99b63ec78df38d",
-        "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery…",
+        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+        "published_at": "2026-12-28T00:39:46Z",
+        "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=460&quality=85&auto=format&fit=max&s=e890b3ef96034e8ec5c34e7c63b4e408",
+        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…",
         "region": "china"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
-        "published_at": "2026-12-27T07:00:46Z",
-        "image": "https://i.guim.co.uk/img/media/2cb9c50e9113f88d80e71d2265e85336dcd459f3/0_0_2915_2332/master/2915.jpg?width=460&quality=85&auto=format&fit=max&s=b922f2b8117943a8b9f95cd97eacb732",
-        "summary": "NPCC wants evidential drug testing at the scene, allowing officers to charge motorists immediately Drug-driving has a high price – but rollout of roadside tests offers hope Police chiefs are calling for extra powers to temporarily seize the licences of…"
-      },
-      {
-        "category": "politics",
-        "source": "BBC News",
-        "title": "The year a Green surge changed London's politics",
-        "url": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-26T18:02:47Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3f3/live/65c13730-f7c7-11f1-9602-df1e2a6c7f07.jpg",
-        "summary": "A look back at what has been a busy political year for London."
+        "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+        "published_at": "2026-12-28T00:01:05Z",
+        "image": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=460&quality=85&auto=format&fit=max&s=a7b2985d13d9d56aac2c9abd7bb3d52a",
+        "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the…"
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-        "published_at": "2026-12-26T16:00:26Z",
-        "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=460&quality=85&auto=format&fit=max&s=55166fbba79f4eb5fc4acb79fa65ab1c",
-        "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy. Drug dealing may be a…"
+        "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+        "published_at": "2026-12-28T00:01:04Z",
+        "image": "https://i.guim.co.uk/img/media/80eb2d8fc6a2b82e65363e8fd8aed839b3cf03dc/42_0_1964_1571/master/1964.jpg?width=460&quality=85&auto=format&fit=max&s=e2300dc74d0e257c5c3ded2747744b1f",
+        "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files…"
+      },
+      {
+        "category": "politics",
+        "source": "BBC News",
+        "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T18:22:24Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
+        "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year."
       }
     ],
     "technology": [
+      {
+        "category": "technology",
+        "source": "BBC News",
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T00:20:31Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+        "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+        "published_at": "2026-12-27T14:00:53Z",
+        "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=460&quality=85&auto=format&fit=max&s=184506d759c426052051dce60923e6ef",
+        "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people…"
+      },
+      {
+        "category": "technology",
+        "source": "The Guardian",
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_at": "2026-12-27T10:00:48Z",
+        "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=25face37fd97510d99588e0ecefe21dc",
+        "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been…"
+      },
       {
         "category": "technology",
         "source": "The Guardian",
@@ -123,36 +195,18 @@
         "published_at": "2026-12-26T16:00:26Z",
         "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=460&quality=85&auto=format&fit=max&s=af5a994cb2bad46ed760ae59b74944b5",
         "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
-        "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
-        "published_at": "2026-12-26T15:00:25Z",
-        "image": "https://i.guim.co.uk/img/media/6d9311ca9dc8097a7482a5de1154df86976f0f41/0_0_1875_1500/master/1875.jpg?width=460&quality=85&auto=format&fit=max&s=7e5fa8826c9384c6c40234e2c3b84f81",
-        "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ● The best film and TV to slob out with 007 First Light PS5…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-        "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-        "published_at": "2026-12-26T15:00:24Z",
-        "image": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=460&quality=85&auto=format&fit=max&s=5d809eec0287bc3efc83ba158a7fff32",
-        "summary": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to…"
-      },
-      {
-        "category": "technology",
-        "source": "The Guardian",
-        "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-        "published_at": "2026-12-26T13:00:23Z",
-        "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=460&quality=85&auto=format&fit=max&s=e4fcfa16e5c4e6c279a0d89081636602",
-        "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found…"
       }
     ],
     "earth": [
+      {
+        "category": "earth",
+        "source": "The Guardian",
+        "title": "Natural return: New Yorkers can now choose to be composted after death",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+        "published_at": "2026-12-27T13:00:51Z",
+        "image": "https://i.guim.co.uk/img/media/8cbff7f059b7d2cc3230e3e781a930e28a7e59f0/1167_1071_3666_2933/master/3666.jpg?width=460&quality=85&auto=format&fit=max&s=8251b51dc32ff835f22838cccafb7b1e",
+        "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more…"
+      },
       {
         "category": "earth",
         "source": "The Guardian",
@@ -179,15 +233,6 @@
         "published_at": "2026-12-26T08:00:17Z",
         "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=460&quality=85&auto=format&fit=max&s=573587af7276276ece0d746259be41f9",
         "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa…"
-      },
-      {
-        "category": "earth",
-        "source": "The Guardian",
-        "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-        "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-        "published_at": "2026-12-26T07:27:33Z",
-        "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=460&quality=85&auto=format&fit=max&s=eb468b55e3a1eb560eba85634baa691f",
-        "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate…"
       }
     ],
     "space": [
