@@ -1,10 +1,37 @@
 {
-  "edition_date": "2026-12-28",
-  "updated_at": "2026-12-28T09:57:25.683684Z",
+  "edition_date": "2026-12-29",
+  "updated_at": "2026-12-29T04:14:50.109418Z",
   "time_zone": "Asia/Shanghai",
   "kind": "source_briefs",
   "categories": {
     "music": [
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_at": "2026-12-28T14:00:23Z",
+        "image": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=460&quality=85&auto=format&fit=max&s=4f3f6d15bf280f3e06f3afb7a3b04c35",
+        "summary": "Twisted Teens release not one but three great albums, Chloe Qisha explores destabilising horniness and Mackeeper perfect ingenious indie-pop pastiche • More on the best music of 2026 • More on the best culture of 2026 Among umpteen bands plying a contemporary…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_at": "2026-12-28T13:14:58Z",
+        "image": "https://i.guim.co.uk/img/media/eadeab25c530fa17d804d154d91c98aacc6d56ba/0_501_1080_864/master/1080.jpg?width=460&quality=85&auto=format&fit=max&s=ae1436f51e0a56edd4ba54874dcbf315",
+        "summary": "(Self-released) Released on Instagram, this untitled lo-fi number is every bit the match of the run of classics he ended in 2020 For some people, Christmas genuinely is the most wonderful time of the year: noses are unironically lifted up to the smell of…"
+      },
+      {
+        "category": "music",
+        "source": "The Guardian",
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_at": "2026-12-28T11:15:24Z",
+        "image": "https://i.guim.co.uk/img/media/e74dbecbaf97806625037578a566aeca30d69984/0_309_2782_2226/master/2782.jpg?width=460&quality=85&auto=format&fit=max&s=b359a873b8e687341261151a10794d24",
+        "summary": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the top Bing Crosby has topped the US album chart for the first time since January 1958, thanks to the evergreen popularity of festive hits such as White Christmas.…"
+      },
       {
         "category": "music",
         "source": "The Guardian",
@@ -13,36 +40,18 @@
         "published_at": "2026-12-27T16:48:23Z",
         "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=460&quality=85&auto=format&fit=max&s=be66c06a6926734211be4baf7fcd3aae",
         "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
-        "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
-        "published_at": "2026-12-27T09:00:46Z",
-        "image": "https://i.guim.co.uk/img/media/523f3f7baf865906a22d153005d0cddc4c2c3bf7/0_0_1428_1142/master/1428.jpg?width=460&quality=85&auto=format&fit=max&s=61572e4a876a106a95ce8d97fee03b01",
-        "summary": "The former Doctor Who star loves East 17 and fully commits to singing Rhianna at karaoke, but which 90s angst-pop classic allows her to do some surreptitious swearing? The first song I fell in love with It’s Alright by East 17. When that came out, I felt like…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
-        "published_at": "2026-12-27T08:00:47Z",
-        "image": "https://i.guim.co.uk/img/media/5a16f720d821d1a4029ea54f36a374a83c1bfb89/667_0_3333_2667/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=e072219a6c8c7c05c0a5d62e20cf62c8",
-        "summary": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preserved Hundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise towers…"
-      },
-      {
-        "category": "music",
-        "source": "The Guardian",
-        "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-        "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-        "published_at": "2026-12-27T08:00:45Z",
-        "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=460&quality=85&auto=format&fit=max&s=549516d4cd4a6a007287a51b192373b4",
-        "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced…"
       }
     ],
     "film": [
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_at": "2026-12-28T10:00:18Z",
+        "image": "https://i.guim.co.uk/img/media/44a19fa281e27476bbce9de58da30be542e0213b/450_0_2253_1803/master/2253.jpg?width=460&quality=85&auto=format&fit=max&s=052b8c4f98bababf1d66e79fef78b070",
+        "summary": "The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy If you were a young witch tasked with figuring out what your power is, what would you choose? As an elementary-schooler watching…"
+      },
       {
         "category": "film",
         "source": "The Guardian",
@@ -60,44 +69,53 @@
         "published_at": "2026-12-27T10:00:48Z",
         "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=460&quality=85&auto=format&fit=max&s=25face37fd97510d99588e0ecefe21dc",
         "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been…"
+      },
+      {
+        "category": "film",
+        "source": "The Guardian",
+        "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+        "published_at": "2026-12-27T08:00:46Z",
+        "image": "https://i.guim.co.uk/img/media/041b69c324e01a7d2b0c15d416c95057c3f54200/361_0_3593_2875/master/3593.jpg?width=460&quality=85&auto=format&fit=max&s=957393e6b92c49ee4014fb20f2e4f2d1",
+        "summary": "Cinematographers and colourists explain how changing technology, visual fashions and a desire for realism have shaped what we see on screen When the first trailer for HBO’s new Harry Potter series was released, viewers were quick to point out one thing: how…"
       }
     ],
     "art": [
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
-        "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
-        "published_at": "2026-12-27T14:00:55Z",
-        "image": "https://i.guim.co.uk/img/media/8566127403faced1c2f8fc3c9b89f04ee63e2146/565_60_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=63bc70ca580d976efa18e5cfb17e8e1e",
-        "summary": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid Get our breaking news email , free app or daily news podcast The superhuman figures stand strong and heroic…"
+        "title": "Explosions in Beirut, a Romanian ‘bear’ and snow in Seoul: photos of the day – Monday",
+        "url": "https://www.theguardian.com/news/gallery/2026/dec/28/explosions-in-beirut-a-romanian-bear-and-snow-in-seoul-photos-of-the-day-tuesday",
+        "published_at": "2026-12-28T21:16:07Z",
+        "image": "https://i.guim.co.uk/img/media/8cbb58f4c84b5d448789c40977cca2d2d9254271/0_0_3250_2600/master/3250.png?width=460&quality=85&auto=format&fit=max&s=d8f866014d00371d961f65d07e51f572",
+        "summary": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
-        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
-        "published_at": "2026-12-27T14:00:54Z",
-        "image": "https://i.guim.co.uk/img/media/204db8046fc163c243a1a0f7bd1f6ca6cf49a906/72_0_2165_1732/master/2165.jpg?width=460&quality=85&auto=format&fit=max&s=4fbea67dbbfe1d336add82489470ed23",
-        "summary": "The celebrated novelist turned the camera on his family to document a day at his mother’s nail salon. ‘Even in one day,’ he writes, ‘I know I missed so much’ Get our weekend culture and lifestyle email I started taking photographs during my freshman year at…"
+        "title": "Pasqual Maragall obituary",
+        "url": "https://www.theguardian.com/world/2026/dec/28/pasqual-maragall-obituary",
+        "published_at": "2026-12-28T15:03:34Z",
+        "image": "https://i.guim.co.uk/img/media/6467c413b6ded14b65c9620b1a2a1ed8987b0fdd/145_0_2457_1965/master/2457.jpg?width=460&quality=85&auto=format&fit=max&s=20a40918b168f80e0d36d98cdd107bb0",
+        "summary": "Dynamic mayor of Barcelona whose regeneration of the city in the run-up to the 1992 Olympics won international recognition On the grass of the Montjuïc Stadium in Barcelona, at the opening ceremony of the 1992 Olympic Games, the city’s mayor, Pasqual…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
-        "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-        "published_at": "2026-12-27T10:00:47Z",
-        "image": "https://i.guim.co.uk/img/media/46598d6237a54a74be5747d36f498702a019db73/21_0_5788_4630/master/5788.jpg?width=460&quality=85&auto=format&fit=max&s=b5882453f24c9f6d3e6254bf3d1311fe",
-        "summary": "Major was admired by John Berger and considered superior to LS Lowry – by Lowry himself. But the Wigan-born artist lived in squalor and died relatively unknown. Now though his masterpieces may finally see the light At the turn of the millennium in Bonhams…"
+        "title": "Paul Bracq obituary",
+        "url": "https://www.theguardian.com/business/2026/dec/28/paul-bracq-obituary",
+        "published_at": "2026-12-28T12:00:26Z",
+        "image": "https://i.guim.co.uk/img/media/8a651c17398c9eec40f319573da54f05a664555f/38_0_2672_2138/master/2672.jpg?width=460&quality=85&auto=format&fit=max&s=ec97d2a3773cfd289af80df6d3d212c6",
+        "summary": "Designer known for the Pagoda sports car who set the tone of Mercedes styling in the 1960s and went on to become a ‘name’ at BMW Paul Bracq, the French car designer, who has died aged 92, was famous for some of the most beautiful and commercially successful…"
       },
       {
         "category": "art",
         "source": "The Guardian",
-        "title": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia",
-        "published_at": "2026-12-26T11:00:20Z",
-        "image": "https://i.guim.co.uk/img/media/c99bf0d6256110a35090bf28434336f4f147938f/0_535_3024_2419/master/3024.jpg?width=460&quality=85&auto=format&fit=max&s=909a7a53b73577978e98f59795357660",
-        "summary": "The photographer spotted the flower peeking out from behind a fence while out with friends in the early hours Minnesota-born Ava Wick says her current home of Savannah, Georgia, is like an “architectural museum draped in Spanish moss. It’s a beautifully…"
+        "title": "Politics, prayers and pin-ups: a celebration of Nigeria’s vibrant truck art",
+        "url": "https://www.theguardian.com/global-development/2026/dec/28/vehicle-art-nigeria-streets-commuters-canvas-decoration-trucks-buses-tricycles-nigerian-life",
+        "published_at": "2026-12-28T10:00:17Z",
+        "image": "https://i.guim.co.uk/img/media/8a286610419082a727e7d8dd0279248963a07d8e/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=89e6c71c6c3d2f461597ed2c9e23f4ae",
+        "summary": "Commuter’s Canvas is a social media project documenting the decoration of lorries, buses and tricycles that has mirrored life in Nigeria through generations When Ifeoluwa Adegbie started collecting photos of painted trucks on Nigerian roads, she realised that…"
       }
     ],
     "books": [],
@@ -107,113 +125,113 @@
         "source": "The Guardian · China",
         "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
         "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-        "published_at": "2026-12-28T06:00:34Z",
+        "published_at": "2026-12-28T14:35:19Z",
         "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=460&quality=85&auto=format&fit=max&s=2eac0c2e003ab724bae60d72e2939452",
-        "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI…",
+        "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…",
         "region": "china"
       },
       {
         "category": "politics",
         "source": "BBC News",
-        "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-        "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T04:29:56Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16d/live/7e8f4170-b100-11f1-a451-6b1ff10ed362.jpg",
-        "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\"."
-      },
-      {
-        "category": "politics",
-        "source": "BBC News",
-        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T03:49:15Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7fc/live/a4a1aa40-fdf1-11f1-857b-116d6e26972c.jpg",
-        "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?"
+        "title": "Special educational needs reform rollout 'patchy', minister says",
+        "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T03:11:34Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/173c/live/5ebe2340-fe1a-11f1-8a12-ff4890b186c7.jpg",
+        "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans."
       },
       {
         "category": "politics",
         "source": "The Guardian",
-        "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
-        "published_at": "2026-12-28T00:01:05Z",
-        "image": "https://i.guim.co.uk/img/media/8943148b5130aa34a06ae757584d1fc4bf18de3e/1155_0_6004_4802/master/6004.jpg?width=460&quality=85&auto=format&fit=max&s=a7b2985d13d9d56aac2c9abd7bb3d52a",
-        "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the…"
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_at": "2026-12-28T19:41:14Z",
+        "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=460&quality=85&auto=format&fit=max&s=f22e1439aedc7fd580dca5994abf4bc2",
+        "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba…"
+      },
+      {
+        "category": "politics",
+        "source": "The Guardian",
+        "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+        "published_at": "2026-12-28T15:00:23Z",
+        "image": "https://i.guim.co.uk/img/media/92b1a1c328d688bf26c448d5fd3975b9b0155b2c/1050_65_2089_1671/master/2089.jpg?width=460&quality=85&auto=format&fit=max&s=1b8d219331d7640fbd9c0586cb84aa74",
+        "summary": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of Ashton-in-Makerfield, in the metropolitan borough of Wigan, Greater Manchester, was not particularly used to publicity.…"
       }
     ],
     "technology": [
       {
         "category": "technology",
+        "source": "BBC News",
+        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T01:44:59Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+        "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
+      },
+      {
+        "category": "technology",
         "source": "The Guardian",
         "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
         "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-        "published_at": "2026-12-28T06:00:34Z",
+        "published_at": "2026-12-28T14:35:19Z",
         "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=460&quality=85&auto=format&fit=max&s=2eac0c2e003ab724bae60d72e2939452",
-        "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI…"
+        "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "The 10 most anticipated video games of 2027",
-        "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
-        "published_at": "2026-12-28T06:00:12Z",
-        "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=460&quality=85&auto=format&fit=max&s=24720094c58a67a4c54a4c97f0cba048",
-        "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the makers of the…"
-      },
-      {
-        "category": "technology",
-        "source": "BBC News",
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T03:37:58Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+        "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "published_at": "2026-12-28T14:15:21Z",
+        "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=460&quality=85&auto=format&fit=max&s=4abd9b940eea9270b4acfb1e512590ad",
+        "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain…"
       },
       {
         "category": "technology",
         "source": "The Guardian",
-        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-        "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-        "published_at": "2026-12-28T00:39:46Z",
-        "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=460&quality=85&auto=format&fit=max&s=e890b3ef96034e8ec5c34e7c63b4e408",
-        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not…"
+        "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+        "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+        "published_at": "2026-12-28T13:41:11Z",
+        "image": "https://i.guim.co.uk/img/media/9c7edc9319c7b6c3ee7763934ec0d8bac649d54e/915_683_6359_5090/master/6359.jpg?width=460&quality=85&auto=format&fit=max&s=3f0dcdf9d85e402ec26d6593422a565f",
+        "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…"
       }
     ],
     "earth": [
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Extreme snowfall kills at least nine in Kashmir region",
-        "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-        "published_at": "2026-12-28T09:36:50Z",
-        "image": "https://i.guim.co.uk/img/media/a773540c6007119e61e9fd71390c60a738241a27/59_0_4883_3906/master/4883.jpg?width=460&quality=85&auto=format&fit=max&s=c8dc5bed898cf25f2e2c4c1f4568c106",
-        "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the…"
+        "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "published_at": "2026-12-28T13:00:22Z",
+        "image": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=460&quality=85&auto=format&fit=max&s=75f86cc8972609e0840fe0d755ebf8af",
+        "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Natural return: New Yorkers can now choose to be composted after death",
-        "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
-        "published_at": "2026-12-27T13:00:51Z",
-        "image": "https://i.guim.co.uk/img/media/8cbff7f059b7d2cc3230e3e781a930e28a7e59f0/1167_1071_3666_2933/master/3666.jpg?width=460&quality=85&auto=format&fit=max&s=8251b51dc32ff835f22838cccafb7b1e",
-        "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more…"
+        "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+        "published_at": "2026-12-28T13:00:21Z",
+        "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=460&quality=85&auto=format&fit=max&s=9287b01ec54b4dc52e3d84c7f9b51ae5",
+        "summary": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed At Swayambhunath, an ancient Buddhist complex perched on a hill west of…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-        "published_at": "2026-12-27T06:21:25Z",
-        "image": "https://i.guim.co.uk/img/media/f0a81568df358634b3973d74e8ac08df1a3b8329/261_0_2027_1623/master/2027.jpg?width=460&quality=85&auto=format&fit=max&s=d0bb6ce67b7d481cb3cc89f6f3d1cdcc",
-        "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as…"
+        "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+        "published_at": "2026-12-28T12:00:20Z",
+        "image": "https://i.guim.co.uk/img/media/453f45d47000bd7405cdc734bf801ca2de58d76e/168_0_3333_2668/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=d0e4a407e6a96d50f4c1845c5a025391",
+        "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic…"
       },
       {
         "category": "earth",
         "source": "The Guardian",
-        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-        "published_at": "2026-12-26T11:00:21Z",
-        "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=460&quality=85&auto=format&fit=max&s=2194afa67a843e3c1632be249cb519f9",
-        "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its…"
+        "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+        "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+        "published_at": "2026-12-28T09:56:40Z",
+        "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=460&quality=85&auto=format&fit=max&s=59e4ed2ce21cbda494c48f2f7e3b4b64",
+        "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high…"
       }
     ],
     "space": [
